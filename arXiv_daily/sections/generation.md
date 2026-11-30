@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-11-30 · **Papers:** 1120 · **Unique arXiv IDs:** 1120
+**Coverage:** 2025-01-01 to 2026-11-30 · **Papers:** 1130 · **Unique arXiv IDs:** 1130
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
 
@@ -12,6 +12,16 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-11-27 | [Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image](https://arxiv.org/abs/2611.37929) | Congyi Fan, Dezhi Zhu, Youtian Lin, et al. | cs.CV, cs.AI | Image / Text-to-3D, Scene / World Generation | [abs](https://arxiv.org/abs/2611.37929) / [pdf](https://arxiv.org/pdf/2611.37929) |
+| 2026-11-27 | [RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation](https://arxiv.org/abs/2611.37700) | Haifeng Zhang, Yuchen Wang, Yuchen Bian, et al. | cs.RO, cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2611.37700) / [pdf](https://arxiv.org/pdf/2611.37700) |
+| 2026-11-27 | [World-R0: A Unified Representation for World Modeling](https://arxiv.org/abs/2611.37003) | Yifeng Shi, Mingwei Xing, Xinliang Wang, et al. | cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2611.37003) / [pdf](https://arxiv.org/pdf/2611.37003) |
+| 2026-11-27 | [PlantWeaver: Growing Simulation-Ready Plant Populations with Botanically Grounded Agents](https://arxiv.org/abs/2611.36896) | Junhao Xing, Risa Shinoda, Yang Yang, et al. | cs.CV, cs.AI, cs.GR | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2611.36896) / [pdf](https://arxiv.org/pdf/2611.36896) |
+| 2026-11-26 | [ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure](https://arxiv.org/abs/2611.36394) | Jim Yun-Jin Li, Benjamin Bogenberger, Niklas Schlüter, et al. | cs.CV | Part / Articulated Asset | [abs](https://arxiv.org/abs/2611.36394) / [pdf](https://arxiv.org/pdf/2611.36394) |
+| 2026-11-26 | [RoboField: Unstructured Scene Generation and Task-Adaptive Simulation](https://arxiv.org/abs/2611.36161) | Yujia Xie, Pengjun Niu, Yimo Wang, et al. | cs.RO | Scene / World Generation | [abs](https://arxiv.org/abs/2611.36161) / [pdf](https://arxiv.org/pdf/2611.36161) |
+| 2026-11-26 | [From Story to Staging: 3D Figures, Camera, and Light References Learned from Film](https://arxiv.org/abs/2611.36037) | Yunge Wen, George Xi Wang, Chengze Li | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2611.36037) / [pdf](https://arxiv.org/pdf/2611.36037) |
+| 2026-11-26 | [GeArt: Global Explanation-Based Articulated Object Reconstruction](https://arxiv.org/abs/2611.35352) | Haiyan Sun, Dan Wang, Xinrui Cui | cs.CV | Part / Articulated Asset | [abs](https://arxiv.org/abs/2611.35352) / [pdf](https://arxiv.org/pdf/2611.35352) |
+| 2026-11-25 | [Geometrically Accurate Feed-Forward Gaussian Splatting for Unbounded Scenes](https://arxiv.org/abs/2611.35287) | César Díaz Blanco, Zehao Yu, Haofei Xu, et al. | cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2611.35287) / [pdf](https://arxiv.org/pdf/2611.35287) |
+| 2026-11-25 | [UltraEdit: Text-Guided Editing with Adaptive Coupling](https://arxiv.org/abs/2611.35262) | Xinru Jiang, Armand Comas, Lei Lu, et al. | cs.CV, cs.LG | 3D Editing | [abs](https://arxiv.org/abs/2611.35262) / [pdf](https://arxiv.org/pdf/2611.35262) |
 | 2026-11-25 | [Spe3DUp: Faithful Trajectory Distillation for Fast Image-to-3D Generation](https://arxiv.org/abs/2611.34141) | Liangchao Xu, Jiaye Fu, Youtian Lin, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2611.34141) / [pdf](https://arxiv.org/pdf/2611.34141) |
 | 2026-11-25 | [Hijacking 3D Generation: Targeted Adversarial Attacks against Image-to-3D Models via Prefix Trajectory Alignment](https://arxiv.org/abs/2611.34075) | Yilong Yang, Jiale Teng, Yule Liu, et al. | cs.CV, cs.AI | Image / Text-to-3D | [abs](https://arxiv.org/abs/2611.34075) / [pdf](https://arxiv.org/pdf/2611.34075) |
 | 2026-11-25 | [ScanAR: Parallel Row-Scan Decoding for Efficient Image Generation in Unified Autoregressive Models](https://arxiv.org/abs/2611.33761) | Jingen Qu, Xi Chen, Yingbo Tang, et al. | cs.CV, cs.AI | Scene / World Generation | [abs](https://arxiv.org/abs/2611.33761) / [pdf](https://arxiv.org/pdf/2611.33761) |

@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-11-30 · **Papers:** 601 · **Unique arXiv IDs:** 601
+**Coverage:** 2025-01-01 to 2026-11-30 · **Papers:** 608 · **Unique arXiv IDs:** 608
 
 **Scope:** Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV
 
@@ -12,6 +12,13 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-11-27 | [AnyStitch: Generative Large Parallax Image Stitching](https://arxiv.org/abs/2611.37898) | Zixuan Chen, Lingen Li, Junhao Zhuang, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2611.37898) / [pdf](https://arxiv.org/pdf/2611.37898) |
+| 2026-11-27 | [Zero to Hero: 6DoF Pose Estimation Through Cross-Domain Hard Ensemble Distillation](https://arxiv.org/abs/2611.37182) | Naser Al-Obeidat, Ali Rafiaei, Michael Greenspan | cs.CV | Dataset | [abs](https://arxiv.org/abs/2611.37182) / [pdf](https://arxiv.org/pdf/2611.37182) |
+| 2026-11-27 | [HABI-12K: A Synthetic Indoor World Dataset](https://arxiv.org/abs/2611.37118) | Sibo Wu, Xiaoqian Liang, Zidu Wang, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2611.37118) / [pdf](https://arxiv.org/pdf/2611.37118) |
+| 2026-11-27 | [Leveraging Event Cameras for Robust Exposure Correction: A New Real-world Dataset and Method](https://arxiv.org/abs/2611.36875) | Siru Zhang, Huiyuan Fu, Qinghua Yang, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2611.36875) / [pdf](https://arxiv.org/pdf/2611.36875) |
+| 2026-11-26 | [BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving](https://arxiv.org/abs/2611.36334) | Chaokang Jiang, Yucai Bai, Peng Zhou, et al. | cs.CV, cs.AI | Simulator / Toolchain | [abs](https://arxiv.org/abs/2611.36334) / [pdf](https://arxiv.org/pdf/2611.36334) |
+| 2026-11-26 | [Deep Dive into Identity and Cloth-Aware Modeling: Review of Techniques and Datasets for 2D-to-3D Human Reconstruction](https://arxiv.org/abs/2611.35962) | Gulraiz Khan, Kevin Pimbblet, Kenneth Y. Wertheim | cs.CV | Survey / Taxonomy | [abs](https://arxiv.org/abs/2611.35962) / [pdf](https://arxiv.org/pdf/2611.35962) |
+| 2026-11-26 | [Two-Axis Event Dataset Distillation with Maturity-Decoupled Supervision](https://arxiv.org/abs/2611.35662) | Mingzhuo Li, Guang Li, Linfeng Ye, et al. | cs.CV, cs.AI | Dataset | [abs](https://arxiv.org/abs/2611.35662) / [pdf](https://arxiv.org/pdf/2611.35662) |
 | 2026-11-25 | [3D CoCa v3: Contrastive Learners with Scene Graphs for Urban Scene Understanding](https://arxiv.org/abs/2611.33835) | Nannan Zhang, Ting Huang, Zeyu Zhang, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2611.33835) / [pdf](https://arxiv.org/pdf/2611.33835) |
 | 2026-11-25 | [Revisiting Monocular In-Hand Object Scanning: Dataset, Pose Estimation, and Surface Reconstruction](https://arxiv.org/abs/2611.33824) | Di Wu, Jeeeun Kim, Shu Kong | cs.CV, cs.GR | Dataset | [abs](https://arxiv.org/abs/2611.33824) / [pdf](https://arxiv.org/pdf/2611.33824) |
 | 2026-11-24 | [A 3D Simulator for Passive SPAD Imaging](https://arxiv.org/abs/2611.33498) | Elia Mergaert, Rong Zou, Roberto Pellerito, et al. | cs.CV, cs.RO | Simulator / Toolchain | [abs](https://arxiv.org/abs/2611.33498) / [pdf](https://arxiv.org/pdf/2611.33498) |
