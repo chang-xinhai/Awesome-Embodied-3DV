@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-01 · **Papers:** 608 · **Unique arXiv IDs:** 608
+**Coverage:** 2025-01-01 to 2026-12-01 · **Papers:** 613 · **Unique arXiv IDs:** 613
 
 **Scope:** Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV
 
@@ -12,6 +12,10 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-11-30 | [RealMobility-117K: A Realistic Articulated Object Dataset via Aligning Video Motion with 3D Generation](https://arxiv.org/abs/2611.41540) | Puxin Yan, Hui-Ze Tan, Yuanzheng Zhao, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2611.41540) / [pdf](https://arxiv.org/pdf/2611.41540) |
+| 2026-11-30 | [EmoRama3D: A Human-Annotated Dataset for Affective Perception in 3D Environments](https://arxiv.org/abs/2611.41312) | Qiqi Liu, Shengqi Dang, Jiaxin Li, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2611.41312) / [pdf](https://arxiv.org/pdf/2611.41312) |
+| 2026-11-30 | [PhysQ2QBench: Trustworthy Evaluation of Physical Consistency in Video Generation from Qualitative to Quantitative](https://arxiv.org/abs/2611.40807) | Yakun Cui, Bocheng Zeng, Wangchenhui Wu, et al. | cs.CV | Benchmark / Metric | [abs](https://arxiv.org/abs/2611.40807) / [pdf](https://arxiv.org/pdf/2611.40807) |
+| 2026-11-27 | [LoopVGGT: Training-Free Looped Vision Geometry Transformers](https://arxiv.org/abs/2611.38227) | Yifei Liu, Jiahui Sun, Huaxi Huang, et al. | cs.CV, cs.AI | Dataset | [abs](https://arxiv.org/abs/2611.38227) / [pdf](https://arxiv.org/pdf/2611.38227) |
 | 2026-11-27 | [AnyStitch: Generative Large Parallax Image Stitching](https://arxiv.org/abs/2611.37898) | Zixuan Chen, Lingen Li, Junhao Zhuang, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2611.37898) / [pdf](https://arxiv.org/pdf/2611.37898) |
 | 2026-11-27 | [Zero to Hero: 6DoF Pose Estimation Through Cross-Domain Hard Ensemble Distillation](https://arxiv.org/abs/2611.37182) | Naser Al-Obeidat, Ali Rafiaei, Michael Greenspan | cs.CV | Dataset | [abs](https://arxiv.org/abs/2611.37182) / [pdf](https://arxiv.org/pdf/2611.37182) |
 | 2026-11-27 | [HABI-12K: A Synthetic Indoor World Dataset](https://arxiv.org/abs/2611.37118) | Sibo Wu, Xiaoqian Liang, Zidu Wang, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2611.37118) / [pdf](https://arxiv.org/pdf/2611.37118) |
@@ -25,6 +29,7 @@
 | 2026-11-24 | [Physicl Scenes: An Artist-created 3D Dataset for Learning Perception and Action](https://arxiv.org/abs/2611.33137) | Yueh-Cheng Liu, Snehal Jauhri, Matthias Nießner, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2611.33137) / [pdf](https://arxiv.org/pdf/2611.33137) |
 | 2026-11-24 | [Follow-Bench 2.0: An End-to-End 3D Benchmark for Socially-Aware Robot Person Following](https://arxiv.org/abs/2611.32579) | Hanjing Ye, Tianle Zeng, Jianwei Peng, et al. | cs.RO | Benchmark / Metric | [abs](https://arxiv.org/abs/2611.32579) / [pdf](https://arxiv.org/pdf/2611.32579) |
 | 2026-11-23 | [Toward Open Room-Scale Scanning with Consumer LiDAR via Depth-Inertial Odometry](https://arxiv.org/abs/2611.30166) | Minsuk Jang | cs.RO, cs.CG | Dataset | [abs](https://arxiv.org/abs/2611.30166) / [pdf](https://arxiv.org/pdf/2611.30166) |
+| 2026-11-21 | [ODF-Net: Orientation Diffusion for Corruption-Robust Recognition on Degraded Media](https://arxiv.org/abs/2611.37998) | Amit Kumar Patel, Shishir Kaphle, Nand Kumar Yadav, et al. | cs.CV, cs.LG, eess.IV | Dataset | [abs](https://arxiv.org/abs/2611.37998) / [pdf](https://arxiv.org/pdf/2611.37998) |
 | 2026-11-21 | [Dual-Stream Event-to-Video Reconstruction](https://arxiv.org/abs/2611.28656) | Lei Sun, Zhendong Li, Chenxin Shao, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2611.28656) / [pdf](https://arxiv.org/pdf/2611.28656) |
 | 2026-11-21 | [Decoding Frozen Vision Representations for Training-Free Few-Shot Pineapple Detection](https://arxiv.org/abs/2611.28442) | Manfred Gonzalez-Hernandez, Danny Xie-Li, Fabian Fallas-Moya, et al. | cs.CV, cs.AI | Dataset | [abs](https://arxiv.org/abs/2611.28442) / [pdf](https://arxiv.org/pdf/2611.28442) |
 | 2026-11-20 | [TrajRealm: A Large-Scale Point Tracking Dataset with Diverse Dynamics](https://arxiv.org/abs/2611.27136) | Ni Yang, Weiguang Zhao, Jiafei Cao, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2611.27136) / [pdf](https://arxiv.org/pdf/2611.27136) |
