@@ -4,9 +4,17 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-02 · **Papers:** 613 · **Unique arXiv IDs:** 613
+**Coverage:** 2025-01-01 to 2026-12-03 · **Papers:** 616 · **Unique arXiv IDs:** 616
 
 **Scope:** Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV
+
+## 2026-12
+
+| Date | Paper | Authors | Categories | Matched signals | Links |
+| :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-01 | [What if ...? Interventional Resimulation of Physical Interactions from Video](https://arxiv.org/abs/2612.02444) | Rui Zhang, Yuming Li, Yingbang Zang, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.02444) / [pdf](https://arxiv.org/pdf/2612.02444) |
+| 2026-12-01 | [From Demonstrations to Symbolic Planning: Robotic Scene Graph Generation via Symbolic-Consistent Temporal Abstraction](https://arxiv.org/abs/2612.01741) | Haoyi Zheng, Daniel Sliwowski, Dongheui Lee | cs.RO | Dataset | [abs](https://arxiv.org/abs/2612.01741) / [pdf](https://arxiv.org/pdf/2612.01741) |
+| 2026-12-01 | [SparTrack3D: Spatial Attention Distributions for Robust Tracking in 3D](https://arxiv.org/abs/2612.01257) | Mingqi Jiang, Aravindhan K Krishnan, Nilesh Suriyarachchi, et al. | cs.CV | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.01257) / [pdf](https://arxiv.org/pdf/2612.01257) |
 
 ## 2026-11
 

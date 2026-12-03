@@ -4,14 +4,35 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-02 · **Papers:** 3436 · **Unique arXiv IDs:** 3436
+**Coverage:** 2025-01-01 to 2026-12-03 · **Papers:** 3452 · **Unique arXiv IDs:** 3452
 
 **Scope:** Gaussian, neural-implicit, mesh, point, voxel, and dynamic scene representations
+
+## 2026-12
+
+| Date | Paper | Authors | Categories | Matched signals | Links |
+| :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-01 | [GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion](https://arxiv.org/abs/2612.02454) | Runyi Yang, Mengjiao Ma, Letian Shi, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.02454) / [pdf](https://arxiv.org/pdf/2612.02454) |
+| 2026-12-01 | [VersoGS: Editing the Hidden Side of a 3D Gaussian Scene from a Single Image](https://arxiv.org/abs/2612.02267) | Boyu Wei, Chuanzhi Xu, Xuanhua Yin, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.02267) / [pdf](https://arxiv.org/pdf/2612.02267) |
+| 2026-12-01 | [LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.01678) | Tengjie Zhu, Guanzhu Ren, Tianshuo Yang, et al. | cs.RO | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.01678) / [pdf](https://arxiv.org/pdf/2612.01678) |
+| 2026-12-01 | [PhysMap: Online Gaussian Splatting Mapping of Physical Parameters for Interactive Scenes](https://arxiv.org/abs/2612.01495) | Sibaek Lee, Seongbo Ha, Minchul Kang, et al. | cs.CV, cs.RO | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.01495) / [pdf](https://arxiv.org/pdf/2612.01495) |
+| 2026-12-01 | [OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding](https://arxiv.org/abs/2612.01380) | Jaeyoon Lee, Hojoon Jung, Woohyeon Kim, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.01380) / [pdf](https://arxiv.org/pdf/2612.01380) |
+| 2026-12-01 | [Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images](https://arxiv.org/abs/2612.01372) | Jonathan Sterckx, Michiel Vlaminck, Koenraad De Bauw, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.01372) / [pdf](https://arxiv.org/pdf/2612.01372) |
+| 2026-12-01 | [PersistGS: Persistence-Aware Gaussian Mapping in Changing Environments](https://arxiv.org/abs/2612.01364) | Fan Guo, Yuhang Lin, Xingyu Zeng, et al. | cs.CV | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.01364) / [pdf](https://arxiv.org/pdf/2612.01364) |
+| 2026-12-01 | [GSWAM: A Unified Gaussian World Action Model for Robotic Manipulation](https://arxiv.org/abs/2612.01342) | Chengzhi Zhao, Hongbo Duan, Yueyang Weng, et al. | cs.RO, cs.AI, cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.01342) / [pdf](https://arxiv.org/pdf/2612.01342) |
+| 2026-12-01 | [4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution](https://arxiv.org/abs/2612.01299) | Weiyi Xue, Jialiang Chen, Jiahao Lu, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.01299) / [pdf](https://arxiv.org/pdf/2612.01299) |
+| 2026-12-01 | [PGGR-Splat: Differentiable Polarization Guidance for Feed-Forward Gaussian Geometry Refinement](https://arxiv.org/abs/2612.01184) | Rongjia Yu, Tong Jia, Yizhe Liu, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.01184) / [pdf](https://arxiv.org/pdf/2612.01184) |
+| 2026-12-01 | [USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting](https://arxiv.org/abs/2612.01170) | Thanh Nguyen Canh, Xiem HoangVan, Nak Young Chong | cs.CV, cs.RO | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.01170) / [pdf](https://arxiv.org/pdf/2612.01170) |
+| 2026-12-01 | [TweenGS: Supervising 4D Gaussians Between Captured Frames](https://arxiv.org/abs/2612.00762) | Jingong Chen, Qingwen Zhang, Sanghyeon Jun, et al. | cs.CV | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.00762) / [pdf](https://arxiv.org/pdf/2612.00762) |
+| 2026-12-01 | [Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views](https://arxiv.org/abs/2612.00753) | Wesley Khademi, Li Fuxin | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.00753) / [pdf](https://arxiv.org/pdf/2612.00753) |
 
 ## 2026-11
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-11-30 | [QUADify: Extracting Meshes with Pixel-level Details and Materials from Images](https://arxiv.org/abs/2612.00535) | Maximilian Fruehauf, Hayko Riemenschneider, Markus Gross, et al. | cs.CV, cs.GR | Neural Implicit / SDF | [abs](https://arxiv.org/abs/2612.00535) / [pdf](https://arxiv.org/pdf/2612.00535) |
+| 2026-11-30 | [Order Sensitivity in Multiview Diffusion Models for Set-Novel View Synthesis](https://arxiv.org/abs/2612.00484) | Akash Malhotra, Nacéra Seghouani, Christophe Blaya | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.00484) / [pdf](https://arxiv.org/pdf/2612.00484) |
+| 2026-11-30 | [TracksTo4DGS: Feed-Forward 4D Gaussian Splatting from Dense Tracks](https://arxiv.org/abs/2612.00210) | Leo Segre, Yoad Tewel, Gal Chechik, et al. | cs.CV | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.00210) / [pdf](https://arxiv.org/pdf/2612.00210) |
 | 2026-11-30 | [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](https://arxiv.org/abs/2611.41893) | Guy Levy, Dana Cohen-Bar, Dor Verbin, et al. | cs.CV, cs.GR, cs.LG | Gaussian Splatting | [abs](https://arxiv.org/abs/2611.41893) / [pdf](https://arxiv.org/pdf/2611.41893) |
 | 2026-11-30 | [Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering](https://arxiv.org/abs/2611.41729) | Hongjin Chen, Liangwei Qin, Shaojie Ren, et al. | cs.RO, cs.AI, cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2611.41729) / [pdf](https://arxiv.org/pdf/2611.41729) |
 | 2026-11-30 | [Foresight: Post-hoc Predictive Uncertainty for Dynamic Gaussian Splatting at Novel Views and Times](https://arxiv.org/abs/2611.41353) | Chamuditha Jayanga Galappaththige, Peter Stehr, Thomas Gottwald, et al. | cs.CV | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2611.41353) / [pdf](https://arxiv.org/pdf/2611.41353) |

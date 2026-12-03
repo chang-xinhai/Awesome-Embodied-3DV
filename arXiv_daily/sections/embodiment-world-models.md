@@ -4,14 +4,40 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-02 · **Papers:** 3052 · **Unique arXiv IDs:** 3052
+**Coverage:** 2025-01-01 to 2026-12-03 · **Papers:** 3073 · **Unique arXiv IDs:** 3073
 
 **Scope:** Persistent 3D scene state, scene graphs, agent grounding, interaction, and sim-to-real
+
+## 2026-12
+
+| Date | Paper | Authors | Categories | Matched signals | Links |
+| :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-01 | [GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290) | Egor Cherepanov, Nikita Kachaev, Aleksandr Ermakov, et al. | cs.RO, cs.AI, cs.LG | Sim-to-Real | [abs](https://arxiv.org/abs/2612.02290) / [pdf](https://arxiv.org/pdf/2612.02290) |
+| 2026-12-01 | [UnloadBench: A Closed-Loop, Ground-Truth-Free Benchmark for Robotic Truck Unloading and Depalletizing](https://arxiv.org/abs/2612.02100) | Haohua Que, Yishan Wang, Haojia Gao, et al. | cs.RO | World Model | [abs](https://arxiv.org/abs/2612.02100) / [pdf](https://arxiv.org/pdf/2612.02100) |
+| 2026-12-01 | [ARGO: Agentic Reconstruction of Physics-Grounded Growing Orchards from Videos](https://arxiv.org/abs/2612.01946) | Ruiming Du, Yiyuan Lin, Rundong Luo, et al. | cs.CV | Sim-to-Real | [abs](https://arxiv.org/abs/2612.01946) / [pdf](https://arxiv.org/pdf/2612.01946) |
+| 2026-12-01 | [Beyond Single Goal Images: Learning Goal Metrics for LeWorldModel Planning](https://arxiv.org/abs/2612.01869) | Marc Höftmann, Jan Robine, Stefan Harmeling | cs.AI, cs.RO | World Model | [abs](https://arxiv.org/abs/2612.01869) / [pdf](https://arxiv.org/pdf/2612.01869) |
+| 2026-12-01 | [Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation](https://arxiv.org/abs/2612.01845) | Shuyang Hao, Shuaijun Liu, Chenglong Zhang, et al. | cs.RO | 3D Grounding / Memory | [abs](https://arxiv.org/abs/2612.01845) / [pdf](https://arxiv.org/pdf/2612.01845) |
+| 2026-12-01 | [From Demonstrations to Symbolic Planning: Robotic Scene Graph Generation via Symbolic-Consistent Temporal Abstraction](https://arxiv.org/abs/2612.01741) | Haoyi Zheng, Daniel Sliwowski, Dongheui Lee | cs.RO | Dynamic Scene Graph | [abs](https://arxiv.org/abs/2612.01741) / [pdf](https://arxiv.org/pdf/2612.01741) |
+| 2026-12-01 | [Validity Matters: Few-Shot Adaptive Curation of Simulation Trajectories for Sim-to-Real Robot Imitation Learning](https://arxiv.org/abs/2612.01738) | Shanshan Wang, Anlan Yu, Zaishu Chen, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.01738) / [pdf](https://arxiv.org/pdf/2612.01738) |
+| 2026-12-01 | [LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.01678) | Tengjie Zhu, Guanzhu Ren, Tianshuo Yang, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.01678) / [pdf](https://arxiv.org/pdf/2612.01678) |
+| 2026-12-01 | [World Models on Segmentation Features enable Mask-Guided Planning](https://arxiv.org/abs/2612.01651) | Lorenzo Bianchi, Luca Barsellotti, Fabrizio Falchi, et al. | cs.CV | World Model | [abs](https://arxiv.org/abs/2612.01651) / [pdf](https://arxiv.org/pdf/2612.01651) |
+| 2026-12-01 | [Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data](https://arxiv.org/abs/2612.01632) | Zhuo Chen, Yuyu Yang, Heyang Zhang, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.01632) / [pdf](https://arxiv.org/pdf/2612.01632) |
+| 2026-12-01 | [DexFaith: Faithful Dexterous Replay from Monocular Videos via Metric Anchoring and Replay Verification](https://arxiv.org/abs/2612.01407) | Ruitong Tian, Xianyao Li, David Safin, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.01407) / [pdf](https://arxiv.org/pdf/2612.01407) |
+| 2026-12-01 | [OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding](https://arxiv.org/abs/2612.01380) | Jaeyoon Lee, Hojoon Jung, Woohyeon Kim, et al. | cs.CV | 3D Grounding / Memory | [abs](https://arxiv.org/abs/2612.01380) / [pdf](https://arxiv.org/pdf/2612.01380) |
+| 2026-12-01 | [MetaBioFab: towards a world model for self-building and self-planning biofoundries](https://arxiv.org/abs/2612.01229) | Yuan Gao, Tong Si | cs.RO | World Model | [abs](https://arxiv.org/abs/2612.01229) / [pdf](https://arxiv.org/pdf/2612.01229) |
+| 2026-12-01 | [FastCWM: Streaming Code World Models That Learn from Their Own Renders](https://arxiv.org/abs/2612.01144) | Hao Wu, Fan Zhang, Yuqi Li, et al. | cs.CV, cs.AI | World Model | [abs](https://arxiv.org/abs/2612.01144) / [pdf](https://arxiv.org/pdf/2612.01144) |
+| 2026-12-01 | [Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents](https://arxiv.org/abs/2612.00978) | Shan You, Fei Wang, Wenhao Li, et al. | cs.AI, cs.RO | World Model | [abs](https://arxiv.org/abs/2612.00978) / [pdf](https://arxiv.org/pdf/2612.00978) |
+| 2026-12-01 | [RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?](https://arxiv.org/abs/2612.00957) | Bingxuan Li, Siqi Song, Rui Yang, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.00957) / [pdf](https://arxiv.org/pdf/2612.00957) |
+| 2026-12-01 | [EvoGauss: A Multimodal Structured Gaussian Evolution World Model For Occupancy Forecasting and Planning](https://arxiv.org/abs/2612.00716) | Kanglin Ning, Xingtao Wang, Wenrui Li, et al. | cs.CV | World Model | [abs](https://arxiv.org/abs/2612.00716) / [pdf](https://arxiv.org/pdf/2612.00716) |
+| 2026-12-01 | [ReKAP: Residual Koopman Adaptation of Pretrained World Models](https://arxiv.org/abs/2612.00711) | Yinhong Qin, Sriram S. K. S. Narayanan, Umesh Vaidya, et al. | cs.RO, cs.LG | World Model | [abs](https://arxiv.org/abs/2612.00711) / [pdf](https://arxiv.org/pdf/2612.00711) |
+| 2026-12-01 | [From Sim to Real and Back: A Physics Simulator for FIRST Tech Challenge](https://arxiv.org/abs/2612.00691) | Lening Li, Na Li | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.00691) / [pdf](https://arxiv.org/pdf/2612.00691) |
 
 ## 2026-11
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-11-30 | [Linearize the World: A Linear-Quadratic Control Framework for World Models](https://arxiv.org/abs/2612.00552) | Ziheng Cheng, Xin Guo, Fanghan Liu, et al. | math.OC, cs.LG | World Model | [abs](https://arxiv.org/abs/2612.00552) / [pdf](https://arxiv.org/pdf/2612.00552) |
+| 2026-11-30 | [Tactile-Based Robotic Object Manipulation: From Contact Perception and Sensorimotor Learning to Embodied Tactile Intelligence](https://arxiv.org/abs/2612.00432) | Mohsen Kaboli | cs.RO | Interaction / Affordance | [abs](https://arxiv.org/abs/2612.00432) / [pdf](https://arxiv.org/pdf/2612.00432) |
 | 2026-11-30 | [RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement](https://arxiv.org/abs/2611.41908) | Xueyi Liu, Haozhe Cui, Xizhe Feng, et al. | cs.RO, cs.AI, cs.CV | Sim-to-Real | [abs](https://arxiv.org/abs/2611.41908) / [pdf](https://arxiv.org/pdf/2611.41908) |
 | 2026-11-30 | [LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control](https://arxiv.org/abs/2611.41903) | Shu Han, Bohan Li, Shuaiwei Wang, et al. | cs.CV, cs.RO | World Model | [abs](https://arxiv.org/abs/2611.41903) / [pdf](https://arxiv.org/pdf/2611.41903) |
 | 2026-11-30 | [Reciprocal World Models: Mutual Refinement of Planning and Imagination](https://arxiv.org/abs/2611.41827) | Yifei Dong, Fengyi Wu, Yetong Sha, et al. | cs.AI, cs.CV | World Model | [abs](https://arxiv.org/abs/2611.41827) / [pdf](https://arxiv.org/pdf/2611.41827) |

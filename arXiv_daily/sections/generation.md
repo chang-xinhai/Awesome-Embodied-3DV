@@ -4,14 +4,29 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-02 · **Papers:** 1140 · **Unique arXiv IDs:** 1140
+**Coverage:** 2025-01-01 to 2026-12-03 · **Papers:** 1150 · **Unique arXiv IDs:** 1150
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
+
+## 2026-12
+
+| Date | Paper | Authors | Categories | Matched signals | Links |
+| :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-01 | [GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion](https://arxiv.org/abs/2612.02454) | Runyi Yang, Mengjiao Ma, Letian Shi, et al. | cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2612.02454) / [pdf](https://arxiv.org/pdf/2612.02454) |
+| 2026-12-01 | [ARGO: Agentic Reconstruction of Physics-Grounded Growing Orchards from Videos](https://arxiv.org/abs/2612.01946) | Ruiming Du, Yiyuan Lin, Rundong Luo, et al. | cs.CV | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.01946) / [pdf](https://arxiv.org/pdf/2612.01946) |
+| 2026-12-01 | [Fire-Bust3r: Learning to Reconstruct and Resimulate Fire from a Single Video](https://arxiv.org/abs/2612.01843) | Tobias Sautter, Jan-Niklas Dihlmann, Hendrik P. A. Lensch | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.01843) / [pdf](https://arxiv.org/pdf/2612.01843) |
+| 2026-12-01 | [Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence](https://arxiv.org/abs/2612.01730) | Xinghang Li, Jiahang Cao, Jun Guo, et al. | cs.RO | Scene / World Generation | [abs](https://arxiv.org/abs/2612.01730) / [pdf](https://arxiv.org/pdf/2612.01730) |
+| 2026-12-01 | [SteerSlider: Continuous Appearance Editing of 3D Assets](https://arxiv.org/abs/2612.01602) | Yiping Han, Andrea Rigo, Tao Wu, et al. | cs.CV, cs.AI, cs.GR | Image / Text-to-3D, 3D Editing | [abs](https://arxiv.org/abs/2612.01602) / [pdf](https://arxiv.org/pdf/2612.01602) |
+| 2026-12-01 | [WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image](https://arxiv.org/abs/2612.00969) | Lifu Wei, Songhe Wang, Shixun Huang, et al. | cs.RO, cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2612.00969) / [pdf](https://arxiv.org/pdf/2612.00969) |
+| 2026-12-01 | [RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?](https://arxiv.org/abs/2612.00957) | Bingxuan Li, Siqi Song, Rui Yang, et al. | cs.RO | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.00957) / [pdf](https://arxiv.org/pdf/2612.00957) |
+| 2026-12-01 | [Detect Then Refine: Image-Derived Geometry for LiDAR Map Updating](https://arxiv.org/abs/2612.00927) | Chad Lin, Tat-Jun Chin, Sourav Garg, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.00927) / [pdf](https://arxiv.org/pdf/2612.00927) |
 
 ## 2026-11
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-11-30 | [Tactile-Based Robotic Object Manipulation: From Contact Perception and Sensorimotor Learning to Embodied Tactile Intelligence](https://arxiv.org/abs/2612.00432) | Mohsen Kaboli | cs.RO | Part / Articulated Asset | [abs](https://arxiv.org/abs/2612.00432) / [pdf](https://arxiv.org/pdf/2612.00432) |
+| 2026-11-30 | [TENON: Structured Co-Latents for Compositional 3D Generation](https://arxiv.org/abs/2612.00147) | Weihan Luo, Xiaoqian Liang, Sibo Wu, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.00147) / [pdf](https://arxiv.org/pdf/2612.00147) |
 | 2026-11-30 | [RealMobility-117K: A Realistic Articulated Object Dataset via Aligning Video Motion with 3D Generation](https://arxiv.org/abs/2611.41540) | Puxin Yan, Hui-Ze Tan, Yuanzheng Zhao, et al. | cs.CV | Image / Text-to-3D, Part / Articulated Asset | [abs](https://arxiv.org/abs/2611.41540) / [pdf](https://arxiv.org/pdf/2611.41540) |
 | 2026-11-30 | [SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning](https://arxiv.org/abs/2611.41502) | Tianyuan Dai, Kevin Lin, Yunfan Jiang, et al. | cs.RO | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2611.41502) / [pdf](https://arxiv.org/pdf/2611.41502) |
 | 2026-11-30 | [Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models](https://arxiv.org/abs/2611.40749) | Jingyu Hu, Haoxuan Cao, Zeyu Zhang, et al. | cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2611.40749) / [pdf](https://arxiv.org/pdf/2611.40749) |

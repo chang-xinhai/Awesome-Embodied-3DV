@@ -4,14 +4,29 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-02 · **Papers:** 2036 · **Unique arXiv IDs:** 2036
+**Coverage:** 2025-01-01 to 2026-12-03 · **Papers:** 2046 · **Unique arXiv IDs:** 2046
 
 **Scope:** Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics
+
+## 2026-12
+
+| Date | Paper | Authors | Categories | Matched signals | Links |
+| :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-01 | [$\mathbf{D^4}$: Dense Depth from Differential Defocus](https://arxiv.org/abs/2612.02375) | Tianao Li, Mairui Li, Hongyu Wen, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.02375) / [pdf](https://arxiv.org/pdf/2612.02375) |
+| 2026-12-01 | [What and Where: Side-Decoupled Language-Image Pre-Training](https://arxiv.org/abs/2612.02243) | Jinghua Hou, Zhe Liu, Yuxiang Lu, et al. | cs.CV, cs.AI | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.02243) / [pdf](https://arxiv.org/pdf/2612.02243) |
+| 2026-12-01 | [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) | Chunyang Zhang, Chenxu Wang, Yehang Zhang, et al. | cs.RO | Transparent / Specular | [abs](https://arxiv.org/abs/2612.01893) / [pdf](https://arxiv.org/pdf/2612.01893) |
+| 2026-12-01 | [TransLayers: Video Layered Depth Recovery in Transparent Scenes](https://arxiv.org/abs/2612.01792) | Jiyuan Hu, Mingwei Li, Zongxin Yang, et al. | cs.CV | Depth / Geometry Prior, Transparent / Specular | [abs](https://arxiv.org/abs/2612.01792) / [pdf](https://arxiv.org/pdf/2612.01792) |
+| 2026-12-01 | [AgroMap3D: Reliability-Aware Dense Mapping from Agricultural UAV Video](https://arxiv.org/abs/2612.01640) | Javed Ahmad, Shafiq Ahmad, Dario Amiri, et al. | cs.CV, cs.RO | Dense 3D Semantics | [abs](https://arxiv.org/abs/2612.01640) / [pdf](https://arxiv.org/pdf/2612.01640) |
+| 2026-12-01 | [Splatialize: Lifting Monocular Video to Real-Time Spatial Video in Minutes](https://arxiv.org/abs/2612.01512) | Jiahao Liu, Yihao Chen, Guo Wang, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.01512) / [pdf](https://arxiv.org/pdf/2612.01512) |
+| 2026-12-01 | [Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images](https://arxiv.org/abs/2612.01372) | Jonathan Sterckx, Michiel Vlaminck, Koenraad De Bauw, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.01372) / [pdf](https://arxiv.org/pdf/2612.01372) |
+| 2026-12-01 | [PGGR-Splat: Differentiable Polarization Guidance for Feed-Forward Gaussian Geometry Refinement](https://arxiv.org/abs/2612.01184) | Rongjia Yu, Tong Jia, Yizhe Liu, et al. | cs.CV | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.01184) / [pdf](https://arxiv.org/pdf/2612.01184) |
+| 2026-12-01 | [Metric Depth Extrapolation Beyond Sensing Range via Boundary-Referenced Geometric Transport](https://arxiv.org/abs/2612.00730) | Mia Zhang | cs.CV, cs.RO | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.00730) / [pdf](https://arxiv.org/pdf/2612.00730) |
 
 ## 2026-11
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-11-30 | [Revisiting Rotary Frequencies for Multi-View Attention](https://arxiv.org/abs/2612.00223) | Tianhan Xu, Tatsuya Harada | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.00223) / [pdf](https://arxiv.org/pdf/2612.00223) |
 | 2026-11-30 | [No Trigger, No Clock: Calibrating Event-RGB Cameras for Dynamic 3D Geometry](https://arxiv.org/abs/2611.41686) | Wanqi Yuan, Brendan Desjardins, Nianyi Li | cs.CV | Depth / Geometry Prior, Non-RGB Sensing | [abs](https://arxiv.org/abs/2611.41686) / [pdf](https://arxiv.org/pdf/2611.41686) |
 | 2026-11-30 | [A Dataset and Benchmark for End-of-Life Desktop Disassembly](https://arxiv.org/abs/2611.41449) | Chang Liu, Haiyang Zhao, Jiurun Song, et al. | cs.RO | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2611.41449) / [pdf](https://arxiv.org/pdf/2611.41449) |
 | 2026-11-30 | [EmoRama3D: A Human-Annotated Dataset for Affective Perception in 3D Environments](https://arxiv.org/abs/2611.41312) | Qiqi Liu, Shengqi Dang, Jiaxin Li, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2611.41312) / [pdf](https://arxiv.org/pdf/2611.41312) |
