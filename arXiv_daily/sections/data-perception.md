@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-03 · **Papers:** 2046 · **Unique arXiv IDs:** 2046
+**Coverage:** 2025-01-01 to 2026-12-03 · **Papers:** 2055 · **Unique arXiv IDs:** 2055
 
 **Scope:** Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics
 
@@ -12,6 +12,15 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-02 | [LoP3R: Long Sequence Panoramic 3D Reconstruction](https://arxiv.org/abs/2612.04356) | Mungyeom Kim, Jahyeok Koo, Jongmin Lee, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.04356) / [pdf](https://arxiv.org/pdf/2612.04356) |
+| 2026-12-02 | [Robot Only Looks Once: Advancing ERP-Native Open-Vocabulary Panoramic Referring Segmentation for Embodied Target Acquisition and Inspection](https://arxiv.org/abs/2612.04024) | Yunxiao Yang, Kai Luo, Haoran Lin, et al. | cs.CV, cs.RO, eess.IV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.04024) / [pdf](https://arxiv.org/pdf/2612.04024) |
+| 2026-12-02 | [EcoLGS: Economical Language Gaussian Splatting for 3D Semantic Understanding](https://arxiv.org/abs/2612.03828) | Mengjiao Ma, Deheng Zhang, Xiaoye Wang, et al. | cs.CV | Dense 3D Semantics | [abs](https://arxiv.org/abs/2612.03828) / [pdf](https://arxiv.org/pdf/2612.03828) |
+| 2026-12-02 | [AdaVGGT: Self-Supervised Test-Time Adaptation of VGGT](https://arxiv.org/abs/2612.03732) | Yao Shan, Xingyu Chen, Yuliang Xiu, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.03732) / [pdf](https://arxiv.org/pdf/2612.03732) |
+| 2026-12-02 | [EventBridgeVLM: Always-On Events, On-Demand RGB for Efficient Video-Language Understanding](https://arxiv.org/abs/2612.03156) | Hongbo Lan, Junbo Li, Jiaying Du, et al. | cs.CV, cs.AI | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.03156) / [pdf](https://arxiv.org/pdf/2612.03156) |
+| 2026-12-02 | [Wander-VAG: Unified Video-Action-Geometry World Modeling for Causal Panoramic Exploration](https://arxiv.org/abs/2612.03099) | Dongli Wu, Yinrui Ren, Jing OU, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.03099) / [pdf](https://arxiv.org/pdf/2612.03099) |
+| 2026-12-02 | [ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952) | Jan Stiefel, Arthur Alleaume, Jonathan Allen, et al. | cs.RO, cs.AI | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.02952) / [pdf](https://arxiv.org/pdf/2612.02952) |
+| 2026-12-01 | [3D reconstruction and phenotyping of plants in field conditions using drone-based and 360-degree panoramic imaging](https://arxiv.org/abs/2612.02831) | Shambhavi Joshi, Ashlyn Rairdin, Elizabeth Tranel, et al. | cs.CV, cs.GR | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.02831) / [pdf](https://arxiv.org/pdf/2612.02831) |
+| 2026-12-01 | [Investigating the Robustness of Multi-Model Driving Perception to a Joint Physical Patch](https://arxiv.org/abs/2612.02676) | Sergey Muravlev, Sergey Lavrushkin, Daniel Kanta, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.02676) / [pdf](https://arxiv.org/pdf/2612.02676) |
 | 2026-12-01 | [$\mathbf{D^4}$: Dense Depth from Differential Defocus](https://arxiv.org/abs/2612.02375) | Tianao Li, Mairui Li, Hongyu Wen, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.02375) / [pdf](https://arxiv.org/pdf/2612.02375) |
 | 2026-12-01 | [What and Where: Side-Decoupled Language-Image Pre-Training](https://arxiv.org/abs/2612.02243) | Jinghua Hou, Zhe Liu, Yuxiang Lu, et al. | cs.CV, cs.AI | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.02243) / [pdf](https://arxiv.org/pdf/2612.02243) |
 | 2026-12-01 | [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) | Chunyang Zhang, Chenxu Wang, Yehang Zhang, et al. | cs.RO | Transparent / Specular | [abs](https://arxiv.org/abs/2612.01893) / [pdf](https://arxiv.org/pdf/2612.01893) |

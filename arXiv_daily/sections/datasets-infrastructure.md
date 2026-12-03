@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-03 · **Papers:** 616 · **Unique arXiv IDs:** 616
+**Coverage:** 2025-01-01 to 2026-12-03 · **Papers:** 617 · **Unique arXiv IDs:** 617
 
 **Scope:** Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV
 
@@ -12,6 +12,7 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-02 | [WAMderer: Spatially Grounded World-Action Model for Coherent Traversals](https://arxiv.org/abs/2612.04359) | Siyoon Jin, Dahyun Chung, Deokhwa Kim, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.04359) / [pdf](https://arxiv.org/pdf/2612.04359) |
 | 2026-12-01 | [What if ...? Interventional Resimulation of Physical Interactions from Video](https://arxiv.org/abs/2612.02444) | Rui Zhang, Yuming Li, Yingbang Zang, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.02444) / [pdf](https://arxiv.org/pdf/2612.02444) |
 | 2026-12-01 | [From Demonstrations to Symbolic Planning: Robotic Scene Graph Generation via Symbolic-Consistent Temporal Abstraction](https://arxiv.org/abs/2612.01741) | Haoyi Zheng, Daniel Sliwowski, Dongheui Lee | cs.RO | Dataset | [abs](https://arxiv.org/abs/2612.01741) / [pdf](https://arxiv.org/pdf/2612.01741) |
 | 2026-12-01 | [SparTrack3D: Spatial Attention Distributions for Robust Tracking in 3D](https://arxiv.org/abs/2612.01257) | Mingqi Jiang, Aravindhan K Krishnan, Nilesh Suriyarachchi, et al. | cs.CV | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.01257) / [pdf](https://arxiv.org/pdf/2612.01257) |

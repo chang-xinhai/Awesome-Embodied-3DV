@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-03 · **Papers:** 1150 · **Unique arXiv IDs:** 1150
+**Coverage:** 2025-01-01 to 2026-12-03 · **Papers:** 1154 · **Unique arXiv IDs:** 1154
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
 
@@ -12,6 +12,10 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-02 | [SimSure: Towards Behavior Guarantees for Interactive 3D Assets](https://arxiv.org/abs/2612.04156) | Snehal Jauhri, Katharina Schmid, Matthias Nießner, et al. | cs.CV, cs.GR, cs.LG | Image / Text-to-3D, Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.04156) / [pdf](https://arxiv.org/pdf/2612.04156) |
+| 2026-12-02 | [PhysVerse: Deformable Simulation-Ready 4D World Modeling from Monocular Videos](https://arxiv.org/abs/2612.04049) | Changjing Liu, Yiming Huang, Beilei Cui, et al. | cs.CV | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.04049) / [pdf](https://arxiv.org/pdf/2612.04049) |
+| 2026-12-02 | [USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation](https://arxiv.org/abs/2612.03411) | Chuanrui Zhang, Duomin Wang, Zaijia Yang, et al. | cs.RO, cs.CV | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.03411) / [pdf](https://arxiv.org/pdf/2612.03411) |
+| 2026-12-02 | [AGPO: Anchor-guided progressive optimization for enhancing 3D Gaussian representations](https://arxiv.org/abs/2612.02955) | Jiaheng Xu, Rui Zhang, Xuran Zhao, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.02955) / [pdf](https://arxiv.org/pdf/2612.02955) |
 | 2026-12-01 | [GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion](https://arxiv.org/abs/2612.02454) | Runyi Yang, Mengjiao Ma, Letian Shi, et al. | cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2612.02454) / [pdf](https://arxiv.org/pdf/2612.02454) |
 | 2026-12-01 | [ARGO: Agentic Reconstruction of Physics-Grounded Growing Orchards from Videos](https://arxiv.org/abs/2612.01946) | Ruiming Du, Yiyuan Lin, Rundong Luo, et al. | cs.CV | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.01946) / [pdf](https://arxiv.org/pdf/2612.01946) |
 | 2026-12-01 | [Fire-Bust3r: Learning to Reconstruct and Resimulate Fire from a Single Video](https://arxiv.org/abs/2612.01843) | Tobias Sautter, Jan-Niklas Dihlmann, Hendrik P. A. Lensch | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.01843) / [pdf](https://arxiv.org/pdf/2612.01843) |
@@ -35,7 +39,7 @@
 | 2026-11-29 | [Trac3R: Pose-Grounded 3D Object Generative Reconstruction via Point Tracing](https://arxiv.org/abs/2611.39800) | Minghan Zhu, Michael Posa | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2611.39800) / [pdf](https://arxiv.org/pdf/2611.39800) |
 | 2026-11-29 | [Scribe3D: Turning VR Sketch Coordinates into Registered and Editable 3D Part Programs without Training or 2D Detours](https://arxiv.org/abs/2611.39576) | Yichen Yu, Qiao Jin | cs.CV, cs.GR, cs.HC | Image / Text-to-3D | [abs](https://arxiv.org/abs/2611.39576) / [pdf](https://arxiv.org/pdf/2611.39576) |
 | 2026-11-28 | [WorldSmith: Unified Agentic 3D and 4D Content Creation](https://arxiv.org/abs/2611.38609) | Ke Gui, Ru Zhang, Saining Zhang, et al. | cs.CV | Image / Text-to-3D, Scene / World Generation | [abs](https://arxiv.org/abs/2611.38609) / [pdf](https://arxiv.org/pdf/2611.38609) |
-| 2026-11-27 | [WorldEdge: Persistent Task-Driven World Expansion](https://arxiv.org/abs/2611.38361) | Liantian Shan, Runyi Yang, Yang Zhang, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2611.38361) / [pdf](https://arxiv.org/pdf/2611.38361) |
+| 2026-11-27 | [WorldEdge: Persistent Task-Driven World Expansion](https://arxiv.org/abs/2611.38361) | Liantian Shan, Runyi Yang, Yang Zhang, et al. | cs.CV, cs.AI | Image / Text-to-3D | [abs](https://arxiv.org/abs/2611.38361) / [pdf](https://arxiv.org/pdf/2611.38361) |
 | 2026-11-27 | [WIS3R: Watermarking Images with Zero-Shot Survival across 3D Reconstructors](https://arxiv.org/abs/2611.38206) | Akis Iochanas, Nikitas Chatzis, Marios Loizou, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2611.38206) / [pdf](https://arxiv.org/pdf/2611.38206) |
 | 2026-11-27 | [Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image](https://arxiv.org/abs/2611.37929) | Congyi Fan, Dezhi Zhu, Youtian Lin, et al. | cs.CV, cs.AI | Image / Text-to-3D, Scene / World Generation | [abs](https://arxiv.org/abs/2611.37929) / [pdf](https://arxiv.org/pdf/2611.37929) |
 | 2026-11-27 | [RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation](https://arxiv.org/abs/2611.37700) | Haifeng Zhang, Yuchen Wang, Yuchen Bian, et al. | cs.RO, cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2611.37700) / [pdf](https://arxiv.org/pdf/2611.37700) |
