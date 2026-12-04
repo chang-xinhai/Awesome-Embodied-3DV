@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-04 · **Papers:** 2055 · **Unique arXiv IDs:** 2055
+**Coverage:** 2025-01-01 to 2026-12-04 · **Papers:** 2062 · **Unique arXiv IDs:** 2062
 
 **Scope:** Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics
 
@@ -12,6 +12,13 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-03 | [EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture](https://arxiv.org/abs/2612.06320) | Wataru Ikeda, Ryosuke Hori, Mariko Isogawa, et al. | cs.CV | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.06320) / [pdf](https://arxiv.org/pdf/2612.06320) |
+| 2026-12-03 | [LayersAsFrames: Image Layer Decomposition as Video Generation](https://arxiv.org/abs/2612.06004) | Raghudeep Gadde, Manushree Vasu, Varun Jampani, et al. | cs.CV | Transparent / Specular | [abs](https://arxiv.org/abs/2612.06004) / [pdf](https://arxiv.org/pdf/2612.06004) |
+| 2026-12-03 | [Padding Picks a Corner: Understanding and Mitigating the Corner Sink in Hierarchical Vision Transformers](https://arxiv.org/abs/2612.05489) | Ziang Fu, Yanbin Liu, Xiaolin Zhang, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.05489) / [pdf](https://arxiv.org/pdf/2612.05489) |
+| 2026-12-03 | [NavBrain-VLN: A Self-Evolving and Collaborative System for Vision-Language Navigation](https://arxiv.org/abs/2612.05398) | Yunjie Wang, Jiahui Yang, Jinglong Wang, et al. | cs.RO, cs.AI | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.05398) / [pdf](https://arxiv.org/pdf/2612.05398) |
+| 2026-12-03 | [PalmEV: Edge AI for Confined-Space Navigation on a Palm-Sized Drone Using Monocular Embedded Event-Based Vision](https://arxiv.org/abs/2612.05193) | Zhitao Yu, Ebrahim Aleem, Aiqi Hu, et al. | cs.RO | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.05193) / [pdf](https://arxiv.org/pdf/2612.05193) |
+| 2026-12-02 | [4Sight: Feed-Forward 4D Reconstruction in the Dark](https://arxiv.org/abs/2612.04715) | Ruirui Lin, Joanne Lin, David Bull, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.04715) / [pdf](https://arxiv.org/pdf/2612.04715) |
+| 2026-12-02 | [Learning from kinodynamic demonstrations for robotic selective fruit harvesting](https://arxiv.org/abs/2612.04687) | Alejandro Velasquez, Cindy Grimm, Joseph R. Davidson | cs.RO | Active Imaging | [abs](https://arxiv.org/abs/2612.04687) / [pdf](https://arxiv.org/pdf/2612.04687) |
 | 2026-12-02 | [LoP3R: Long Sequence Panoramic 3D Reconstruction](https://arxiv.org/abs/2612.04356) | Mungyeom Kim, Jahyeok Koo, Jongmin Lee, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.04356) / [pdf](https://arxiv.org/pdf/2612.04356) |
 | 2026-12-02 | [Robot Only Looks Once: Advancing ERP-Native Open-Vocabulary Panoramic Referring Segmentation for Embodied Target Acquisition and Inspection](https://arxiv.org/abs/2612.04024) | Yunxiao Yang, Kai Luo, Haoran Lin, et al. | cs.CV, cs.RO, eess.IV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.04024) / [pdf](https://arxiv.org/pdf/2612.04024) |
 | 2026-12-02 | [EcoLGS: Economical Language Gaussian Splatting for 3D Semantic Understanding](https://arxiv.org/abs/2612.03828) | Mengjiao Ma, Deheng Zhang, Xiaoye Wang, et al. | cs.CV | Dense 3D Semantics | [abs](https://arxiv.org/abs/2612.03828) / [pdf](https://arxiv.org/pdf/2612.03828) |

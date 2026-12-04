@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-04 · **Papers:** 617 · **Unique arXiv IDs:** 617
+**Coverage:** 2025-01-01 to 2026-12-04 · **Papers:** 620 · **Unique arXiv IDs:** 620
 
 **Scope:** Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV
 
@@ -12,6 +12,9 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-03 | [ArtField: Novel View Synthesis with Articulated Motion via Implicit Neural Representations](https://arxiv.org/abs/2612.05011) | Lian Fu, Shuxiang Xie, Itsuki Hirako, et al. | cs.CV | Dataset, Simulator / Toolchain | [abs](https://arxiv.org/abs/2612.05011) / [pdf](https://arxiv.org/pdf/2612.05011) |
+| 2026-12-02 | [HOD: The Hyperspectral Object Dataset](https://arxiv.org/abs/2612.04602) | Enis Baty, Christopher Thirgood, Simon Hadfield | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.04602) / [pdf](https://arxiv.org/pdf/2612.04602) |
+| 2026-12-02 | [D-FCGS++: Enhanced Feedforward Compression of Dynamic Gaussian Splatting for Streamable Free-Viewpoint Videos](https://arxiv.org/abs/2612.04449) | Zhengxue Cheng, Tingxi Chen, Wenkang Zhang, et al. | eess.IV, cs.CV, cs.MM | Dataset | [abs](https://arxiv.org/abs/2612.04449) / [pdf](https://arxiv.org/pdf/2612.04449) |
 | 2026-12-02 | [WAMderer: Spatially Grounded World-Action Model for Coherent Traversals](https://arxiv.org/abs/2612.04359) | Siyoon Jin, Dahyun Chung, Deokhwa Kim, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.04359) / [pdf](https://arxiv.org/pdf/2612.04359) |
 | 2026-12-01 | [What if ...? Interventional Resimulation of Physical Interactions from Video](https://arxiv.org/abs/2612.02444) | Rui Zhang, Yuming Li, Yingbang Zang, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.02444) / [pdf](https://arxiv.org/pdf/2612.02444) |
 | 2026-12-01 | [From Demonstrations to Symbolic Planning: Robotic Scene Graph Generation via Symbolic-Consistent Temporal Abstraction](https://arxiv.org/abs/2612.01741) | Haoyi Zheng, Daniel Sliwowski, Dongheui Lee | cs.RO | Dataset | [abs](https://arxiv.org/abs/2612.01741) / [pdf](https://arxiv.org/pdf/2612.01741) |

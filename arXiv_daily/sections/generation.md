@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-04 · **Papers:** 1154 · **Unique arXiv IDs:** 1154
+**Coverage:** 2025-01-01 to 2026-12-04 · **Papers:** 1162 · **Unique arXiv IDs:** 1162
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
 
@@ -12,6 +12,14 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-03 | [PlanSimArt: Image-Grounded Structural Planning with a Multimodal Large Language Model for Simulation-Ready Articulated Asset Generation](https://arxiv.org/abs/2612.06124) | Xiaoye Wang, Yang Miao, Runyi Yang, et al. | cs.CV | Part / Articulated Asset, Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.06124) / [pdf](https://arxiv.org/pdf/2612.06124) |
+| 2026-12-03 | [DuetCrafter: Agentic Hybrid 3D Modeling with Geometric Tools for High-Fidelity Mesh Generation](https://arxiv.org/abs/2612.06105) | Jiarui Liu, Weiyu Li, Xiao Chen, et al. | cs.CV | Image / Text-to-3D, Part / Articulated Asset | [abs](https://arxiv.org/abs/2612.06105) / [pdf](https://arxiv.org/pdf/2612.06105) |
+| 2026-12-03 | [A2O: Asset-to-Occupancy for Vision-Only Semantic 3D Occupancy Auto-Labeling](https://arxiv.org/abs/2612.05727) | Konyul Park, Daehun Kim, Joonwon Choi, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.05727) / [pdf](https://arxiv.org/pdf/2612.05727) |
+| 2026-12-03 | [TopoRefine: Geometry-Guided Topology Refinement for Native 3D Generation](https://arxiv.org/abs/2612.05606) | Dongfang Sun, Xianze Fang, Jingnan Gao, et al. | cs.GR, cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.05606) / [pdf](https://arxiv.org/pdf/2612.05606) |
+| 2026-12-03 | [ContiStyle3D: Continuous Reference-Guided 3D Stylization with Texture-Color Control](https://arxiv.org/abs/2612.05511) | Kangneng Zhou, Tao Wu, Linxuan Li, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.05511) / [pdf](https://arxiv.org/pdf/2612.05511) |
+| 2026-12-03 | [A Simulation Framework for Evaluating Deep-Sea Nodule Collection Using Digital Asset Decoupling and Robot-Centric Streaming](https://arxiv.org/abs/2612.05073) | Shimin Yu, Can Xue, Changhong He, et al. | cs.RO | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.05073) / [pdf](https://arxiv.org/pdf/2612.05073) |
+| 2026-12-03 | [ArticuLatent: Grounding Articulation in Generative Latent Space](https://arxiv.org/abs/2612.04937) | Jiayi Liu, Bowen Wen, Zixi Liu, et al. | cs.CV | Image / Text-to-3D, Part / Articulated Asset | [abs](https://arxiv.org/abs/2612.04937) / [pdf](https://arxiv.org/pdf/2612.04937) |
+| 2026-12-03 | [BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation](https://arxiv.org/abs/2612.04855) | Weikai Huang, An Yan, Luyu Yang, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.04855) / [pdf](https://arxiv.org/pdf/2612.04855) |
 | 2026-12-02 | [SimSure: Towards Behavior Guarantees for Interactive 3D Assets](https://arxiv.org/abs/2612.04156) | Snehal Jauhri, Katharina Schmid, Matthias Nießner, et al. | cs.CV, cs.GR, cs.LG | Image / Text-to-3D, Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.04156) / [pdf](https://arxiv.org/pdf/2612.04156) |
 | 2026-12-02 | [PhysVerse: Deformable Simulation-Ready 4D World Modeling from Monocular Videos](https://arxiv.org/abs/2612.04049) | Changjing Liu, Yiming Huang, Beilei Cui, et al. | cs.CV | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.04049) / [pdf](https://arxiv.org/pdf/2612.04049) |
 | 2026-12-02 | [USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation](https://arxiv.org/abs/2612.03411) | Chuanrui Zhang, Duomin Wang, Zaijia Yang, et al. | cs.RO, cs.CV | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.03411) / [pdf](https://arxiv.org/pdf/2612.03411) |
