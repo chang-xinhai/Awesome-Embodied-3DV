@@ -2,7 +2,7 @@
 
 > A high-recall candidate archive for manual curation into [Awesome-Embodied-3DV](../README.md). It is intentionally broader than the curated list.
 
-**Coverage:** 2025-01-01 to 2026-12-03 · **Unique papers:** 11056
+**Coverage:** 2025-01-01 to 2026-12-04 · **Unique papers:** 11056
 
 ## Sections
 

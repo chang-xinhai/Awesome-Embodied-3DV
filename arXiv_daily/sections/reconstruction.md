@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-03 · **Papers:** 3466 · **Unique arXiv IDs:** 3466
+**Coverage:** 2025-01-01 to 2026-12-04 · **Papers:** 3466 · **Unique arXiv IDs:** 3466
 
 **Scope:** Object and scene recovery, feed-forward geometry, mapping, SLAM, and dynamic reconstruction
 

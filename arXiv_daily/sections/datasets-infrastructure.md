@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-03 · **Papers:** 617 · **Unique arXiv IDs:** 617
+**Coverage:** 2025-01-01 to 2026-12-04 · **Papers:** 617 · **Unique arXiv IDs:** 617
 
 **Scope:** Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV
 
