@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-04 · **Papers:** 1162 · **Unique arXiv IDs:** 1162
+**Coverage:** 2025-01-01 to 2026-12-05 · **Papers:** 1162 · **Unique arXiv IDs:** 1162
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
 
