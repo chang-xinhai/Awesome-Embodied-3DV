@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-07 · **Papers:** 3110 · **Unique arXiv IDs:** 3110
+**Coverage:** 2025-01-01 to 2026-12-07 · **Papers:** 3125 · **Unique arXiv IDs:** 3125
 
 **Scope:** Persistent 3D scene state, scene graphs, agent grounding, interaction, and sim-to-real
 
@@ -12,6 +12,21 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-04 | [Denoising Predictive Coding: End-to-End Generative World Models](https://arxiv.org/abs/2612.07941) | Dongwon Kim, Yeho Gwon, Gawon Seo, et al. | cs.CV, cs.AI, cs.RO | World Model | [abs](https://arxiv.org/abs/2612.07941) / [pdf](https://arxiv.org/pdf/2612.07941) |
+| 2026-12-04 | [Beyond Pixels: Grounding Video World Models with State-Centric Information](https://arxiv.org/abs/2612.07837) | Alyx Liao, Vaclav Volhejn, Amelie Royer | cs.CV, cs.AI | World Model | [abs](https://arxiv.org/abs/2612.07837) / [pdf](https://arxiv.org/pdf/2612.07837) |
+| 2026-12-04 | [MaskWM: Object-Centric World Modeling via Mask-Derived Geometry](https://arxiv.org/abs/2612.07627) | Kyungrae Kang, Hyunuk Shin, Dongwon Kim, et al. | cs.CV | World Model | [abs](https://arxiv.org/abs/2612.07627) / [pdf](https://arxiv.org/pdf/2612.07627) |
+| 2026-12-04 | [SpatialMem: Object-Level 3D Memory Boosts Spatial Understanding from Monocular Videos](https://arxiv.org/abs/2612.07511) | You Li, Kaiwen Duan, Lingxi Xie, et al. | cs.CV | 3D Grounding / Memory | [abs](https://arxiv.org/abs/2612.07511) / [pdf](https://arxiv.org/pdf/2612.07511) |
+| 2026-12-04 | [FieldProbe: Evidence-Grounded Composition of Hidden Force Fields in World Models](https://arxiv.org/abs/2612.07343) | Ruiqi Wang, Jingtong Hu | cs.LG, cs.AI, cs.CV | World Model | [abs](https://arxiv.org/abs/2612.07343) / [pdf](https://arxiv.org/pdf/2612.07343) |
+| 2026-12-04 | [Compositional Embodied World Models via Implicit Coupling](https://arxiv.org/abs/2612.07233) | Shaopeng Yi, Chunyan Wang, Wei Dong | cs.RO | World Model | [abs](https://arxiv.org/abs/2612.07233) / [pdf](https://arxiv.org/pdf/2612.07233) |
+| 2026-12-04 | [EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model](https://arxiv.org/abs/2612.07016) | Yitong Li, Zhen Luo, Luyang Mei, et al. | cs.RO | World Model, Sim-to-Real | [abs](https://arxiv.org/abs/2612.07016) / [pdf](https://arxiv.org/pdf/2612.07016) |
+| 2026-12-04 | [PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution](https://arxiv.org/abs/2612.06903) | Hanrui Xu, Zongji Yu, Bo Peng, et al. | cs.AI | World Model | [abs](https://arxiv.org/abs/2612.06903) / [pdf](https://arxiv.org/pdf/2612.06903) |
+| 2026-12-04 | [$Φ$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation](https://arxiv.org/abs/2612.06836) | Shuaiyang Xie, Jingyi Zhang, Yuxi Wang, et al. | cs.RO | World Model | [abs](https://arxiv.org/abs/2612.06836) / [pdf](https://arxiv.org/pdf/2612.06836) |
+| 2026-12-04 | [GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models](https://arxiv.org/abs/2612.06802) | Zhuolun Zhong, Yaolin Wang, Fengyuan Zuo, et al. | cs.RO, cs.AI, cs.LG | 3D Grounding / Memory | [abs](https://arxiv.org/abs/2612.06802) / [pdf](https://arxiv.org/pdf/2612.06802) |
+| 2026-12-04 | [World Model Predictive Safety Filtering](https://arxiv.org/abs/2612.06735) | Madison Bland, Albert Lin, Joseph Bruno, et al. | cs.RO | World Model | [abs](https://arxiv.org/abs/2612.06735) / [pdf](https://arxiv.org/pdf/2612.06735) |
+| 2026-12-03 | [Ithaca: Geometry-Aware 3D Memory for Revisiting Generated Worlds](https://arxiv.org/abs/2612.06631) | Yingwei Song, Kelly Peng, Yuan Gao, et al. | cs.CV, cs.LG | World Model, 3D Grounding / Memory | [abs](https://arxiv.org/abs/2612.06631) / [pdf](https://arxiv.org/pdf/2612.06631) |
+| 2026-12-03 | [Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands via Self-Consistency under Contact Constraints](https://arxiv.org/abs/2612.06487) | Leon Sievers, Berthold Bäuml | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.06487) / [pdf](https://arxiv.org/pdf/2612.06487) |
+| 2026-12-03 | [MemCWM: Memory for Revisits in Code World Models](https://arxiv.org/abs/2612.06486) | Duy Le Dinh Anh, Tingting Liao, Dequan Yang, et al. | cs.CV | World Model | [abs](https://arxiv.org/abs/2612.06486) / [pdf](https://arxiv.org/pdf/2612.06486) |
+| 2026-12-03 | [$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation](https://arxiv.org/abs/2612.06431) | Hongyi Jing, Jionghao Wang, Songlin Wei, et al. | cs.RO | World Model | [abs](https://arxiv.org/abs/2612.06431) / [pdf](https://arxiv.org/pdf/2612.06431) |
 | 2026-12-03 | [Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](https://arxiv.org/abs/2612.06312) | Jerry Xiong, Ying Shen, Ismini Lourentzou | cs.CV, cs.AI | World Model | [abs](https://arxiv.org/abs/2612.06312) / [pdf](https://arxiv.org/pdf/2612.06312) |
 | 2026-12-03 | [RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos](https://arxiv.org/abs/2612.06297) | Mingfei Chen, Amrita Mazumdar, Elie Aljalbout, et al. | cs.RO, cs.AI, cs.CV | Sim-to-Real | [abs](https://arxiv.org/abs/2612.06297) / [pdf](https://arxiv.org/pdf/2612.06297) |
 | 2026-12-03 | [Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients](https://arxiv.org/abs/2612.06199) | Tianhao Zang, Pengfei Zhou, Hanyu Zhou, et al. | cs.RO | World Model, Interaction / Affordance | [abs](https://arxiv.org/abs/2612.06199) / [pdf](https://arxiv.org/pdf/2612.06199) |

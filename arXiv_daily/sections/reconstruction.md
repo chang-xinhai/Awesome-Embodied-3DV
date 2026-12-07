@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-07 · **Papers:** 3482 · **Unique arXiv IDs:** 3482
+**Coverage:** 2025-01-01 to 2026-12-07 · **Papers:** 3493 · **Unique arXiv IDs:** 3493
 
 **Scope:** Object and scene recovery, feed-forward geometry, mapping, SLAM, and dynamic reconstruction
 
@@ -12,6 +12,17 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-04 | [ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction](https://arxiv.org/abs/2612.07983) | Jaehyeok Kim, Dan Xu | cs.CV, cs.GR | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.07983) / [pdf](https://arxiv.org/pdf/2612.07983) |
+| 2026-12-04 | [SDFer: A Feed Forward Signed Distance Function Model](https://arxiv.org/abs/2612.07916) | Vikram Anantha, Seth Isaacson, Ram Vasudevan | cs.CV | Feed-Forward Geometry | [abs](https://arxiv.org/abs/2612.07916) / [pdf](https://arxiv.org/pdf/2612.07916) |
+| 2026-12-04 | [SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction](https://arxiv.org/abs/2612.07278) | Zheng Fang, Hongyang He, Daizong Liu, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.07278) / [pdf](https://arxiv.org/pdf/2612.07278) |
+| 2026-12-04 | [GSteeR: Steering Feed-Forward Gaussian Splatting with Ray-Space Gradient Feedback](https://arxiv.org/abs/2612.07225) | Minh-Quan Viet Bui, Jaeho Moon, Jeonghwan Yun, et al. | cs.CV | Feed-Forward Geometry | [abs](https://arxiv.org/abs/2612.07225) / [pdf](https://arxiv.org/pdf/2612.07225) |
+| 2026-12-04 | [LiV3R: Unified Feed-Forward Transformer for Universal Registration Across LiDAR and Vision](https://arxiv.org/abs/2612.07129) | Toyozo Shimada, Kenji Koide, Aoki Takanose, et al. | cs.CV, cs.RO | Feed-Forward Geometry, Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.07129) / [pdf](https://arxiv.org/pdf/2612.07129) |
+| 2026-12-04 | [EventGS-SLAM: Event-Guided RGB-D Gaussian Splatting SLAM under Motion Blur and Low Illumination](https://arxiv.org/abs/2612.06921) | Tianchen Deng, Zihao Tang, Xinbu Zhou, et al. | cs.CV, cs.RO | Mapping / SLAM | [abs](https://arxiv.org/abs/2612.06921) / [pdf](https://arxiv.org/pdf/2612.06921) |
+| 2026-12-04 | [StructArt: Dense-to-Structural Representation and Learning for Physical Articulation Inference](https://arxiv.org/abs/2612.06891) | Haiyan Sun, Dan Wang, Xinrui Cui | cs.CV | Object / Scene Reconstruction, Multi-View Geometry | [abs](https://arxiv.org/abs/2612.06891) / [pdf](https://arxiv.org/pdf/2612.06891) |
+| 2026-12-04 | [PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association](https://arxiv.org/abs/2612.06674) | Chi-Shiang Gau, Konstantinos D. Polyzos, Amirhosein Javadi, et al. | cs.CV, cs.AI | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.06674) / [pdf](https://arxiv.org/pdf/2612.06674) |
+| 2026-12-04 | [FOCUS: Fixation from Omnidirectional Capture of Unconstrained Subjects](https://arxiv.org/abs/2612.06670) | Moneish Kumar, Andrew Saba, Angelina Mitchell, et al. | cs.CV | Object / Scene Reconstruction, Multi-View Geometry | [abs](https://arxiv.org/abs/2612.06670) / [pdf](https://arxiv.org/pdf/2612.06670) |
+| 2026-12-03 | [Robust3R: Feed-Forward 3D Reconstruction from Unreliable Multimodal Data](https://arxiv.org/abs/2612.06591) | Ramil Khafizov, Artem Komarichev, Ruslan Rakhimov, et al. | cs.CV | Feed-Forward Geometry, Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.06591) / [pdf](https://arxiv.org/pdf/2612.06591) |
+| 2026-12-03 | [OmniSVIn: Omnidirectional Underwater Visual-Inertial SLAM](https://arxiv.org/abs/2612.06509) | Jinyuan Guo, Ioannis Rekleitis | cs.RO | Mapping / SLAM | [abs](https://arxiv.org/abs/2612.06509) / [pdf](https://arxiv.org/pdf/2612.06509) |
 | 2026-12-03 | [Clay4D: A Video Dataset of Whole-Body and Hand Interactions with Deforming Clay](https://arxiv.org/abs/2612.06274) | Zhewen Zheng, Simon Minami, Jyun-Ting Song, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.06274) / [pdf](https://arxiv.org/pdf/2612.06274) |
 | 2026-12-03 | [Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes](https://arxiv.org/abs/2612.06255) | Gaia Borghi, João Carlos Virgolino Soares, Claudio Semini | cs.CV, cs.RO | Mapping / SLAM | [abs](https://arxiv.org/abs/2612.06255) / [pdf](https://arxiv.org/pdf/2612.06255) |
 | 2026-12-03 | [CADRoom3D: One Image, Shared Geometry, Structured Rooms](https://arxiv.org/abs/2612.06233) | Can Gümeli, Weihang Li, Luca Collorone, et al. | cs.CV, cs.GR, cs.LG | Feed-Forward Geometry | [abs](https://arxiv.org/abs/2612.06233) / [pdf](https://arxiv.org/pdf/2612.06233) |

@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-07 · **Papers:** 1162 · **Unique arXiv IDs:** 1162
+**Coverage:** 2025-01-01 to 2026-12-07 · **Papers:** 1165 · **Unique arXiv IDs:** 1165
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
 
@@ -12,6 +12,9 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-04 | [StructArt: Dense-to-Structural Representation and Learning for Physical Articulation Inference](https://arxiv.org/abs/2612.06891) | Haiyan Sun, Dan Wang, Xinrui Cui | cs.CV | Part / Articulated Asset | [abs](https://arxiv.org/abs/2612.06891) / [pdf](https://arxiv.org/pdf/2612.06891) |
+| 2026-12-03 | [Discovering 3D Symmetries via Geometric Consistency](https://arxiv.org/abs/2612.06421) | Nicolás Violante, Thibault Groueix, Thomas Leimkühler, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.06421) / [pdf](https://arxiv.org/pdf/2612.06421) |
+| 2026-12-03 | [Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video](https://arxiv.org/abs/2612.06393) | Angel Y. He, Andrea Vedaldi, Zeren Jiang | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.06393) / [pdf](https://arxiv.org/pdf/2612.06393) |
 | 2026-12-03 | [PlanSimArt: Image-Grounded Structural Planning with a Multimodal Large Language Model for Simulation-Ready Articulated Asset Generation](https://arxiv.org/abs/2612.06124) | Xiaoye Wang, Yang Miao, Runyi Yang, et al. | cs.CV | Part / Articulated Asset, Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.06124) / [pdf](https://arxiv.org/pdf/2612.06124) |
 | 2026-12-03 | [DuetCrafter: Agentic Hybrid 3D Modeling with Geometric Tools for High-Fidelity Mesh Generation](https://arxiv.org/abs/2612.06105) | Jiarui Liu, Weiyu Li, Xiao Chen, et al. | cs.CV | Image / Text-to-3D, Part / Articulated Asset | [abs](https://arxiv.org/abs/2612.06105) / [pdf](https://arxiv.org/pdf/2612.06105) |
 | 2026-12-03 | [A2O: Asset-to-Occupancy for Vision-Only Semantic 3D Occupancy Auto-Labeling](https://arxiv.org/abs/2612.05727) | Konyul Park, Daehun Kim, Joonwon Choi, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.05727) / [pdf](https://arxiv.org/pdf/2612.05727) |

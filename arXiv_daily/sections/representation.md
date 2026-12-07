@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-07 · **Papers:** 3482 · **Unique arXiv IDs:** 3482
+**Coverage:** 2025-01-01 to 2026-12-07 · **Papers:** 3493 · **Unique arXiv IDs:** 3493
 
 **Scope:** Gaussian, neural-implicit, mesh, point, voxel, and dynamic scene representations
 
@@ -12,6 +12,17 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-04 | [ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction](https://arxiv.org/abs/2612.07983) | Jaehyeok Kim, Dan Xu | cs.CV, cs.GR | Radiance Field / NeRF | [abs](https://arxiv.org/abs/2612.07983) / [pdf](https://arxiv.org/pdf/2612.07983) |
+| 2026-12-04 | [SDFer: A Feed Forward Signed Distance Function Model](https://arxiv.org/abs/2612.07916) | Vikram Anantha, Seth Isaacson, Ram Vasudevan | cs.CV | Neural Implicit / SDF | [abs](https://arxiv.org/abs/2612.07916) / [pdf](https://arxiv.org/pdf/2612.07916) |
+| 2026-12-04 | [One Parametric CAD for a Whole Part Family: Training-Free Joint 6D Pose and Continuous Dimension Estimation from RGB-D for Industrial Sorting and Depalletizing](https://arxiv.org/abs/2612.07733) | Jinpeng Han, Jincheng Han, Yue Cao, et al. | cs.CV | Neural Implicit / SDF | [abs](https://arxiv.org/abs/2612.07733) / [pdf](https://arxiv.org/pdf/2612.07733) |
+| 2026-12-04 | [DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze](https://arxiv.org/abs/2612.07516) | Xiangwei Shi, Jan van Gemert | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.07516) / [pdf](https://arxiv.org/pdf/2612.07516) |
+| 2026-12-04 | [GSteeR: Steering Feed-Forward Gaussian Splatting with Ray-Space Gradient Feedback](https://arxiv.org/abs/2612.07225) | Minh-Quan Viet Bui, Jaeho Moon, Jeonghwan Yun, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.07225) / [pdf](https://arxiv.org/pdf/2612.07225) |
+| 2026-12-04 | [3D gaussian splatting in construction - fundamentals and applications](https://arxiv.org/abs/2612.07166) | Niels Bartels, Urs Riedlinger, Georgios Toubekis, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.07166) / [pdf](https://arxiv.org/pdf/2612.07166) |
+| 2026-12-04 | [A natural language interface for urban 3DGS scene representations using large language models](https://arxiv.org/abs/2612.07126) | Benjamin Kahl, Marcus Hebel, Michael Arens | cs.CV, cs.AI | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.07126) / [pdf](https://arxiv.org/pdf/2612.07126) |
+| 2026-12-04 | [EventGS-SLAM: Event-Guided RGB-D Gaussian Splatting SLAM under Motion Blur and Low Illumination](https://arxiv.org/abs/2612.06921) | Tianchen Deng, Zihao Tang, Xinbu Zhou, et al. | cs.CV, cs.RO | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.06921) / [pdf](https://arxiv.org/pdf/2612.06921) |
+| 2026-12-04 | [Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam](https://arxiv.org/abs/2612.06914) | Dawoon Jeong, Donghyun Lee, Soonho Kim, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.06914) / [pdf](https://arxiv.org/pdf/2612.06914) |
+| 2026-12-04 | [StructArt: Dense-to-Structural Representation and Learning for Physical Articulation Inference](https://arxiv.org/abs/2612.06891) | Haiyan Sun, Dan Wang, Xinrui Cui | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.06891) / [pdf](https://arxiv.org/pdf/2612.06891) |
+| 2026-12-03 | [GraLagGS: Physics-Aware Graph Lagrangian Dynamics for Predictive 3D Gaussian Splatting](https://arxiv.org/abs/2612.06543) | Shogo Sato, Shoichiro Takeda, Takuhiro Kaneko, et al. | cs.CV | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.06543) / [pdf](https://arxiv.org/pdf/2612.06543) |
 | 2026-12-03 | [HeSIV: Heterogeneous System Identification from Videos](https://arxiv.org/abs/2612.06279) | Zhewen Zheng, Yuner Zhang, Chujun Tang, et al. | cs.CV | Radiance Field / NeRF | [abs](https://arxiv.org/abs/2612.06279) / [pdf](https://arxiv.org/pdf/2612.06279) |
 | 2026-12-03 | [Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes](https://arxiv.org/abs/2612.06255) | Gaia Borghi, João Carlos Virgolino Soares, Claudio Semini | cs.CV, cs.RO | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.06255) / [pdf](https://arxiv.org/pdf/2612.06255) |
 | 2026-12-03 | [KeyLoc: Keypoints, Not Gaussians, as Landmarks for Visual Relocalization](https://arxiv.org/abs/2612.05821) | Wenlei Yang, Alessio Mazzucchelli, Elisa Ricci, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.05821) / [pdf](https://arxiv.org/pdf/2612.05821) |

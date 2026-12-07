@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-07 · **Papers:** 2062 · **Unique arXiv IDs:** 2062
+**Coverage:** 2025-01-01 to 2026-12-07 · **Papers:** 2071 · **Unique arXiv IDs:** 2071
 
 **Scope:** Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics
 
@@ -12,6 +12,15 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-04 | [Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies](https://arxiv.org/abs/2612.07812) | Xuefeng Jiang, Zibin Geng, Yuan Ma, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.07812) / [pdf](https://arxiv.org/pdf/2612.07812) |
+| 2026-12-04 | [Launch Adapter Ring Detection and Pose Estimation for Robotic Grasping of In-Orbit Targets](https://arxiv.org/abs/2612.07356) | Kirimamuni Supuni Kaveendya, Lina Maria Amaya-Mejia, Mohatashem Reyaz Makhdoomi, et al. | cs.RO, cs.CV | Transparent / Specular | [abs](https://arxiv.org/abs/2612.07356) / [pdf](https://arxiv.org/pdf/2612.07356) |
+| 2026-12-04 | [PRG-GDRNet: Physics- and Reliability-Guided Monocular Spacecraft 6D Pose Estimation across Hardware-in-the-Loop Domain Gaps](https://arxiv.org/abs/2612.07141) | Zongwu Xie, Yonglong Zhang, Yifan Yang, et al. | cs.CV | Transparent / Specular | [abs](https://arxiv.org/abs/2612.07141) / [pdf](https://arxiv.org/pdf/2612.07141) |
+| 2026-12-04 | [Minding in 360$^\circ$: Perceiving and Predicting Beyond the 2D Plane for Omni-Scene Understanding](https://arxiv.org/abs/2612.06828) | Yuan Liu, Xuecai Hu, Yong Wang, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.06828) / [pdf](https://arxiv.org/pdf/2612.06828) |
+| 2026-12-04 | [Visual Autoregressive Modeling Through Online Multi-Scale Preference Optimization for Low-Level Image Perception](https://arxiv.org/abs/2612.06785) | Ziqi Zhou, Jiamian Wang, Chen Qiu, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.06785) / [pdf](https://arxiv.org/pdf/2612.06785) |
+| 2026-12-04 | [AffineUp: Rethinking Feature Upsampling through Supervision and Representation](https://arxiv.org/abs/2612.06770) | Yiming Ma, Lixu Wang, Jianzhi Teng, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.06770) / [pdf](https://arxiv.org/pdf/2612.06770) |
+| 2026-12-04 | [On Panorama Generation with Pose-Conditioned Diffusion Models](https://arxiv.org/abs/2612.06663) | Simon Coessens, Akash Malhotra, Nacéra Seghouani | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.06663) / [pdf](https://arxiv.org/pdf/2612.06663) |
+| 2026-12-03 | [Robust3R: Feed-Forward 3D Reconstruction from Unreliable Multimodal Data](https://arxiv.org/abs/2612.06591) | Ramil Khafizov, Artem Komarichev, Ruslan Rakhimov, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.06591) / [pdf](https://arxiv.org/pdf/2612.06591) |
+| 2026-12-03 | [OmniSVIn: Omnidirectional Underwater Visual-Inertial SLAM](https://arxiv.org/abs/2612.06509) | Jinyuan Guo, Ioannis Rekleitis | cs.RO | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.06509) / [pdf](https://arxiv.org/pdf/2612.06509) |
 | 2026-12-03 | [EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture](https://arxiv.org/abs/2612.06320) | Wataru Ikeda, Ryosuke Hori, Mariko Isogawa, et al. | cs.CV | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.06320) / [pdf](https://arxiv.org/pdf/2612.06320) |
 | 2026-12-03 | [LayersAsFrames: Image Layer Decomposition as Video Generation](https://arxiv.org/abs/2612.06004) | Raghudeep Gadde, Manushree Vasu, Varun Jampani, et al. | cs.CV | Transparent / Specular | [abs](https://arxiv.org/abs/2612.06004) / [pdf](https://arxiv.org/pdf/2612.06004) |
 | 2026-12-03 | [Padding Picks a Corner: Understanding and Mitigating the Corner Sink in Hierarchical Vision Transformers](https://arxiv.org/abs/2612.05489) | Ziang Fu, Yanbin Liu, Xiaolin Zhang, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.05489) / [pdf](https://arxiv.org/pdf/2612.05489) |

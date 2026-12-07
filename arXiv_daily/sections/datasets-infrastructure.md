@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-07 · **Papers:** 620 · **Unique arXiv IDs:** 620
+**Coverage:** 2025-01-01 to 2026-12-07 · **Papers:** 623 · **Unique arXiv IDs:** 623
 
 **Scope:** Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV
 
@@ -12,6 +12,9 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-04 | [VDSG: Towards Comprehensive Dense Video Caption Evaluation for Vision-Language Models via Video Directed Scene Graphs](https://arxiv.org/abs/2612.07641) | Runpeng Wang, Ruibin Wang, Xinhai Zhao, et al. | cs.CV, cs.CL | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.07641) / [pdf](https://arxiv.org/pdf/2612.07641) |
+| 2026-12-04 | [PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association](https://arxiv.org/abs/2612.06674) | Chi-Shiang Gau, Konstantinos D. Polyzos, Amirhosein Javadi, et al. | cs.CV, cs.AI | Dataset | [abs](https://arxiv.org/abs/2612.06674) / [pdf](https://arxiv.org/pdf/2612.06674) |
+| 2026-12-04 | [On Panorama Generation with Pose-Conditioned Diffusion Models](https://arxiv.org/abs/2612.06663) | Simon Coessens, Akash Malhotra, Nacéra Seghouani | cs.CV | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.06663) / [pdf](https://arxiv.org/pdf/2612.06663) |
 | 2026-12-03 | [ArtField: Novel View Synthesis with Articulated Motion via Implicit Neural Representations](https://arxiv.org/abs/2612.05011) | Lian Fu, Shuxiang Xie, Itsuki Hirako, et al. | cs.CV | Dataset, Simulator / Toolchain | [abs](https://arxiv.org/abs/2612.05011) / [pdf](https://arxiv.org/pdf/2612.05011) |
 | 2026-12-02 | [HOD: The Hyperspectral Object Dataset](https://arxiv.org/abs/2612.04602) | Enis Baty, Christopher Thirgood, Simon Hadfield | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.04602) / [pdf](https://arxiv.org/pdf/2612.04602) |
 | 2026-12-02 | [D-FCGS++: Enhanced Feedforward Compression of Dynamic Gaussian Splatting for Streamable Free-Viewpoint Videos](https://arxiv.org/abs/2612.04449) | Zhengxue Cheng, Tingxi Chen, Wenkang Zhang, et al. | eess.IV, cs.CV, cs.MM | Dataset | [abs](https://arxiv.org/abs/2612.04449) / [pdf](https://arxiv.org/pdf/2612.04449) |
