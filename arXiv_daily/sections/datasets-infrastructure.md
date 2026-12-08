@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-08 · **Papers:** 623 · **Unique arXiv IDs:** 623
+**Coverage:** 2025-01-01 to 2026-12-08 · **Papers:** 625 · **Unique arXiv IDs:** 625
 
 **Scope:** Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV
 
@@ -12,6 +12,8 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-07 | [CADeau: Multimodal Generation of CAD Models from Text and Images](https://arxiv.org/abs/2612.10754) | Husam Jubran, Jürg Alexander Schiffmann | cs.CV, cs.AI, cs.GR | Dataset, Benchmark / Metric | [abs](https://arxiv.org/abs/2612.10754) / [pdf](https://arxiv.org/pdf/2612.10754) |
+| 2026-12-07 | [LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator](https://arxiv.org/abs/2612.10559) | Hongyu Yan, Jiahang Cao, Hang Lai, et al. | cs.RO | Simulator / Toolchain | [abs](https://arxiv.org/abs/2612.10559) / [pdf](https://arxiv.org/pdf/2612.10559) |
 | 2026-12-04 | [VDSG: Towards Comprehensive Dense Video Caption Evaluation for Vision-Language Models via Video Directed Scene Graphs](https://arxiv.org/abs/2612.07641) | Runpeng Wang, Ruibin Wang, Xinhai Zhao, et al. | cs.CV, cs.CL | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.07641) / [pdf](https://arxiv.org/pdf/2612.07641) |
 | 2026-12-04 | [PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association](https://arxiv.org/abs/2612.06674) | Chi-Shiang Gau, Konstantinos D. Polyzos, Amirhosein Javadi, et al. | cs.CV, cs.AI | Dataset | [abs](https://arxiv.org/abs/2612.06674) / [pdf](https://arxiv.org/pdf/2612.06674) |
 | 2026-12-04 | [On Panorama Generation with Pose-Conditioned Diffusion Models](https://arxiv.org/abs/2612.06663) | Simon Coessens, Akash Malhotra, Nacéra Seghouani | cs.CV | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.06663) / [pdf](https://arxiv.org/pdf/2612.06663) |

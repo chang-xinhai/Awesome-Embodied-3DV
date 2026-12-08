@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-08 · **Papers:** 1165 · **Unique arXiv IDs:** 1165
+**Coverage:** 2025-01-01 to 2026-12-08 · **Papers:** 1180 · **Unique arXiv IDs:** 1180
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
 
@@ -12,6 +12,20 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-07 | [HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation](https://arxiv.org/abs/2612.11499) | Hanlin Chen, Chung-Ching Lin, Yuyang Zhao, et al. | cs.CV | Image / Text-to-3D, Scene / World Generation | [abs](https://arxiv.org/abs/2612.11499) / [pdf](https://arxiv.org/pdf/2612.11499) |
+| 2026-12-07 | [VibeShaping: Visual-Physical 3D Scene Reconstruction from a Single Image](https://arxiv.org/abs/2612.11034) | Tianyi Zhang, Jinxi Li, Jianing Chen, et al. | cs.CV, cs.AI, cs.GR | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.11034) / [pdf](https://arxiv.org/pdf/2612.11034) |
+| 2026-12-07 | [3DE-Agent: Toward Universal Instruction-Driven Agentic 3D Editing](https://arxiv.org/abs/2612.10959) | Liyi Chen, Guowen Zhang, Pengfei Wang, et al. | cs.CV | 3D Editing | [abs](https://arxiv.org/abs/2612.10959) / [pdf](https://arxiv.org/pdf/2612.10959) |
+| 2026-12-07 | [Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction](https://arxiv.org/abs/2612.10899) | Cheng Wan, Yongsen Mao, Zhiyang Dou, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.10899) / [pdf](https://arxiv.org/pdf/2612.10899) |
+| 2026-12-07 | [AffordArt: Generating Interaction-Ready Articulated 3D Assets for Robotic Manipulation](https://arxiv.org/abs/2612.10836) | Yuhan Gao, Shuhan Jiang, Zhi Jing, et al. | cs.CV, cs.RO | Part / Articulated Asset | [abs](https://arxiv.org/abs/2612.10836) / [pdf](https://arxiv.org/pdf/2612.10836) |
+| 2026-12-07 | [SparCity: Grounding 3D Generative Priors with Sparse Satellite Observations for Training-Free City-Scale Gaussian Splatting](https://arxiv.org/abs/2612.10655) | Yixiao Wang, Xuejun Huang, Yi Wan, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.10655) / [pdf](https://arxiv.org/pdf/2612.10655) |
+| 2026-12-07 | [RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation](https://arxiv.org/abs/2612.10470) | Ziyao Zeng, Xinlei Yu, Yipeng Gao, et al. | cs.RO, cs.AI, cs.CV | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.10470) / [pdf](https://arxiv.org/pdf/2612.10470) |
+| 2026-12-07 | [AmodalMate: Amodal 3D Completion for Assembly via Mating-Guided Interface Repair](https://arxiv.org/abs/2612.10420) | Hongxing Fan, Zhe Huang, Xiaofan Wang, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.10420) / [pdf](https://arxiv.org/pdf/2612.10420) |
+| 2026-12-07 | [PAGen: Policy-Aware Agentic 3D Scene Generation for Embodied Navigation](https://arxiv.org/abs/2612.10313) | Jinpeng Xue, Yanqi Bao, Jing Huo, et al. | cs.CV | Scene / World Generation, 3D Editing | [abs](https://arxiv.org/abs/2612.10313) / [pdf](https://arxiv.org/pdf/2612.10313) |
+| 2026-12-06 | [Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors](https://arxiv.org/abs/2612.09618) | Woonho Ko, Minjun Kim, Hyun-kyu Ko, et al. | cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2612.09618) / [pdf](https://arxiv.org/pdf/2612.09618) |
+| 2026-12-05 | [OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling](https://arxiv.org/abs/2612.09231) | Jason Toskov, Oriol Barbany, Rishubh Singh, et al. | cs.CV, cs.LG | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.09231) / [pdf](https://arxiv.org/pdf/2612.09231) |
+| 2026-12-05 | [SplatStamp: Multi-View Visible Watermarking for Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2612.08949) | Jiamin Yao, Yang Chen, Yi Yu, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.08949) / [pdf](https://arxiv.org/pdf/2612.08949) |
+| 2026-12-05 | [Rigging Verified Rigid Units via Latent Motion-Grounded Kinematics for Single-Image Articulated Object Generation](https://arxiv.org/abs/2612.08693) | Suin Lee, Jiho Choi, Seojeong Park, et al. | cs.CV, cs.RO | Part / Articulated Asset | [abs](https://arxiv.org/abs/2612.08693) / [pdf](https://arxiv.org/pdf/2612.08693) |
+| 2026-12-04 | [A Video Diffusion Transformer as a Better Gaussian Atlas Generator Without Rendering Losses](https://arxiv.org/abs/2612.08303) | Shengting Cao | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.08303) / [pdf](https://arxiv.org/pdf/2612.08303) |
 | 2026-12-04 | [StructArt: Dense-to-Structural Representation and Learning for Physical Articulation Inference](https://arxiv.org/abs/2612.06891) | Haiyan Sun, Dan Wang, Xinrui Cui | cs.CV | Part / Articulated Asset | [abs](https://arxiv.org/abs/2612.06891) / [pdf](https://arxiv.org/pdf/2612.06891) |
 | 2026-12-03 | [Discovering 3D Symmetries via Geometric Consistency](https://arxiv.org/abs/2612.06421) | Nicolás Violante, Thibault Groueix, Thomas Leimkühler, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.06421) / [pdf](https://arxiv.org/pdf/2612.06421) |
 | 2026-12-03 | [Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video](https://arxiv.org/abs/2612.06393) | Angel Y. He, Andrea Vedaldi, Zeren Jiang | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.06393) / [pdf](https://arxiv.org/pdf/2612.06393) |
@@ -40,6 +54,7 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-11-30 | [GeoWeave: Aligned Cross-View Benchmark and Method for 3D City Scene Generation](https://arxiv.org/abs/2612.11123) | Xinyu Wang, Muhammad Ibrahim, Atif Mansoor, et al. | cs.CV, cs.MM | Scene / World Generation | [abs](https://arxiv.org/abs/2612.11123) / [pdf](https://arxiv.org/pdf/2612.11123) |
 | 2026-11-30 | [Tactile-Based Robotic Object Manipulation: From Contact Perception and Sensorimotor Learning to Embodied Tactile Intelligence](https://arxiv.org/abs/2612.00432) | Mohsen Kaboli | cs.RO | Part / Articulated Asset | [abs](https://arxiv.org/abs/2612.00432) / [pdf](https://arxiv.org/pdf/2612.00432) |
 | 2026-11-30 | [TENON: Structured Co-Latents for Compositional 3D Generation](https://arxiv.org/abs/2612.00147) | Weihan Luo, Xiaoqian Liang, Sibo Wu, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.00147) / [pdf](https://arxiv.org/pdf/2612.00147) |
 | 2026-11-30 | [RealMobility-117K: A Realistic Articulated Object Dataset via Aligning Video Motion with 3D Generation](https://arxiv.org/abs/2611.41540) | Puxin Yan, Hui-Ze Tan, Yuanzheng Zhao, et al. | cs.CV | Image / Text-to-3D, Part / Articulated Asset | [abs](https://arxiv.org/abs/2611.41540) / [pdf](https://arxiv.org/pdf/2611.41540) |
