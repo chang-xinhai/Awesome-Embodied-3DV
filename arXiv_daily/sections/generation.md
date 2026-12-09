@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-09 · **Papers:** 1180 · **Unique arXiv IDs:** 1180
+**Coverage:** 2025-01-01 to 2026-12-09 · **Papers:** 1184 · **Unique arXiv IDs:** 1184
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
 
@@ -12,6 +12,10 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-08 | [TAG-Edit3D: Learning Transferable Edit Directions with Adaptive Geometric Guidance for 3D Scene Editing](https://arxiv.org/abs/2612.13320) | Guanzhi Ding, Nanjie Yao, Beizhen Zhao, et al. | cs.CV, cs.GR | 3D Editing | [abs](https://arxiv.org/abs/2612.13320) / [pdf](https://arxiv.org/pdf/2612.13320) |
+| 2026-12-08 | [OctGrow: Efficient 3D Generation via Sparse Octree Growth](https://arxiv.org/abs/2612.12698) | Liewen Liao, Han Li, Yaoming Wang, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.12698) / [pdf](https://arxiv.org/pdf/2612.12698) |
+| 2026-12-08 | [Hybrid3D-RL: Hybrid-Space Reinforcement Learning for High-Fidelity 3D Generation](https://arxiv.org/abs/2612.12430) | Jiaye Fu, Youtian Lin, Shuang Wu, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.12430) / [pdf](https://arxiv.org/pdf/2612.12430) |
+| 2026-12-08 | [RfM: Zero-Shot Rigging from Video Diffusion Models](https://arxiv.org/abs/2612.12264) | Shuohan Tao, Shunyuan Zheng, Boyao Zhou | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.12264) / [pdf](https://arxiv.org/pdf/2612.12264) |
 | 2026-12-07 | [HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation](https://arxiv.org/abs/2612.11499) | Hanlin Chen, Chung-Ching Lin, Yuyang Zhao, et al. | cs.CV | Image / Text-to-3D, Scene / World Generation | [abs](https://arxiv.org/abs/2612.11499) / [pdf](https://arxiv.org/pdf/2612.11499) |
 | 2026-12-07 | [VibeShaping: Visual-Physical 3D Scene Reconstruction from a Single Image](https://arxiv.org/abs/2612.11034) | Tianyi Zhang, Jinxi Li, Jianing Chen, et al. | cs.CV, cs.AI, cs.GR | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.11034) / [pdf](https://arxiv.org/pdf/2612.11034) |
 | 2026-12-07 | [3DE-Agent: Toward Universal Instruction-Driven Agentic 3D Editing](https://arxiv.org/abs/2612.10959) | Liyi Chen, Guowen Zhang, Pengfei Wang, et al. | cs.CV | 3D Editing | [abs](https://arxiv.org/abs/2612.10959) / [pdf](https://arxiv.org/pdf/2612.10959) |

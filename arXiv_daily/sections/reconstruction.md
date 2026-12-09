@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-09 · **Papers:** 3523 · **Unique arXiv IDs:** 3523
+**Coverage:** 2025-01-01 to 2026-12-09 · **Papers:** 3533 · **Unique arXiv IDs:** 3533
 
 **Scope:** Object and scene recovery, feed-forward geometry, mapping, SLAM, and dynamic reconstruction
 
@@ -12,6 +12,16 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-08 | [GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning](https://arxiv.org/abs/2612.13697) | Yunshan Li, Runyi Yang, Qiaoyu Zhu, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.13697) / [pdf](https://arxiv.org/pdf/2612.13697) |
+| 2026-12-08 | [AERIS-SLAM: Active-Emitter Robust Infrared Structural SLAM for Extreme Low-Light Scenes](https://arxiv.org/abs/2612.13533) | Nathan Shankar, Hujun Yin, Pawel Ladosz | cs.RO, cs.CV | Mapping / SLAM | [abs](https://arxiv.org/abs/2612.13533) / [pdf](https://arxiv.org/pdf/2612.13533) |
+| 2026-12-08 | [Journey Dataset: Connecting Scenes and Motion Along a 400km Walk](https://arxiv.org/abs/2612.12714) | Nedko Savov, Sombit Dey, Lorenzo Venturoli, et al. | cs.CV | Mapping / SLAM | [abs](https://arxiv.org/abs/2612.12714) / [pdf](https://arxiv.org/pdf/2612.12714) |
+| 2026-12-08 | [GS-Filter: Neural Filtering for Anti-Aliased 3D Gaussian Splatting](https://arxiv.org/abs/2612.12680) | Dongwei Ye, Letian Huang, Yanwen Guo, et al. | cs.GR, cs.AI, cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.12680) / [pdf](https://arxiv.org/pdf/2612.12680) |
+| 2026-12-08 | [Looped Foundation Transformer for Video Geometry](https://arxiv.org/abs/2612.12494) | Zequn Chen, Zhengyu Zou, Xiangyu Sun, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.12494) / [pdf](https://arxiv.org/pdf/2612.12494) |
+| 2026-12-08 | [Atlas: Autoregressive View Synthesis from Reconstruction to Generation](https://arxiv.org/abs/2612.12474) | Atlas Team, Keunhong Park, Justin Johnson, et al. | cs.CV, cs.AI | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.12474) / [pdf](https://arxiv.org/pdf/2612.12474) |
+| 2026-12-07 | [TAP3R: Temporal Annealing of Pacing for Recurrent 3D Reconstruction](https://arxiv.org/abs/2612.12180) | Yichuan Deng, Mohan Cao, Xiuyuan Wu, et al. | cs.CV, cs.AI, cs.LG | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.12180) / [pdf](https://arxiv.org/pdf/2612.12180) |
+| 2026-12-07 | [AGT: Amodal 4D Reconstruction from Obstructed Driving Videos](https://arxiv.org/abs/2612.12136) | Bodong Bi, Nuo Chen, Hongyu Xu, et al. | cs.CV | Feed-Forward Geometry, Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.12136) / [pdf](https://arxiv.org/pdf/2612.12136) |
+| 2026-12-07 | [SAM 4D: Temporally Coherent Online Object Reconstruction](https://arxiv.org/abs/2612.12129) | Artur Jesslen, Berke Ceylan, León Begiristain, et al. | cs.CV | Feed-Forward Geometry, Object / Scene Reconstruction, Multi-View Geometry | [abs](https://arxiv.org/abs/2612.12129) / [pdf](https://arxiv.org/pdf/2612.12129) |
+| 2026-12-07 | [The Lunar Underground eXplorer (LUX) Mission Concept](https://arxiv.org/abs/2612.11968) | Gilly Elor, William C. Stone, Nathan Bramall, et al. | astro-ph.EP, astro-ph.IM, cs.RO | Mapping / SLAM | [abs](https://arxiv.org/abs/2612.11968) / [pdf](https://arxiv.org/pdf/2612.11968) |
 | 2026-12-07 | [PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction](https://arxiv.org/abs/2612.11717) | Yujie Guo, Lingteng Qiu, Yihui Yang, et al. | cs.CV, cs.AI | Feed-Forward Geometry, Dynamic Reconstruction | [abs](https://arxiv.org/abs/2612.11717) / [pdf](https://arxiv.org/pdf/2612.11717) |
 | 2026-12-07 | [LoopViM: Looped Visual Memory Transformer](https://arxiv.org/abs/2612.11715) | Xingyu Chen, Yue Chen, Huachen Gao, et al. | cs.CV | Object / Scene Reconstruction, Multi-View Geometry | [abs](https://arxiv.org/abs/2612.11715) / [pdf](https://arxiv.org/pdf/2612.11715) |
 | 2026-12-07 | [From Words to Rows: Prompt-Conditioned Real-Time Semantic Mapping for Agricultural Robots](https://arxiv.org/abs/2612.11650) | Travimadox Webb, Paul Amayo, Talifhani Nemaangani | cs.RO, cs.CV | Mapping / SLAM | [abs](https://arxiv.org/abs/2612.11650) / [pdf](https://arxiv.org/pdf/2612.11650) |

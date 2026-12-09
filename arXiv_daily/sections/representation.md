@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-09 · **Papers:** 3522 · **Unique arXiv IDs:** 3522
+**Coverage:** 2025-01-01 to 2026-12-09 · **Papers:** 3530 · **Unique arXiv IDs:** 3530
 
 **Scope:** Gaussian, neural-implicit, mesh, point, voxel, and dynamic scene representations
 
@@ -12,6 +12,14 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-08 | [Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions](https://arxiv.org/abs/2612.13496) | Aaron Olender, Roni Itkin, Ishay Be'ery, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.13496) / [pdf](https://arxiv.org/pdf/2612.13496) |
+| 2026-12-08 | [GG4D: Geometry-Guided Dynamic Novel-View Synthesis](https://arxiv.org/abs/2612.12890) | Daeyeon Kim, Jinhyeok Kim, Jungeon Kim, et al. | cs.CV | Explicit / Hybrid Geometry, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.12890) / [pdf](https://arxiv.org/pdf/2612.12890) |
+| 2026-12-08 | [Truth from Dreams: Reconciling Generated and Real Views for Monocular Dynamic Gaussian Splatting](https://arxiv.org/abs/2612.12859) | Zijia Dai, Yongqi Mao, Zhishuo Liu, et al. | cs.CV | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.12859) / [pdf](https://arxiv.org/pdf/2612.12859) |
+| 2026-12-08 | [GS-Filter: Neural Filtering for Anti-Aliased 3D Gaussian Splatting](https://arxiv.org/abs/2612.12680) | Dongwei Ye, Letian Huang, Yanwen Guo, et al. | cs.GR, cs.AI, cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.12680) / [pdf](https://arxiv.org/pdf/2612.12680) |
+| 2026-12-08 | [Toward Accurate and Generalized Multi-View 3D Object Removal with Diffusion](https://arxiv.org/abs/2612.12569) | Xihao Guo, Weiguang Zhao, Siyuan Wang, et al. | cs.CV | Gaussian Splatting, Radiance Field / NeRF | [abs](https://arxiv.org/abs/2612.12569) / [pdf](https://arxiv.org/pdf/2612.12569) |
+| 2026-12-08 | [DCGS: Diffusion-Prior-Guided Controllable Style Transfer for 3D Gaussian Splatting](https://arxiv.org/abs/2612.12538) | Boyu He, Yunfan Ye, Xichen Tan, et al. | cs.CV | Gaussian Splatting, Radiance Field / NeRF | [abs](https://arxiv.org/abs/2612.12538) / [pdf](https://arxiv.org/pdf/2612.12538) |
+| 2026-12-08 | [Grassmannian Splatting 2: A Needle Tracker Based on $\Gr(2,4)$ Geometric Rendering](https://arxiv.org/abs/2612.12248) | Shantanu Dave, Aaron Maurice Berman | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.12248) / [pdf](https://arxiv.org/pdf/2612.12248) |
+| 2026-12-07 | [AGT: Amodal 4D Reconstruction from Obstructed Driving Videos](https://arxiv.org/abs/2612.12136) | Bodong Bi, Nuo Chen, Hongyu Xu, et al. | cs.CV | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.12136) / [pdf](https://arxiv.org/pdf/2612.12136) |
 | 2026-12-07 | [PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction](https://arxiv.org/abs/2612.11717) | Yujie Guo, Lingteng Qiu, Yihui Yang, et al. | cs.CV, cs.AI | Dynamic / 4D | [abs](https://arxiv.org/abs/2612.11717) / [pdf](https://arxiv.org/pdf/2612.11717) |
 | 2026-12-07 | [Surface-Structured Deformation Graphs for Dynamic 3D Gaussian Splatting in Colonoscopy](https://arxiv.org/abs/2612.11546) | Van Bang Nguyen, Duc Manh Do, Xiem HoangVan, et al. | cs.CV, cs.RO | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.11546) / [pdf](https://arxiv.org/pdf/2612.11546) |
 | 2026-12-07 | [Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World](https://arxiv.org/abs/2612.11498) | Kuangji Zuo, Jiaqi Bai, Zhuoyuan Yu, et al. | cs.RO | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.11498) / [pdf](https://arxiv.org/pdf/2612.11498) |

@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-09 · **Papers:** 625 · **Unique arXiv IDs:** 625
+**Coverage:** 2025-01-01 to 2026-12-09 · **Papers:** 627 · **Unique arXiv IDs:** 627
 
 **Scope:** Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV
 
@@ -12,6 +12,8 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-08 | [Looped Foundation Transformer for Video Geometry](https://arxiv.org/abs/2612.12494) | Zequn Chen, Zhengyu Zou, Xiangyu Sun, et al. | cs.CV | Dataset, Benchmark / Metric | [abs](https://arxiv.org/abs/2612.12494) / [pdf](https://arxiv.org/pdf/2612.12494) |
+| 2026-12-07 | [Defocus-Informed Monocular Metric Depth Estimation with a Large-Scale Light-Field Dataset](https://arxiv.org/abs/2612.12140) | Bhuvanesh Murali, Tianfu Wang, Haoming Cai, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.12140) / [pdf](https://arxiv.org/pdf/2612.12140) |
 | 2026-12-07 | [CADeau: Multimodal Generation of CAD Models from Text and Images](https://arxiv.org/abs/2612.10754) | Husam Jubran, Jürg Alexander Schiffmann | cs.CV, cs.AI, cs.GR | Dataset, Benchmark / Metric | [abs](https://arxiv.org/abs/2612.10754) / [pdf](https://arxiv.org/pdf/2612.10754) |
 | 2026-12-07 | [LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator](https://arxiv.org/abs/2612.10559) | Hongyu Yan, Jiahang Cao, Hang Lai, et al. | cs.RO | Simulator / Toolchain | [abs](https://arxiv.org/abs/2612.10559) / [pdf](https://arxiv.org/pdf/2612.10559) |
 | 2026-12-04 | [VDSG: Towards Comprehensive Dense Video Caption Evaluation for Vision-Language Models via Video Directed Scene Graphs](https://arxiv.org/abs/2612.07641) | Runpeng Wang, Ruibin Wang, Xinhai Zhao, et al. | cs.CV, cs.CL | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.07641) / [pdf](https://arxiv.org/pdf/2612.07641) |

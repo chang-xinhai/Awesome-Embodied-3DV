@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-09 · **Papers:** 2082 · **Unique arXiv IDs:** 2082
+**Coverage:** 2025-01-01 to 2026-12-09 · **Papers:** 2087 · **Unique arXiv IDs:** 2087
 
 **Scope:** Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics
 
@@ -12,6 +12,10 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-08 | [Legato-GS: Per-Event Supervision for Dynamic Gaussian Reconstruction](https://arxiv.org/abs/2612.13322) | Christopher Thirgood, Simon Hadfield | cs.CV | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.13322) / [pdf](https://arxiv.org/pdf/2612.13322) |
+| 2026-12-08 | [Detection of Moving Objects via an Event-based Camera and a Fast Steering Mirror](https://arxiv.org/abs/2612.13074) | Chathushka Ranasinghe, Charith Premachandra, U-Xuan Tan | cs.CV, cs.RO, eess.SY | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.13074) / [pdf](https://arxiv.org/pdf/2612.13074) |
+| 2026-12-08 | [Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs](https://arxiv.org/abs/2612.12606) | Bihui Yin, Jiayun Li, Kai Miao, et al. | cs.RO | Active Imaging | [abs](https://arxiv.org/abs/2612.12606) / [pdf](https://arxiv.org/pdf/2612.12606) |
+| 2026-12-07 | [Defocus-Informed Monocular Metric Depth Estimation with a Large-Scale Light-Field Dataset](https://arxiv.org/abs/2612.12140) | Bhuvanesh Murali, Tianfu Wang, Haoming Cai, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.12140) / [pdf](https://arxiv.org/pdf/2612.12140) |
 | 2026-12-07 | [MonoManiac: A Discriminative Method for Flying-Pixel-Free Monocular Metric Geometry Estimation Without Compromising Surface Smoothness](https://arxiv.org/abs/2612.11021) | Alexandre Olech, Santiago Velasco-Forero, Jean-Emmanuel Deschaud | cs.CV, cs.AI, cs.LG | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.11021) / [pdf](https://arxiv.org/pdf/2612.11021) |
 | 2026-12-07 | [DMVA-GS: Depth-guided Generalizable 3D Gaussian Splatting with Multi-scale Voxel Attention Fusion](https://arxiv.org/abs/2612.10864) | Shu Chen, Wanli He, Jianbiao Zhu | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.10864) / [pdf](https://arxiv.org/pdf/2612.10864) |
 | 2026-12-07 | [Camera-Agnostic Robot Navigation via Cross-Embodiment Transfer](https://arxiv.org/abs/2612.10789) | Chanuk Yang, Joochan Kim, Tackgeun You, et al. | cs.CV, cs.RO | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.10789) / [pdf](https://arxiv.org/pdf/2612.10789) |
@@ -22,6 +26,7 @@
 | 2026-12-06 | [STAROcc: Structural Semantic Attraction-Resistant Modeling for Indoor Open-Vocabulary Occupancy Prediction](https://arxiv.org/abs/2612.09356) | Hang Li, Zhiwei Xu, Xianda Li, et al. | cs.CV | Dense 3D Semantics | [abs](https://arxiv.org/abs/2612.09356) / [pdf](https://arxiv.org/pdf/2612.09356) |
 | 2026-12-05 | [Geometry-Aware Token Reduction for Zero-Shot Monocular Depth Estimation](https://arxiv.org/abs/2612.09212) | Jakub Gregorek, Paraskevas Pegios, Balázs Dárius Szakter, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.09212) / [pdf](https://arxiv.org/pdf/2612.09212) |
 | 2026-12-05 | [PanoPact: Grounding Video World Models with Panoramic Memory](https://arxiv.org/abs/2612.08809) | Victor Tipkemper, Nedko Savov, Luc Van Gool, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.08809) / [pdf](https://arxiv.org/pdf/2612.08809) |
+| 2026-12-05 | [PhotoKoopman-ODE: Photometrically Calibrated Dual-Scale 3D Gaussian World Models for Causal Future Forecasting](https://arxiv.org/abs/2612.08790) | Ke Luo, Wei Zhai, Yang Cao | cs.CV | Transparent / Specular | [abs](https://arxiv.org/abs/2612.08790) / [pdf](https://arxiv.org/pdf/2612.08790) |
 | 2026-12-04 | [Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies](https://arxiv.org/abs/2612.07812) | Xuefeng Jiang, Zibin Geng, Yuan Ma, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.07812) / [pdf](https://arxiv.org/pdf/2612.07812) |
 | 2026-12-04 | [Launch Adapter Ring Detection and Pose Estimation for Robotic Grasping of In-Orbit Targets](https://arxiv.org/abs/2612.07356) | Kirimamuni Supuni Kaveendya, Lina Maria Amaya-Mejia, Mohatashem Reyaz Makhdoomi, et al. | cs.RO, cs.CV | Transparent / Specular | [abs](https://arxiv.org/abs/2612.07356) / [pdf](https://arxiv.org/pdf/2612.07356) |
 | 2026-12-04 | [PRG-GDRNet: Physics- and Reliability-Guided Monocular Spacecraft 6D Pose Estimation across Hardware-in-the-Loop Domain Gaps](https://arxiv.org/abs/2612.07141) | Zongwu Xie, Yonglong Zhang, Yifan Yang, et al. | cs.CV | Transparent / Specular | [abs](https://arxiv.org/abs/2612.07141) / [pdf](https://arxiv.org/pdf/2612.07141) |
