@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-10 · **Papers:** 2087 · **Unique arXiv IDs:** 2087
+**Coverage:** 2025-01-01 to 2026-12-10 · **Papers:** 2090 · **Unique arXiv IDs:** 2090
 
 **Scope:** Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics
 
@@ -12,6 +12,9 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-09 | [ContextDepth: Boosting Metric Depth Estimation via Richer Context](https://arxiv.org/abs/2612.15290) | Zeyu Xiao, Shuting Zhao, Yuliang Xiu | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.15290) / [pdf](https://arxiv.org/pdf/2612.15290) |
+| 2026-12-09 | [MIRA: Multimodal Interleaved Reasoning with Adaptive Visual Tokens](https://arxiv.org/abs/2612.15131) | Kuei-Chun Wang, Hung-Kai Chung, Chang-Hsun Wu, et al. | cs.CV, cs.AI, cs.LG | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.15131) / [pdf](https://arxiv.org/pdf/2612.15131) |
+| 2026-12-09 | [RGB Anchors, Event Updates: High-Rate Streaming Metric Depth with Geometry Foundation Models](https://arxiv.org/abs/2612.14208) | Tianbo Liu, Tao Wan, Muxin Liu, et al. | cs.CV | Depth / Geometry Prior, Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.14208) / [pdf](https://arxiv.org/pdf/2612.14208) |
 | 2026-12-08 | [Legato-GS: Per-Event Supervision for Dynamic Gaussian Reconstruction](https://arxiv.org/abs/2612.13322) | Christopher Thirgood, Simon Hadfield | cs.CV | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.13322) / [pdf](https://arxiv.org/pdf/2612.13322) |
 | 2026-12-08 | [Detection of Moving Objects via an Event-based Camera and a Fast Steering Mirror](https://arxiv.org/abs/2612.13074) | Chathushka Ranasinghe, Charith Premachandra, U-Xuan Tan | cs.CV, cs.RO, eess.SY | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.13074) / [pdf](https://arxiv.org/pdf/2612.13074) |
 | 2026-12-08 | [Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs](https://arxiv.org/abs/2612.12606) | Bihui Yin, Jiayun Li, Kai Miao, et al. | cs.RO | Active Imaging | [abs](https://arxiv.org/abs/2612.12606) / [pdf](https://arxiv.org/pdf/2612.12606) |
