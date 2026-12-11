@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-11 · **Papers:** 2090 · **Unique arXiv IDs:** 2090
+**Coverage:** 2025-01-01 to 2026-12-11 · **Papers:** 2093 · **Unique arXiv IDs:** 2093
 
 **Scope:** Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics
 
@@ -12,6 +12,9 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-10 | [UMT-DD: Reliability-Guided Heterogeneous Teacher Distillation for Nighttime Monocular Depth Estimation](https://arxiv.org/abs/2612.16974) | Mohan Zhang, Xuetai Wang, Jiayan Jiang, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.16974) / [pdf](https://arxiv.org/pdf/2612.16974) |
+| 2026-12-10 | [RayCal: Calibrating Generic Ray Models for Any Camera from Video in the Wild](https://arxiv.org/abs/2612.16551) | Mukai Yu, Xiang Fei, Anton Wietzke, et al. | cs.CV, cs.RO | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.16551) / [pdf](https://arxiv.org/pdf/2612.16551) |
+| 2026-12-10 | [When Does Tracking Error Matter in UMI? An Empirical Study of Pose Noise and Manipulation Performance](https://arxiv.org/abs/2612.16040) | Hong Li, Yue Xu, Yankang Dong, et al. | cs.RO | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.16040) / [pdf](https://arxiv.org/pdf/2612.16040) |
 | 2026-12-09 | [ContextDepth: Boosting Metric Depth Estimation via Richer Context](https://arxiv.org/abs/2612.15290) | Zeyu Xiao, Shuting Zhao, Yuliang Xiu | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.15290) / [pdf](https://arxiv.org/pdf/2612.15290) |
 | 2026-12-09 | [MIRA: Multimodal Interleaved Reasoning with Adaptive Visual Tokens](https://arxiv.org/abs/2612.15131) | Kuei-Chun Wang, Hung-Kai Chung, Chang-Hsun Wu, et al. | cs.CV, cs.AI, cs.LG | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.15131) / [pdf](https://arxiv.org/pdf/2612.15131) |
 | 2026-12-09 | [RGB Anchors, Event Updates: High-Rate Streaming Metric Depth with Geometry Foundation Models](https://arxiv.org/abs/2612.14208) | Tianbo Liu, Tao Wan, Muxin Liu, et al. | cs.CV | Depth / Geometry Prior, Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.14208) / [pdf](https://arxiv.org/pdf/2612.14208) |

@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-11 · **Papers:** 3199 · **Unique arXiv IDs:** 3199
+**Coverage:** 2025-01-01 to 2026-12-11 · **Papers:** 3215 · **Unique arXiv IDs:** 3215
 
 **Scope:** Persistent 3D scene state, scene graphs, agent grounding, interaction, and sim-to-real
 
@@ -12,6 +12,22 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-10 | [CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids](https://arxiv.org/abs/2612.17317) | Gaoxiang Zhao, Geng Chen, Lingjie Liu | cs.RO | World Model | [abs](https://arxiv.org/abs/2612.17317) / [pdf](https://arxiv.org/pdf/2612.17317) |
+| 2026-12-10 | [DONK: Multiplayer World Models with Generative World State](https://arxiv.org/abs/2612.17162) | Guian Fang, Dongyue Lu, Shengju Qian, et al. | cs.CV | World Model | [abs](https://arxiv.org/abs/2612.17162) / [pdf](https://arxiv.org/pdf/2612.17162) |
+| 2026-12-10 | [Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132) | Kangye Ji, Lei Bai, Huanan Liu, et al. | cs.RO, cs.AI, cs.CV | World Model | [abs](https://arxiv.org/abs/2612.17132) / [pdf](https://arxiv.org/pdf/2612.17132) |
+| 2026-12-10 | [From My Robot to Yours: Turning Local Experience into Transferable Robot Skills](https://arxiv.org/abs/2612.17072) | Peiyan Li, Tianyi Xia, Yunfan Lou, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.17072) / [pdf](https://arxiv.org/pdf/2612.17072) |
+| 2026-12-10 | [DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation](https://arxiv.org/abs/2612.17071) | Tianyi Yang, Chenjin Wang, Zexuan Wen, et al. | cs.RO, cs.AI | World Model | [abs](https://arxiv.org/abs/2612.17071) / [pdf](https://arxiv.org/pdf/2612.17071) |
+| 2026-12-10 | [PersistentMem: Continual 3D Memory for Long-Horizon Video World Models](https://arxiv.org/abs/2612.16990) | Jiaxing Yu, Dongyang Ren, Yishuo Xu, et al. | cs.CV, cs.AI | World Model, 3D Grounding / Memory | [abs](https://arxiv.org/abs/2612.16990) / [pdf](https://arxiv.org/pdf/2612.16990) |
+| 2026-12-10 | [Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models](https://arxiv.org/abs/2612.16972) | Jiayi Zhou, Zuntao Liu, Xiuying Wang, et al. | cs.CV | World Model | [abs](https://arxiv.org/abs/2612.16972) / [pdf](https://arxiv.org/pdf/2612.16972) |
+| 2026-12-10 | [AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning](https://arxiv.org/abs/2612.16464) | Zhifei Teng, Bo Feng, Zong Chen, et al. | cs.RO | World Model | [abs](https://arxiv.org/abs/2612.16464) / [pdf](https://arxiv.org/pdf/2612.16464) |
+| 2026-12-10 | [Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control](https://arxiv.org/abs/2612.16461) | Yeonseok Lee | cs.RO, cs.AI, cs.LO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.16461) / [pdf](https://arxiv.org/pdf/2612.16461) |
+| 2026-12-10 | [TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback](https://arxiv.org/abs/2612.16392) | Tianyu Xiong, Yi Lu, Qingrui Zhao, et al. | cs.RO | World Model | [abs](https://arxiv.org/abs/2612.16392) / [pdf](https://arxiv.org/pdf/2612.16392) |
+| 2026-12-10 | [Learning Latent Skills for Hierarchical World Models](https://arxiv.org/abs/2612.16244) | Muyang Lyu, Tianqiu Zhang, Fang Fang, et al. | cs.CV, cs.AI, cs.RO | World Model | [abs](https://arxiv.org/abs/2612.16244) / [pdf](https://arxiv.org/pdf/2612.16244) |
+| 2026-12-10 | [BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy](https://arxiv.org/abs/2612.16041) | Zhen Yang, Peizhong Ge, Muzi Wang, et al. | cs.RO | World Model | [abs](https://arxiv.org/abs/2612.16041) / [pdf](https://arxiv.org/pdf/2612.16041) |
+| 2026-12-10 | [The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian](https://arxiv.org/abs/2612.16033) | Chenxu Zhang, Yirui Yuan, Chenyang Zheng, et al. | cs.CV, cs.AI | World Model | [abs](https://arxiv.org/abs/2612.16033) / [pdf](https://arxiv.org/pdf/2612.16033) |
+| 2026-12-10 | [Resolving Variational Antiparallel Equilibrium and Curvature Bottlenecks in Deep Biharmonic PDEs](https://arxiv.org/abs/2612.16006) | Kunjian Wang | cs.LG | 3D Grounding / Memory | [abs](https://arxiv.org/abs/2612.16006) / [pdf](https://arxiv.org/pdf/2612.16006) |
+| 2026-12-10 | [Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles](https://arxiv.org/abs/2612.15943) | Amirhossein Abaskohi, Yuhang He, Neel Joshi, et al. | cs.CL, cs.CV | World Model | [abs](https://arxiv.org/abs/2612.15943) / [pdf](https://arxiv.org/pdf/2612.15943) |
+| 2026-12-09 | [Self-Supervised Camera-Controllable World Models with Latent Transform Attention](https://arxiv.org/abs/2612.15909) | Youngjoon Jeong, Hyunwoo Ryu, Jinwoo Kim, et al. | cs.CV, cs.AI | World Model | [abs](https://arxiv.org/abs/2612.15909) / [pdf](https://arxiv.org/pdf/2612.15909) |
 | 2026-12-09 | [AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim](https://arxiv.org/abs/2612.15487) | Congrong Xu, Siyuan Bian, Jun Gao | cs.CV, cs.AI, cs.GR | Sim-to-Real | [abs](https://arxiv.org/abs/2612.15487) / [pdf](https://arxiv.org/pdf/2612.15487) |
 | 2026-12-09 | [WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction](https://arxiv.org/abs/2612.15307) | Jianjie Fang, Xin Zhang, Peizhi Tang, et al. | cs.AI | World Model | [abs](https://arxiv.org/abs/2612.15307) / [pdf](https://arxiv.org/pdf/2612.15307) |
 | 2026-12-09 | [AMODE: Action-Grounded Motion Decomposition for Efficient Visual World Models](https://arxiv.org/abs/2612.15008) | Le-Tuan Nguyen, Minh-Duong Nguyen, Dung D. Le | cs.CV, cs.AI | World Model | [abs](https://arxiv.org/abs/2612.15008) / [pdf](https://arxiv.org/pdf/2612.15008) |

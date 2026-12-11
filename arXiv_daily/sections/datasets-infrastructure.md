@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-11 · **Papers:** 628 · **Unique arXiv IDs:** 628
+**Coverage:** 2025-01-01 to 2026-12-11 · **Papers:** 632 · **Unique arXiv IDs:** 632
 
 **Scope:** Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV
 
@@ -12,6 +12,10 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-10 | [MAGE: Metric Agentic Geometry Estimation using Accidental Rulers](https://arxiv.org/abs/2612.17342) | Guangzhao He, Linyi Jin, Pratul P. Srinivasan, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.17342) / [pdf](https://arxiv.org/pdf/2612.17342) |
+| 2026-12-09 | [EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation](https://arxiv.org/abs/2612.15791) | Bikram Boote, Ozgur Kara, Junho Kim, et al. | cs.CV | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.15791) / [pdf](https://arxiv.org/pdf/2612.15791) |
+| 2026-12-09 | [ARAL RGB+D: A Multi-View Surveillance Benchmark for Generalizable Action Recognition](https://arxiv.org/abs/2612.15711) | Armin Danesh Pazho, Ghazal Alinezhad Noghre, Shanle Yao, et al. | cs.CV, cs.AI | Dataset, Benchmark / Metric | [abs](https://arxiv.org/abs/2612.15711) / [pdf](https://arxiv.org/pdf/2612.15711) |
+| 2026-12-09 | [FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions](https://arxiv.org/abs/2612.15683) | Daniel Zou, Shalin Jain, Xianghui Xie, et al. | cs.CV, cs.AI, cs.GR | Dataset, Simulator / Toolchain | [abs](https://arxiv.org/abs/2612.15683) / [pdf](https://arxiv.org/pdf/2612.15683) |
 | 2026-12-09 | [When Data Scaling isn't Enough: Leveraging Video Scene Graphs to Improve Compositional Reasoning in Video-Language Models](https://arxiv.org/abs/2612.14188) | Kibum Kim, Kyle Min, Eduardo Escoto, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.14188) / [pdf](https://arxiv.org/pdf/2612.14188) |
 | 2026-12-08 | [Looped Foundation Transformer for Video Geometry](https://arxiv.org/abs/2612.12494) | Zequn Chen, Zhengyu Zou, Xiangyu Sun, et al. | cs.CV | Dataset, Benchmark / Metric | [abs](https://arxiv.org/abs/2612.12494) / [pdf](https://arxiv.org/pdf/2612.12494) |
 | 2026-12-07 | [Defocus-Informed Monocular Metric Depth Estimation with a Large-Scale Light-Field Dataset](https://arxiv.org/abs/2612.12140) | Bhuvanesh Murali, Tianfu Wang, Haoming Cai, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.12140) / [pdf](https://arxiv.org/pdf/2612.12140) |

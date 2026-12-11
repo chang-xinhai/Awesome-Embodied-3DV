@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-11 · **Papers:** 1187 · **Unique arXiv IDs:** 1187
+**Coverage:** 2025-01-01 to 2026-12-11 · **Papers:** 1191 · **Unique arXiv IDs:** 1191
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
 
@@ -12,6 +12,10 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-10 | [3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](https://arxiv.org/abs/2612.17181) | Junwei He, Hongbo Ma, Qinfeng Xiao, et al. | cs.GR | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.17181) / [pdf](https://arxiv.org/pdf/2612.17181) |
+| 2026-12-10 | [SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes](https://arxiv.org/abs/2612.16913) | Bingzhi Fan, Wei Jing, Yaoteng Zhang, et al. | cs.CV, cs.AI | 3D Editing | [abs](https://arxiv.org/abs/2612.16913) / [pdf](https://arxiv.org/pdf/2612.16913) |
+| 2026-12-10 | [Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views](https://arxiv.org/abs/2612.16782) | Chinmay Talegaonkar, Roman Shapovalov, Andrea Vedaldi, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.16782) / [pdf](https://arxiv.org/pdf/2612.16782) |
+| 2026-12-10 | [WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors](https://arxiv.org/abs/2612.16406) | Zeyi Zheng, Xinyang Li, Peng Wang, et al. | cs.CV | Image / Text-to-3D, Scene / World Generation | [abs](https://arxiv.org/abs/2612.16406) / [pdf](https://arxiv.org/pdf/2612.16406) |
 | 2026-12-09 | [WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction](https://arxiv.org/abs/2612.15307) | Jianjie Fang, Xin Zhang, Peizhi Tang, et al. | cs.AI | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.15307) / [pdf](https://arxiv.org/pdf/2612.15307) |
 | 2026-12-09 | [NaviCraft: Scaling Generalizable 3D Scene Editing in Native 3D Latent Space](https://arxiv.org/abs/2612.14469) | Yecong Wan, Fan Li, Mingwen Shao, et al. | cs.CV | 3D Editing | [abs](https://arxiv.org/abs/2612.14469) / [pdf](https://arxiv.org/pdf/2612.14469) |
 | 2026-12-08 | [PartKey: Unlocking Part-Level 3D Generation in Structured-Latent Models via Attention Probing](https://arxiv.org/abs/2612.13905) | Hubert Kompanowski, Binh-Son Hua, Raghudeep Gadde, et al. | cs.CV | Image / Text-to-3D, Part / Articulated Asset | [abs](https://arxiv.org/abs/2612.13905) / [pdf](https://arxiv.org/pdf/2612.13905) |

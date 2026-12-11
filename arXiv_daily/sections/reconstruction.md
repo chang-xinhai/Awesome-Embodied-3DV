@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-11 · **Papers:** 3550 · **Unique arXiv IDs:** 3550
+**Coverage:** 2025-01-01 to 2026-12-11 · **Papers:** 3561 · **Unique arXiv IDs:** 3561
 
 **Scope:** Object and scene recovery, feed-forward geometry, mapping, SLAM, and dynamic reconstruction
 
@@ -12,6 +12,17 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-10 | [PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents](https://arxiv.org/abs/2612.17240) | Yuxuan Xue, Pradyumna YM, Margaret Kostyrko, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.17240) / [pdf](https://arxiv.org/pdf/2612.17240) |
+| 2026-12-10 | [Dwell3R: Streaming 4D Human-Scene Reconstruction with Persistent Spatiotemporal Memory](https://arxiv.org/abs/2612.17158) | Pradyumna YM, Yuxuan Xue, Xianghui Xie, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.17158) / [pdf](https://arxiv.org/pdf/2612.17158) |
+| 2026-12-10 | [Quantised GBP: Information Theoretic Compression For Multi-Robot Communication](https://arxiv.org/abs/2612.17096) | Tom Yates, Yuzhou Cheng, Pedro A. M. Mediano, et al. | cs.RO, cs.IT, cs.MA | Mapping / SLAM | [abs](https://arxiv.org/abs/2612.17096) / [pdf](https://arxiv.org/pdf/2612.17096) |
+| 2026-12-10 | [TimeResGS: Temporally Resamplable 4D Gaussian Splatting for Volumetric Video](https://arxiv.org/abs/2612.16838) | Guoqing Zheng, Zhanfeng Liao, Jiajun Zhang, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.16838) / [pdf](https://arxiv.org/pdf/2612.16838) |
+| 2026-12-10 | [Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views](https://arxiv.org/abs/2612.16782) | Chinmay Talegaonkar, Roman Shapovalov, Andrea Vedaldi, et al. | cs.CV | Multi-View Geometry | [abs](https://arxiv.org/abs/2612.16782) / [pdf](https://arxiv.org/pdf/2612.16782) |
+| 2026-12-10 | [Vfly: Learning Visual Dynamics for Drone Flight](https://arxiv.org/abs/2612.16377) | Zhao Tao, Bailing Tian | cs.RO | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.16377) / [pdf](https://arxiv.org/pdf/2612.16377) |
+| 2026-12-10 | [SAR-2DGS: Resolution-Decoupled 2D Gaussian Surfel Splatting for Explicit 3D Surface Reconstruction from Multi-View SAR Images](https://arxiv.org/abs/2612.16324) | Hanhong Xu, Yuqing Lin, Xiaolan Qiu, et al. | cs.CV | Multi-View Geometry | [abs](https://arxiv.org/abs/2612.16324) / [pdf](https://arxiv.org/pdf/2612.16324) |
+| 2026-12-10 | [LG-MVSNet: Local Geometry-Guided Distribution Transport for Multi-View Stereo](https://arxiv.org/abs/2612.16250) | Kaiqiang Xiong, Zhaosheng Wang, Wei Shan, et al. | cs.CV | Multi-View Geometry | [abs](https://arxiv.org/abs/2612.16250) / [pdf](https://arxiv.org/pdf/2612.16250) |
+| 2026-12-10 | [Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning](https://arxiv.org/abs/2612.16144) | Yijiang Liu, Jie Fan, Takehiko Nagakura | cs.CV, cs.AI | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.16144) / [pdf](https://arxiv.org/pdf/2612.16144) |
+| 2026-12-10 | [MirR3R: Enabling Mirror Reflection Understanding in Feed-Forward 3D Reconstruction](https://arxiv.org/abs/2612.16139) | Sk. Sabit Bin Mosaddek, Jai Nilesh Vasi, Akshat Dave | cs.CV | Feed-Forward Geometry, Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.16139) / [pdf](https://arxiv.org/pdf/2612.16139) |
+| 2026-12-09 | [DynaSlice: Multi-Class 4D Neural SDF Reconstruction from Dynamic Cross Sections](https://arxiv.org/abs/2612.15779) | Thomas Walker, Jõao Paulo Lima, Diana Aldana, et al. | cs.CV, cs.GR | Object / Scene Reconstruction, Dynamic Reconstruction | [abs](https://arxiv.org/abs/2612.15779) / [pdf](https://arxiv.org/pdf/2612.15779) |
 | 2026-12-09 | [CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction](https://arxiv.org/abs/2612.15486) | Jisang Han, Pedro Vélez, Mehdi S. M. Sajjadi, et al. | cs.CV | Feed-Forward Geometry, Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.15486) / [pdf](https://arxiv.org/pdf/2612.15486) |
 | 2026-12-09 | [DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion](https://arxiv.org/abs/2612.15485) | Yeji Choi, Paul Hyunbin Cho, Claire Kim, et al. | cs.CV | Feed-Forward Geometry, Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.15485) / [pdf](https://arxiv.org/pdf/2612.15485) |
 | 2026-12-09 | [Conformal Uncertainty Calibration for 3D Gaussian Splatting](https://arxiv.org/abs/2612.15426) | Melis Ocal, Alexander Timans, Putri A. van der Linden, et al. | cs.CV, cs.LG, stat.ML | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.15426) / [pdf](https://arxiv.org/pdf/2612.15426) |
