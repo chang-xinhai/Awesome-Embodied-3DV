@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-11 · **Papers:** 2093 · **Unique arXiv IDs:** 2093
+**Coverage:** 2025-01-01 to 2026-12-12 · **Papers:** 2093 · **Unique arXiv IDs:** 2093
 
 **Scope:** Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics
 
