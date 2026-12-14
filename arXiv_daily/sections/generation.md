@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-14 · **Papers:** 1191 · **Unique arXiv IDs:** 1191
+**Coverage:** 2025-01-01 to 2026-12-14 · **Papers:** 1195 · **Unique arXiv IDs:** 1195
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
 
@@ -12,6 +12,10 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-11 | [EmbodiChain: Generative Simulation and Model Learning for Physical AI](https://arxiv.org/abs/2612.18550) | Yueci Deng, Junhui Chen, Yulong Wu, et al. | cs.RO, cs.AI | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.18550) / [pdf](https://arxiv.org/pdf/2612.18550) |
+| 2026-12-11 | [ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation](https://arxiv.org/abs/2612.18421) | Yiming Du, Xuqin Wang, Yang Bai, et al. | cs.CV, cs.AI | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.18421) / [pdf](https://arxiv.org/pdf/2612.18421) |
+| 2026-12-11 | [EdiTok: Learning to Edit 3D Scenes in Token Space](https://arxiv.org/abs/2612.17889) | Maria Parelli, Mohammad Asim, Michael Niemeyer, et al. | cs.CV | 3D Editing | [abs](https://arxiv.org/abs/2612.17889) / [pdf](https://arxiv.org/pdf/2612.17889) |
+| 2026-12-10 | [ObjBridge: Bridging Object-Level Language-3D Models to Text-to-Scene Retrieval](https://arxiv.org/abs/2612.17656) | Tengjia Kang, Fanghui Sun, Jilong Zhang, et al. | cs.CV, cs.AI, cs.IR | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.17656) / [pdf](https://arxiv.org/pdf/2612.17656) |
 | 2026-12-10 | [3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](https://arxiv.org/abs/2612.17181) | Junwei He, Hongbo Ma, Qinfeng Xiao, et al. | cs.GR | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.17181) / [pdf](https://arxiv.org/pdf/2612.17181) |
 | 2026-12-10 | [SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes](https://arxiv.org/abs/2612.16913) | Bingzhi Fan, Wei Jing, Yaoteng Zhang, et al. | cs.CV, cs.AI | 3D Editing | [abs](https://arxiv.org/abs/2612.16913) / [pdf](https://arxiv.org/pdf/2612.16913) |
 | 2026-12-10 | [Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views](https://arxiv.org/abs/2612.16782) | Chinmay Talegaonkar, Roman Shapovalov, Andrea Vedaldi, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.16782) / [pdf](https://arxiv.org/pdf/2612.16782) |

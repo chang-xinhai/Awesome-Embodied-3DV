@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-14 · **Papers:** 632 · **Unique arXiv IDs:** 632
+**Coverage:** 2025-01-01 to 2026-12-14 · **Papers:** 633 · **Unique arXiv IDs:** 633
 
 **Scope:** Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV
 
@@ -12,6 +12,7 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-11 | [ArcheOne-3D: Grounding Any 3D Object in the Wild](https://arxiv.org/abs/2612.19038) | Dingkang Liang, Sifan Tu, Yilin Zhao, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.19038) / [pdf](https://arxiv.org/pdf/2612.19038) |
 | 2026-12-10 | [MAGE: Metric Agentic Geometry Estimation using Accidental Rulers](https://arxiv.org/abs/2612.17342) | Guangzhao He, Linyi Jin, Pratul P. Srinivasan, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.17342) / [pdf](https://arxiv.org/pdf/2612.17342) |
 | 2026-12-09 | [EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation](https://arxiv.org/abs/2612.15791) | Bikram Boote, Ozgur Kara, Junho Kim, et al. | cs.CV | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.15791) / [pdf](https://arxiv.org/pdf/2612.15791) |
 | 2026-12-09 | [ARAL RGB+D: A Multi-View Surveillance Benchmark for Generalizable Action Recognition](https://arxiv.org/abs/2612.15711) | Armin Danesh Pazho, Ghazal Alinezhad Noghre, Shanle Yao, et al. | cs.CV, cs.AI | Dataset, Benchmark / Metric | [abs](https://arxiv.org/abs/2612.15711) / [pdf](https://arxiv.org/pdf/2612.15711) |
@@ -20,7 +21,7 @@
 | 2026-12-08 | [Looped Foundation Transformer for Video Geometry](https://arxiv.org/abs/2612.12494) | Zequn Chen, Zhengyu Zou, Xiangyu Sun, et al. | cs.CV | Dataset, Benchmark / Metric | [abs](https://arxiv.org/abs/2612.12494) / [pdf](https://arxiv.org/pdf/2612.12494) |
 | 2026-12-07 | [Defocus-Informed Monocular Metric Depth Estimation with a Large-Scale Light-Field Dataset](https://arxiv.org/abs/2612.12140) | Bhuvanesh Murali, Tianfu Wang, Haoming Cai, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.12140) / [pdf](https://arxiv.org/pdf/2612.12140) |
 | 2026-12-07 | [CADeau: Multimodal Generation of CAD Models from Text and Images](https://arxiv.org/abs/2612.10754) | Husam Jubran, Jürg Alexander Schiffmann | cs.CV, cs.AI, cs.GR | Dataset, Benchmark / Metric | [abs](https://arxiv.org/abs/2612.10754) / [pdf](https://arxiv.org/pdf/2612.10754) |
-| 2026-12-07 | [LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator](https://arxiv.org/abs/2612.10559) | Hongyu Yan, Jiahang Cao, Hang Lai, et al. | cs.RO | Simulator / Toolchain | [abs](https://arxiv.org/abs/2612.10559) / [pdf](https://arxiv.org/pdf/2612.10559) |
+| 2026-12-07 | [LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator](https://arxiv.org/abs/2612.10559) | Hongyu Yan, Jiahang Cao, Bin Li, et al. | cs.RO | Simulator / Toolchain | [abs](https://arxiv.org/abs/2612.10559) / [pdf](https://arxiv.org/pdf/2612.10559) |
 | 2026-12-04 | [VDSG: Towards Comprehensive Dense Video Caption Evaluation for Vision-Language Models via Video Directed Scene Graphs](https://arxiv.org/abs/2612.07641) | Runpeng Wang, Ruibin Wang, Xinhai Zhao, et al. | cs.CV, cs.CL | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.07641) / [pdf](https://arxiv.org/pdf/2612.07641) |
 | 2026-12-04 | [PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association](https://arxiv.org/abs/2612.06674) | Chi-Shiang Gau, Konstantinos D. Polyzos, Amirhosein Javadi, et al. | cs.CV, cs.AI | Dataset | [abs](https://arxiv.org/abs/2612.06674) / [pdf](https://arxiv.org/pdf/2612.06674) |
 | 2026-12-04 | [On Panorama Generation with Pose-Conditioned Diffusion Models](https://arxiv.org/abs/2612.06663) | Simon Coessens, Akash Malhotra, Nacéra Seghouani | cs.CV | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.06663) / [pdf](https://arxiv.org/pdf/2612.06663) |

@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-14 · **Papers:** 3552 · **Unique arXiv IDs:** 3552
+**Coverage:** 2025-01-01 to 2026-12-14 · **Papers:** 3558 · **Unique arXiv IDs:** 3558
 
 **Scope:** Gaussian, neural-implicit, mesh, point, voxel, and dynamic scene representations
 
@@ -12,6 +12,12 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-11 | [EmbodiChain: Generative Simulation and Model Learning for Physical AI](https://arxiv.org/abs/2612.18550) | Yueci Deng, Junhui Chen, Yulong Wu, et al. | cs.RO, cs.AI | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.18550) / [pdf](https://arxiv.org/pdf/2612.18550) |
+| 2026-12-11 | [RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures](https://arxiv.org/abs/2612.18343) | Fengyi Chen, Zhitao Wang, Ziheng Ji, et al. | cs.RO | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.18343) / [pdf](https://arxiv.org/pdf/2612.18343) |
+| 2026-12-11 | [Probabilistic Projection for Adaptive Camera Optimization in Gaussian Splatting](https://arxiv.org/abs/2612.18122) | Kaimin Liao, Luchao Wang, Yaohua Tang, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.18122) / [pdf](https://arxiv.org/pdf/2612.18122) |
+| 2026-12-11 | [3D-GIFs: 3D Gaussian Infrared Fields for Multisensory Scene Reconstruction](https://arxiv.org/abs/2612.18033) | Janghyun Kim, Minseong Kweon, Ukcheol Shin, et al. | cs.CV | Gaussian Splatting, Explicit / Hybrid Geometry | [abs](https://arxiv.org/abs/2612.18033) / [pdf](https://arxiv.org/pdf/2612.18033) |
+| 2026-12-11 | [RigSplat: Joint Scene and Rig Refinement for Multi-Sensor Driving Simulation](https://arxiv.org/abs/2612.17894) | Tung Phan-Minh, Yunhao Ba, Hongyu Xu, et al. | cs.CV, cs.RO | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.17894) / [pdf](https://arxiv.org/pdf/2612.17894) |
+| 2026-12-11 | [Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting](https://arxiv.org/abs/2612.17828) | Mahmoud Chick Zaouali, Todd Charter, Homayoun Najjaran | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.17828) / [pdf](https://arxiv.org/pdf/2612.17828) |
 | 2026-12-10 | [Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval](https://arxiv.org/abs/2612.17335) | Honggyu An, Mungyeom Kim, Minkyeong Jeon, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.17335) / [pdf](https://arxiv.org/pdf/2612.17335) |
 | 2026-12-10 | [Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision](https://arxiv.org/abs/2612.16999) | Ahmed Bourouis, Savas Ozkan, Alaa Eddine Mazouz, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.16999) / [pdf](https://arxiv.org/pdf/2612.16999) |
 | 2026-12-10 | [MoG: Exploring Efficient 3D Gaussian Splatting with Mixture of Gaussians via Dynamic Routing](https://arxiv.org/abs/2612.16948) | Bainian Liu, Haomin Li, Fangxin Liu, et al. | cs.CV | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.16948) / [pdf](https://arxiv.org/pdf/2612.16948) |
@@ -24,7 +30,7 @@
 | 2026-12-10 | [WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors](https://arxiv.org/abs/2612.16406) | Zeyi Zheng, Xinyang Li, Peng Wang, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.16406) / [pdf](https://arxiv.org/pdf/2612.16406) |
 | 2026-12-10 | [Splat2View: Learning Viewpoint Utility Fields for 3D Gaussian Splatting](https://arxiv.org/abs/2612.16209) | Kyumin Kim, Dohae Lee, Hanul Baek, et al. | cs.CV, cs.GR | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.16209) / [pdf](https://arxiv.org/pdf/2612.16209) |
 | 2026-12-09 | [UDH: Uncertainty-driven Depth Hypotheses for Sparse-View Gaussian Splatting](https://arxiv.org/abs/2612.15805) | Harish N Sathishchandra, Liyan Chen, Philippos Mordohai | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.15805) / [pdf](https://arxiv.org/pdf/2612.15805) |
-| 2026-12-09 | [DynaSlice: Multi-Class 4D Neural SDF Reconstruction from Dynamic Cross Sections](https://arxiv.org/abs/2612.15779) | Thomas Walker, Jõao Paulo Lima, Diana Aldana, et al. | cs.CV, cs.GR | Neural Implicit / SDF, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.15779) / [pdf](https://arxiv.org/pdf/2612.15779) |
+| 2026-12-09 | [DynaSlice: Multi-Class 4D Neural SDF Reconstruction from Dynamic Cross Sections](https://arxiv.org/abs/2612.15779) | Thomas Walker, João Paulo Lima, Diana Aldana, et al. | cs.CV, cs.GR | Neural Implicit / SDF, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.15779) / [pdf](https://arxiv.org/pdf/2612.15779) |
 | 2026-12-09 | [CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction](https://arxiv.org/abs/2612.15486) | Jisang Han, Pedro Vélez, Mehdi S. M. Sajjadi, et al. | cs.CV | Dynamic / 4D | [abs](https://arxiv.org/abs/2612.15486) / [pdf](https://arxiv.org/pdf/2612.15486) |
 | 2026-12-09 | [Conformal Uncertainty Calibration for 3D Gaussian Splatting](https://arxiv.org/abs/2612.15426) | Melis Ocal, Alexander Timans, Putri A. van der Linden, et al. | cs.CV, cs.LG, stat.ML | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.15426) / [pdf](https://arxiv.org/pdf/2612.15426) |
 | 2026-12-09 | [AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction](https://arxiv.org/abs/2612.15179) | Haoxuan Li, Ziya Erkoç, Sebastian Schwarz, et al. | cs.CV, cs.GR | Radiance Field / NeRF, Explicit / Hybrid Geometry | [abs](https://arxiv.org/abs/2612.15179) / [pdf](https://arxiv.org/pdf/2612.15179) |
