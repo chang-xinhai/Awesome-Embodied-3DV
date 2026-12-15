@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-15 · **Papers:** 3557 · **Unique arXiv IDs:** 3557
+**Coverage:** 2025-01-01 to 2026-12-15 · **Papers:** 3572 · **Unique arXiv IDs:** 3572
 
 **Scope:** Gaussian, neural-implicit, mesh, point, voxel, and dynamic scene representations
 
@@ -12,6 +12,21 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-14 | [Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning](https://arxiv.org/abs/2612.22924) | Khiem Vuong, Nikhil Keetha, Johannes Schönberger, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.22924) / [pdf](https://arxiv.org/pdf/2612.22924) |
+| 2026-12-14 | [HGS-Former: Hodge-Filtered Simplicial Reasoning and 2D Gaussian Splatting for Single-Image Deraining](https://arxiv.org/abs/2612.22742) | Yuhan Chen, Wenxuan Yu, Kunyang Huang, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.22742) / [pdf](https://arxiv.org/pdf/2612.22742) |
+| 2026-12-14 | [ShinySDF: Neural Surface Rendering for Anisotropic Reflectance](https://arxiv.org/abs/2612.22592) | Albert Barreiro, Roger Marí, Rafael Redondo, et al. | cs.CV, cs.GR | Neural Implicit / SDF | [abs](https://arxiv.org/abs/2612.22592) / [pdf](https://arxiv.org/pdf/2612.22592) |
+| 2026-12-14 | [MambaSplat-4D: Rotation-Invariant 4D Classification of Gaussian Splatting Sequences](https://arxiv.org/abs/2612.22444) | Alessandro Verdiesen, H. Peter Hofstee, Zaid Al-Ars | cs.CV | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.22444) / [pdf](https://arxiv.org/pdf/2612.22444) |
+| 2026-12-14 | [DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting](https://arxiv.org/abs/2612.22321) | Mahtab Dahaghin, David Svitov, Alessio Del Bue, et al. | cs.CV, cs.GR | Gaussian Splatting, Radiance Field / NeRF, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.22321) / [pdf](https://arxiv.org/pdf/2612.22321) |
+| 2026-12-14 | [PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering](https://arxiv.org/abs/2612.22300) | Tao Cheng, Xingxuan Li, Yuanhang Lei, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.22300) / [pdf](https://arxiv.org/pdf/2612.22300) |
+| 2026-12-14 | [RefSift-GS: Reference Sifting in 3D Gaussian Splatting for Novel View Synthesis Under Challenging Illumination](https://arxiv.org/abs/2612.21736) | Qinghua Zhang, Bing Li, Tong Jin, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.21736) / [pdf](https://arxiv.org/pdf/2612.21736) |
+| 2026-12-14 | [RCGOcc: Scale-Adaptive Gaussian Splatting for Radar-Camera 3D Occupancy Prediction](https://arxiv.org/abs/2612.21626) | Geunju Baek, Geonho Bang, Dongyoung Lee, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.21626) / [pdf](https://arxiv.org/pdf/2612.21626) |
+| 2026-12-14 | [Fast4DGS: Optimizing 4D Gaussian Splatting in Minutes](https://arxiv.org/abs/2612.21437) | Yunqi Gao, Zhanfeng Liao, Jiajun Zhang, et al. | cs.CV | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.21437) / [pdf](https://arxiv.org/pdf/2612.21437) |
+| 2026-12-14 | [Better Starts, Better Splats: Rethinking Initialization during 3D Gaussian Densification](https://arxiv.org/abs/2612.21400) | Yusong Qin, Lizheng Zu, Ruo Qi, et al. | cs.CV | Gaussian Splatting, Radiance Field / NeRF | [abs](https://arxiv.org/abs/2612.21400) / [pdf](https://arxiv.org/pdf/2612.21400) |
+| 2026-12-14 | [CC-GS: Low-Memory 3D Gaussian Splatting Training via CPU-GPU Block-Wise Context Compositing](https://arxiv.org/abs/2612.21286) | Jian Xu, Siyi Wu, Yi Li, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.21286) / [pdf](https://arxiv.org/pdf/2612.21286) |
+| 2026-12-14 | [SensitiveSplat: Feed-Forward Controllable 3D Gaussian Splatting via Rendering Sensitivity and Self Distillation](https://arxiv.org/abs/2612.21270) | Badrinath Singhal, Srihari K G, Ankit Dhiman, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.21270) / [pdf](https://arxiv.org/pdf/2612.21270) |
+| 2026-12-12 | [IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity](https://arxiv.org/abs/2612.20084) | Yu Liu, Bosijin Zhang, Hubert Lim, et al. | cs.RO, cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.20084) / [pdf](https://arxiv.org/pdf/2612.20084) |
+| 2026-12-12 | [Observation-Supported Geometry for Visual Localization with 3D Gaussian Splatting](https://arxiv.org/abs/2612.19778) | Zhaopeng Ma, Yaning Zhang, Wanlong Yu, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.19778) / [pdf](https://arxiv.org/pdf/2612.19778) |
+| 2026-12-12 | [LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting](https://arxiv.org/abs/2612.19636) | Xuanwei Chang, Fangjie Li, Ayberk Acar, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.19636) / [pdf](https://arxiv.org/pdf/2612.19636) |
 | 2026-12-11 | [EmbodiChain: Generative Simulation and Model Learning for Physical AI](https://arxiv.org/abs/2612.18550) | Yueci Deng, Junhui Chen, Yulong Wu, et al. | cs.RO, cs.AI | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.18550) / [pdf](https://arxiv.org/pdf/2612.18550) |
 | 2026-12-11 | [RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures](https://arxiv.org/abs/2612.18343) | Fengyi Chen, Zhitao Wang, Ziheng Ji, et al. | cs.RO | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.18343) / [pdf](https://arxiv.org/pdf/2612.18343) |
 | 2026-12-11 | [Probabilistic Projection for Adaptive Camera Optimization in Gaussian Splatting](https://arxiv.org/abs/2612.18122) | Kaimin Liao, Luchao Wang, Yaohua Tang, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.18122) / [pdf](https://arxiv.org/pdf/2612.18122) |

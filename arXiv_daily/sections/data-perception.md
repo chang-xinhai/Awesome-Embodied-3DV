@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-15 · **Papers:** 2099 · **Unique arXiv IDs:** 2099
+**Coverage:** 2025-01-01 to 2026-12-15 · **Papers:** 2115 · **Unique arXiv IDs:** 2115
 
 **Scope:** Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics
 
@@ -12,6 +12,22 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-14 | [Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning](https://arxiv.org/abs/2612.22924) | Khiem Vuong, Nikhil Keetha, Johannes Schönberger, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.22924) / [pdf](https://arxiv.org/pdf/2612.22924) |
+| 2026-12-14 | [ShinySDF: Neural Surface Rendering for Anisotropic Reflectance](https://arxiv.org/abs/2612.22592) | Albert Barreiro, Roger Marí, Rafael Redondo, et al. | cs.CV, cs.GR | Transparent / Specular | [abs](https://arxiv.org/abs/2612.22592) / [pdf](https://arxiv.org/pdf/2612.22592) |
+| 2026-12-14 | [360°-JEPA: Latent Prediction Is All You Need](https://arxiv.org/abs/2612.22573) | Yao Zhang, Shijie Lian, Bin Yu, et al. | cs.CV, cs.AI | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.22573) / [pdf](https://arxiv.org/pdf/2612.22573) |
+| 2026-12-14 | [Diagnosing Silent Depth Failures on Transparent Objects](https://arxiv.org/abs/2612.22514) | Yajan Adhikari | cs.CV, cs.RO | Transparent / Specular, Active Imaging | [abs](https://arxiv.org/abs/2612.22514) / [pdf](https://arxiv.org/pdf/2612.22514) |
+| 2026-12-14 | [VGGM-Nexus: Unified Visual Geometry-Grounded Model](https://arxiv.org/abs/2612.22103) | Chen Zhao, Edgar Sucar, Zihang Lai, et al. | cs.CV, cs.RO | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.22103) / [pdf](https://arxiv.org/pdf/2612.22103) |
+| 2026-12-14 | [ADEPT: Robust Generative Depth Estimation from Any Depth Prompt](https://arxiv.org/abs/2612.21774) | Kun Wang, Na Zhao | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.21774) / [pdf](https://arxiv.org/pdf/2612.21774) |
+| 2026-12-14 | [OS-Omni: Optimal Selection of Geometric Features for Unsupervised Omnidirectional Stereo Matching](https://arxiv.org/abs/2612.21741) | Jaemyeong Lee, Eunjin Son, Nuri Kim, et al. | cs.CV | Depth / Geometry Prior, Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.21741) / [pdf](https://arxiv.org/pdf/2612.21741) |
+| 2026-12-14 | [PanoOVM: Open-Vocabulary Object-Centric 3D Mapping from Sparse 360$^\circ$ RGB-D Observations](https://arxiv.org/abs/2612.21651) | Jiaqi Yao, Zhongmiao Yan, Jingyi Xu, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.21651) / [pdf](https://arxiv.org/pdf/2612.21651) |
+| 2026-12-14 | [RCGOcc: Scale-Adaptive Gaussian Splatting for Radar-Camera 3D Occupancy Prediction](https://arxiv.org/abs/2612.21626) | Geunju Baek, Geonho Bang, Dongyoung Lee, et al. | cs.CV | Dense 3D Semantics | [abs](https://arxiv.org/abs/2612.21626) / [pdf](https://arxiv.org/pdf/2612.21626) |
+| 2026-12-14 | [ARStereo: Rethinking Monocular Geometry Priors for Zero-Shot Non-Lambertian Stereo Matching](https://arxiv.org/abs/2612.21621) | Zhiyue Zhang, Muxin Liu, Xiaoyang Lyu, et al. | cs.CV | Transparent / Specular | [abs](https://arxiv.org/abs/2612.21621) / [pdf](https://arxiv.org/pdf/2612.21621) |
+| 2026-12-13 | [StereoHOI: Metric 3D Hand-Object Interaction Recovery from Egocentric Stereo Videos](https://arxiv.org/abs/2612.21135) | Qiwei Wang, Xiangting Meng, Xingxing Zuo, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.21135) / [pdf](https://arxiv.org/pdf/2612.21135) |
+| 2026-12-13 | [High-Speed Human Reconstruction with Events and Frames](https://arxiv.org/abs/2612.20969) | Samuel Francis Wallace, Roberto Pellerito, Davide Scaramuzza | cs.CV | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.20969) / [pdf](https://arxiv.org/pdf/2612.20969) |
+| 2026-12-13 | [Learning Contact-Guided Blind Navigation for Humanoid Robots](https://arxiv.org/abs/2612.20769) | Shaohang Xu, Shing Ming Wong, Chung Yui Yeung, et al. | cs.RO | Transparent / Specular | [abs](https://arxiv.org/abs/2612.20769) / [pdf](https://arxiv.org/pdf/2612.20769) |
+| 2026-12-13 | [GeoBanana: Unified Generative Learning for Remote Sensing Perception](https://arxiv.org/abs/2612.20380) | Ruizhe Ou, Yong Li, Jiapeng Li, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.20380) / [pdf](https://arxiv.org/pdf/2612.20380) |
+| 2026-12-12 | [Parallax: Monocular Depth Estimation with Decoder-Conditioned Scale-Space Detail Attention](https://arxiv.org/abs/2612.20247) | Lovejeet Matharu | cs.CV, cs.AI, cs.LG | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.20247) / [pdf](https://arxiv.org/pdf/2612.20247) |
+| 2026-12-12 | [Look Before You Answer: Active Evidence Seeking for Multi-Video, Multi-Stream Reasoning](https://arxiv.org/abs/2612.20142) | Yuanhao Zou, Benjamin Planche, Zhongpai Gao, et al. | cs.CV | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.20142) / [pdf](https://arxiv.org/pdf/2612.20142) |
 | 2026-12-11 | [DILITHIUM: Deep Learning with Limited Supervision for the Segmentation of Vessels in High-Resolution 7 Tesla Magnetic Resonance Angiography Using Unsupervised and Weakly Supervised Learning](https://arxiv.org/abs/2612.18829) | Chethan Radhakrishna, Hendrik Mattern, Oliver Speck, et al. | eess.IV, cs.AI, cs.CV | Active Imaging | [abs](https://arxiv.org/abs/2612.18829) / [pdf](https://arxiv.org/pdf/2612.18829) |
 | 2026-12-11 | [AntiUAV3D: A Large-Scale Benchmark for Monocular 3D UAV Detection in the Wild](https://arxiv.org/abs/2612.18553) | Shuai Tang, Muye Li, Jiale Wang, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.18553) / [pdf](https://arxiv.org/pdf/2612.18553) |
 | 2026-12-11 | [Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework](https://arxiv.org/abs/2612.18392) | Zarin Anjum Madhiha, Antar Mazumder, Amirul Islam, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.18392) / [pdf](https://arxiv.org/pdf/2612.18392) |

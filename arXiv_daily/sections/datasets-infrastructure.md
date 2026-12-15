@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-15 · **Papers:** 633 · **Unique arXiv IDs:** 633
+**Coverage:** 2025-01-01 to 2026-12-15 · **Papers:** 636 · **Unique arXiv IDs:** 636
 
 **Scope:** Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV
 
@@ -12,6 +12,9 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-14 | [MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset](https://arxiv.org/abs/2612.22690) | Nitya Narahari, Prerana Somarapu, Ayush Pandey | cs.RO, cs.MA | Dataset | [abs](https://arxiv.org/abs/2612.22690) / [pdf](https://arxiv.org/pdf/2612.22690) |
+| 2026-12-13 | [OrthoCities: A Cross-City Aerial Benchmark and Height-Consistent Point Diffusion for Metric Roof Reconstruction](https://arxiv.org/abs/2612.21146) | Youssef Korny, Han-Gyeol Kim, Changhyun Lee, et al. | cs.CV | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.21146) / [pdf](https://arxiv.org/pdf/2612.21146) |
+| 2026-12-13 | [Depth-Aware Visual Manipulation Relationship Reasoning with Gated Decoder-Layer Aggregation](https://arxiv.org/abs/2612.20850) | Yucen Peng, Xibo Ke, Weibang Bai | cs.RO | Dataset | [abs](https://arxiv.org/abs/2612.20850) / [pdf](https://arxiv.org/pdf/2612.20850) |
 | 2026-12-11 | [ArcheOne-3D: Grounding Any 3D Object in the Wild](https://arxiv.org/abs/2612.19038) | Dingkang Liang, Sifan Tu, Yilin Zhao, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.19038) / [pdf](https://arxiv.org/pdf/2612.19038) |
 | 2026-12-10 | [MAGE: Metric Agentic Geometry Estimation using Accidental Rulers](https://arxiv.org/abs/2612.17342) | Guangzhao He, Linyi Jin, Pratul P. Srinivasan, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.17342) / [pdf](https://arxiv.org/pdf/2612.17342) |
 | 2026-12-09 | [EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation](https://arxiv.org/abs/2612.15791) | Bikram Boote, Ozgur Kara, Junho Kim, et al. | cs.CV | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.15791) / [pdf](https://arxiv.org/pdf/2612.15791) |

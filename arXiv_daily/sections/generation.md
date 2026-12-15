@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-15 · **Papers:** 1195 · **Unique arXiv IDs:** 1195
+**Coverage:** 2025-01-01 to 2026-12-15 · **Papers:** 1201 · **Unique arXiv IDs:** 1201
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
 
@@ -12,6 +12,12 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-14 | [CamTrace: Emergent Correspondence in Image-to-3D Generators Reveals the Camera Pose](https://arxiv.org/abs/2612.22282) | Oscar Breiner, Angela Dai, Ronald Clark | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.22282) / [pdf](https://arxiv.org/pdf/2612.22282) |
+| 2026-12-14 | [Survey on Compositional 3D Indoor Scene Generation](https://arxiv.org/abs/2612.21639) | Hou In Ivan Tam, Hou In Derek Pun, Austin T. Wang, et al. | cs.GR, cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2612.21639) / [pdf](https://arxiv.org/pdf/2612.21639) |
+| 2026-12-13 | [CoReGen: Coupled Planning and Hierarchical Revision for Physically Interactive Building-Scale Scene Generation](https://arxiv.org/abs/2612.21056) | Junyi Yao, Mingxuan Zhao, Pufan Li, et al. | cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2612.21056) / [pdf](https://arxiv.org/pdf/2612.21056) |
+| 2026-12-13 | [DiCa: Displacement-Guided Caching for Multimodal Flow Editing](https://arxiv.org/abs/2612.20972) | Yubo Dong, Xu Jingran, Liang Zhang, et al. | cs.CV | 3D Editing | [abs](https://arxiv.org/abs/2612.20972) / [pdf](https://arxiv.org/pdf/2612.20972) |
+| 2026-12-13 | [Dust: Small Open Models That Write 3D Assets as Code](https://arxiv.org/abs/2612.20963) | Thibault Neveu, Andrea Loy, Lucy Paureau, et al. | cs.CV, cs.GR, cs.LG | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.20963) / [pdf](https://arxiv.org/pdf/2612.20963) |
+| 2026-12-13 | [ArtiLogic: Manual-Grounded Generation of 3D Appliances with Physically Executable Logic](https://arxiv.org/abs/2612.20635) | Jinze Wu, Yurun Chen, Minchao Jiang, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.20635) / [pdf](https://arxiv.org/pdf/2612.20635) |
 | 2026-12-11 | [EmbodiChain: Generative Simulation and Model Learning for Physical AI](https://arxiv.org/abs/2612.18550) | Yueci Deng, Junhui Chen, Yulong Wu, et al. | cs.RO, cs.AI | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.18550) / [pdf](https://arxiv.org/pdf/2612.18550) |
 | 2026-12-11 | [ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation](https://arxiv.org/abs/2612.18421) | Yiming Du, Xuqin Wang, Yang Bai, et al. | cs.CV, cs.AI | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.18421) / [pdf](https://arxiv.org/pdf/2612.18421) |
 | 2026-12-11 | [EdiTok: Learning to Edit 3D Scenes in Token Space](https://arxiv.org/abs/2612.17889) | Maria Parelli, Mohammad Asim, Michael Niemeyer, et al. | cs.CV | 3D Editing | [abs](https://arxiv.org/abs/2612.17889) / [pdf](https://arxiv.org/pdf/2612.17889) |
