@@ -2,14 +2,14 @@
 
 > A high-recall candidate archive for manual curation into [Awesome-Embodied-3DV](../README.md). It is intentionally broader than the curated list.
 
-**Coverage:** 2025-01-01 to 2026-12-14 · **Unique papers:** 11404
+**Coverage:** 2025-01-01 to 2026-12-15 · **Unique papers:** 11408
 
 ## Sections
 
 | Section | Papers | Scope |
 | :------ | -----: | :---- |
-| [Data Perception](sections/data-perception.md) | 2095 | Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics |
-| [3D/4D Representation](sections/representation.md) | 3558 | Gaussian, neural-implicit, mesh, point, voxel, and dynamic scene representations |
+| [Data Perception](sections/data-perception.md) | 2099 | Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics |
+| [3D/4D Representation](sections/representation.md) | 3557 | Gaussian, neural-implicit, mesh, point, voxel, and dynamic scene representations |
 | [3D Reconstruction](sections/reconstruction.md) | 3565 | Object and scene recovery, feed-forward geometry, mapping, SLAM, and dynamic reconstruction |
 | [3D Generation & Assets](sections/generation.md) | 1195 | Objects, parts, articulated assets, scenes, editing, and simulation-ready generation |
 | [Embodiment & World Models](sections/embodiment-world-models.md) | 3230 | Persistent 3D scene state, scene graphs, agent grounding, interaction, and sim-to-real |
@@ -21,16 +21,16 @@ A paper is stored once in [`data/papers.json`](data/papers.json) but may appear 
 
 ### Data Perception
 
+- 2026-12-11 — [DILITHIUM: Deep Learning with Limited Supervision for the Segmentation of Vessels in High-Resolution 7 Tesla Magnetic Resonance Angiography Using Unsupervised and Weakly Supervised Learning](https://arxiv.org/abs/2612.18829)
+- 2026-12-11 — [AntiUAV3D: A Large-Scale Benchmark for Monocular 3D UAV Detection in the Wild](https://arxiv.org/abs/2612.18553)
+- 2026-12-11 — [Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework](https://arxiv.org/abs/2612.18392)
 - 2026-12-11 — [3D-GIFs: 3D Gaussian Infrared Fields for Multisensory Scene Reconstruction](https://arxiv.org/abs/2612.18033)
+- 2026-12-11 — [HeadFreeVLN: Bridging Actuation and Collision Gaps in Panoramic Vision-and-Language Navigation](https://arxiv.org/abs/2612.18017)
 - 2026-12-11 — [Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification](https://arxiv.org/abs/2612.17922)
 - 2026-12-10 — [UMT-DD: Reliability-Guided Heterogeneous Teacher Distillation for Nighttime Monocular Depth Estimation](https://arxiv.org/abs/2612.16974)
 - 2026-12-10 — [RayCal: Calibrating Generic Ray Models for Any Camera from Video in the Wild](https://arxiv.org/abs/2612.16551)
 - 2026-12-10 — [When Does Tracking Error Matter in UMI? An Empirical Study of Pose Noise and Manipulation Performance](https://arxiv.org/abs/2612.16040)
 - 2026-12-09 — [ContextDepth: Boosting Metric Depth Estimation via Richer Context](https://arxiv.org/abs/2612.15290)
-- 2026-12-09 — [MIRA: Multimodal Interleaved Reasoning with Adaptive Visual Tokens](https://arxiv.org/abs/2612.15131)
-- 2026-12-09 — [RGB Anchors, Event Updates: High-Rate Streaming Metric Depth with Geometry Foundation Models](https://arxiv.org/abs/2612.14208)
-- 2026-12-08 — [Legato-GS: Per-Event Supervision for Dynamic Gaussian Reconstruction](https://arxiv.org/abs/2612.13322)
-- 2026-12-08 — [Detection of Moving Objects via an Event-based Camera and a Fast Steering Mirror](https://arxiv.org/abs/2612.13074)
 
 ### 3D/4D Representation
 

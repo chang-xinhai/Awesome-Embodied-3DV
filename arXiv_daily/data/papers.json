@@ -27,6 +27,7 @@
       "url": "https://arxiv.org/abs/2612.19038",
       "pdf_url": "https://arxiv.org/pdf/2612.19038",
       "query_sources": [
+        "depth-and-sensing",
         "embodied-world-models"
       ],
       "topics": [
@@ -156,6 +157,78 @@
         ]
       }
     },
+    "2612.18829": {
+      "arxiv_id": "2612.18829",
+      "title": "DILITHIUM: Deep Learning with Limited Supervision for the Segmentation of Vessels in High-Resolution 7 Tesla Magnetic Resonance Angiography Using Unsupervised and Weakly Supervised Learning",
+      "abstract": "Deep learning segments cerebral vessels in 7 Tesla (7T) Time-of-Flight Magnetic Resonance Angiography (TOF-MRA) well, but it needs voxel-wise 3D annotations, which are slow to produce at 0.3 mm resolution. DILITHIUM trains a 3D WNet, built from Attention U-Nets or from U-Nets with multi-scale supervision, either without labels (soft normalised cut and perceptual reconstruction losses) or with 2D Maximum Intensity Projections (MIPs) of the annotations as the only labels. In 5-fold cross-validation on 14 StudyForrest volumes with four held-out test volumes, unsupervised models reached a median Dice of 53.8-54.3 on the three artefact-free test volumes. MIP supervision raised this to 60.6-64.8, in at least four of five folds and in every test volume, recovering 7 to 10 of the 25 Dice points between unsupervised and fully supervised training. Binary masks also need no 3D labels: choosing the output channel on MIP annotations and the threshold from the expected vessel volume fraction gave 52.7-65.1, not distinguishable from 3D calibration for five of six models, whereas label-free binarisation failed. We also report where the models fail: most false-positive voxels (median 76%) lie outside the brain, and a volume with wrap-around artefacts lowered all methods, including supervised ones.",
+      "authors": [
+        "Chethan Radhakrishna",
+        "Hendrik Mattern",
+        "Oliver Speck",
+        "Andreas Nuernberger",
+        "Soumick Chatterjee"
+      ],
+      "published": "2026-12-11",
+      "updated": "2026-12-11",
+      "primary_category": "eess.IV",
+      "categories": [
+        "eess.IV",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "comment": null,
+      "journal_ref": null,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2612.18829",
+      "pdf_url": "https://arxiv.org/pdf/2612.18829",
+      "query_sources": [
+        "depth-and-sensing"
+      ],
+      "topics": [
+        "data_perception"
+      ],
+      "matches": {
+        "data_perception": [
+          "Active Imaging"
+        ]
+      }
+    },
+    "2612.18553": {
+      "arxiv_id": "2612.18553",
+      "title": "AntiUAV3D: A Large-Scale Benchmark for Monocular 3D UAV Detection in the Wild",
+      "abstract": "In-the-wild monocular 3D UAV detection jointly estimates the category, 3D location, size, and pose of objects, providing a rapid and low-cost solution for anti-UAV perception in 3D space. However, existing anti-UAV datasets primarily focus on 2D detection and tracking, while available 3D annotations remain limited in scale and scene diversity, restricting detector training and unified evaluation. To address this issue, we introduce AntiUAV3D, a large-scale monocular 3D UAV detection benchmark comprising 154,480 real-world frames and 600,000 simulated frames with accurate 3D bounding boxes. It covers diverse UAV categories, distances, scales, orientations, backgrounds, illumination, and weather conditions. We further benchmark representative state-of-the-art monocular 3D detectors on AntiUAV3D, revealing the difficulty of accurate depth estimation for small, distant, and arbitrarily oriented UAVs. To tackle this challenge, we propose MonoUAV3D, a geometry-guided detector with a rotation-aware depth module. The module estimates the camera-vertical physical height from predicted 3D size and roll-pitch orientation, computes geometric depth through perspective projection, and predicts a residual correction using local object features and geometric-depth uncertainty. On the AntiUAV3D-real test set, MonoUAV3D improves 3D AP by 9.83 points and reduces localization error by 1.91m compared with the latest method, demonstrating the advance of our method.",
+      "authors": [
+        "Shuai Tang",
+        "Muye Li",
+        "Jiale Wang",
+        "Shenghui Huang",
+        "Hai Wu",
+        "Qingyao Wu",
+        "Ke Chen"
+      ],
+      "published": "2026-12-11",
+      "updated": "2026-12-11",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Accepted to AAAI 2027",
+      "journal_ref": null,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2612.18553",
+      "pdf_url": "https://arxiv.org/pdf/2612.18553",
+      "query_sources": [
+        "depth-and-sensing"
+      ],
+      "topics": [
+        "data_perception"
+      ],
+      "matches": {
+        "data_perception": [
+          "Depth / Geometry Prior"
+        ]
+      }
+    },
     "2612.18550": {
       "arxiv_id": "2612.18550",
       "title": "EmbodiChain: Generative Simulation and Model Learning for Physical AI",
@@ -255,6 +328,7 @@
       "url": "https://arxiv.org/abs/2612.18505",
       "pdf_url": "https://arxiv.org/pdf/2612.18505",
       "query_sources": [
+        "depth-and-sensing",
         "embodied-world-models"
       ],
       "topics": [
@@ -302,6 +376,39 @@
       "matches": {
         "generation": [
           "Image / Text-to-3D"
+        ]
+      }
+    },
+    "2612.18392": {
+      "arxiv_id": "2612.18392",
+      "title": "Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework",
+      "abstract": "Autonomous aerial vehicles, such as drones, show great promise for search-and-rescue missions in flooded regions, but they must balance payload against flight time. Depth sensors such as Light Detection and Ranging (LiDAR) and RGB-D cameras provide depth information about subjects of interest relative to flood levels, which is crucial for rescue planning, prioritizing victims, and reconstructing the affected zone. However, these heavy sensors drain batteries faster, reducing flight time and coverage, and their data is computationally expensive to process, making 3D object detection impractical in time-critical flood scenarios. In contrast, lightweight 2D cameras with onboard real-time detection consume less power and sustain longer flights, but the absence of depth information hampers autonomous path planning, since the system cannot distinguish the relative heights of subjects to prioritize rescue. In this paper, we address these gaps with a joint segmentation and 3D-mapping framework based on monocular depth estimation, which requires only the drone's image feed to recover the relative depth of victims and artifacts in flood-affected regions. Our pipeline segments four classes in 3D, namely flood, human, vehicle, and house, and computes per-class relative height statistics to support autonomous 3D path planning for search-and-rescue missions. For precise offline 3D maps, we use Roboflow Detection Transformer Segmentation (RF-DETR-Seg-Medium), which achieves the highest mask mAP@50-95 of 67.2% (51.3% on the human class), while the You Only Look Once segmentation model (YOLO11l-seg) enables real-time onboard inference for autonomous search-and-rescue decision-making.",
+      "authors": [
+        "Zarin Anjum Madhiha",
+        "Antar Mazumder",
+        "Amirul Islam",
+        "Md. Ashraful Alam"
+      ],
+      "published": "2026-12-11",
+      "updated": "2026-12-11",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "20 pages, 7 figures, 6 tables",
+      "journal_ref": null,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2612.18392",
+      "pdf_url": "https://arxiv.org/pdf/2612.18392",
+      "query_sources": [
+        "depth-and-sensing"
+      ],
+      "topics": [
+        "data_perception"
+      ],
+      "matches": {
+        "data_perception": [
+          "Depth / Geometry Prior"
         ]
       }
     },
@@ -538,6 +645,7 @@
       "url": "https://arxiv.org/abs/2612.18033",
       "pdf_url": "https://arxiv.org/pdf/2612.18033",
       "query_sources": [
+        "depth-and-sensing",
         "reconstruction-and-mapping",
         "representations"
       ],
@@ -556,6 +664,41 @@
         ],
         "reconstruction": [
           "Object / Scene Reconstruction"
+        ]
+      }
+    },
+    "2612.18017": {
+      "arxiv_id": "2612.18017",
+      "title": "HeadFreeVLN: Bridging Actuation and Collision Gaps in Panoramic Vision-and-Language Navigation",
+      "abstract": "Panoramic vision-language models achieve strong simulation accuracy in vision-and-language navigation (VLN), yet unexpected mid-path obstacles make real-world deployment unreliable. Standard training data rarely covers detours around blocked routes, and rotating the chassis in place under actuation noise causes turning drift and wall collisions even on a planned detour. We present HeadFreeVLN, a panoramic VLN framework for reliable physical obstacle avoidance without architectural changes or retraining from scratch. We place procedural obstacles along reference routes, synthesize history-consistent detours on existing navigation meshes, and lightly post-train the policy. At deployment, a virtual heading (VH) interface cyclically shifts 360-degree panoramas to decouple policy heading from chassis yaw for zero-rotation linear motion. On held-out obstacles, post-training raises collision-free success (CFS) from 39.6% to 60.6%, while VH improves CFS by 11.0 points over body rotation under actuation noise and cuts wall-collision steps by 58% / 56% on noisy R2R-CE and RxR-CE. Real-world deployment on a four-wheel-steered robot raises CFS from 0% to 80% and cuts body rotation by 97.0%.",
+      "authors": [
+        "Mingyang Bi",
+        "Weiye Zhu",
+        "Runnan Lu",
+        "Hao Zheng",
+        "Feng Zheng"
+      ],
+      "published": "2026-12-11",
+      "updated": "2026-12-11",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "comment": "8 pages, 3 figures",
+      "journal_ref": null,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2612.18017",
+      "pdf_url": "https://arxiv.org/pdf/2612.18017",
+      "query_sources": [
+        "depth-and-sensing"
+      ],
+      "topics": [
+        "data_perception"
+      ],
+      "matches": {
+        "data_perception": [
+          "Wide-FOV Perception"
         ]
       }
     },
@@ -629,6 +772,7 @@
       "url": "https://arxiv.org/abs/2612.17922",
       "pdf_url": "https://arxiv.org/pdf/2612.17922",
       "query_sources": [
+        "depth-and-sensing",
         "reconstruction-and-mapping"
       ],
       "topics": [
@@ -8770,13 +8914,13 @@
     "2612.08678": {
       "arxiv_id": "2612.08678",
       "title": "Harness4D: Closed-Loop 4D Perception, Physical Verification, and Interaction-Specific Refinement for Agentic Monocular Real2Sim",
-      "abstract": "Reconstructing editable, physically grounded 4D multi-object interactions from a monocular video is vital for embodied simulation. Neural 4DGS pipelines (e.g., HAT-4D) lack watertight collision meshes and require manual clicks under heavy occlusion, whereas blind video-to-Blender agents (e.g., Mini-BVB) suffer depth-scale illusions, inter-object penetration, solid-object engulfment, and pale-contour washout. We present Harness4D, a two-stage agentic Real2Sim framework lifting a single RGB video into an editable 4D Blender scene with zero human clicks and zero multi-view GT at inference. In Stage I (Harness4D v2), a multimodal coding agent runs inside a closed-loop harness uniting honest 4D sensing (obs4d: VGGT-1B, SAM 2.1, CoTracker3 with depth erosion and explicit NaN occlusion ledgers), 12+4 event sampling, on-demand track4d, and a SHA-256-gated verifier (check4d) auditing Collection-grouped BVH collisions, 6-ray Jordan-Brouwer solid containment, real-RGB studio backgrounds, and CIE Lab contrast. In Stage II, frozen-parent branching pairs source-only refinement (FTCD) and ray-visibility occlusion memory (M) with regression-gated rollback (Meta-Harness) plus dedicated kernels for cutting, pressing, and bilateral grasping. Across 40 disjoint MVOIK-4D clips (Drive-20 and Core-20) and non-rigid suites, Harness4D v2 cuts inter-entity penetration from 78.23% to 9.48% (16/20 zero) and solid containment from 17.71% to 0.42% (19/20 zero) on Drive-20, lifting 4-view Masked PSNR by +0.69 dB, V-JEPA 2.1 to 0.9003, and Dual-VQA retention to 98.08%. On Core-20, it surpasses L4GM and Mini-BVB in Relation (6.96), Deform (7.91), FVD (441.1), and long-term memory (0.4756), while mechanism kernels cut fruit-flesh intersections (67 to 12/256) and native slice shrinkage (5.77% to 0.00002%).",
+      "abstract": "A gripper can appear to grasp an object in a video even when its reconstructed jaws pass through the object in 3D. Harness4D addresses this ambiguity when converting a single RGB video into an editable, animated Blender scene. A coding agent uses object tracks and depth estimates to reconstruct how objects move through contact and occlusion. It then checks the resulting animation: where do meshes intersect, does a hidden object reappear at the right time, and do the rendered outlines match the video? These checks identify which objects and frames need revision. Across scenes, a second loop tests proposed changes to the reconstruction procedure against the previous version on the same clips, so that an edit that improves appearance can be rejected if it introduces collisions. On 20 Drive-20 clips, Harness4D reduces the mean fraction of frames with inter-object penetration from 78.23% for Mini-BVB to 9.48%, while improving four-view masked PSNR by 0.69 dB. On the separate Core-20 set, screening refinements reduces penetration from 12.66% to 8.75% while preserving the ungated model's four-view CLIP score.",
       "authors": [
         "Hao Lou",
         "Chengyu Zhang"
       ],
       "published": "2026-12-05",
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "primary_category": "cs.CV",
       "categories": [
         "cs.CV",
@@ -8791,14 +8935,9 @@
         "depth-and-sensing"
       ],
       "topics": [
-        "representation",
         "embodiment_world_models"
       ],
       "matches": {
-        "representation": [
-          "Gaussian Splatting",
-          "Dynamic / 4D"
-        ],
         "embodiment_world_models": [
           "Sim-to-Real"
         ]
@@ -425695,7 +425834,7 @@
     }
   },
   "coverage_start": "2025-01-01",
-  "coverage_end": "2026-12-14",
-  "paper_count": 11404,
-  "generated_at": "2026-12-14T12:50:26+00:00"
+  "coverage_end": "2026-12-15",
+  "paper_count": 11408,
+  "generated_at": "2026-12-15T00:28:49+00:00"
 }

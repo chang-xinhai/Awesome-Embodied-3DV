@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-14 · **Papers:** 2095 · **Unique arXiv IDs:** 2095
+**Coverage:** 2025-01-01 to 2026-12-15 · **Papers:** 2099 · **Unique arXiv IDs:** 2099
 
 **Scope:** Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics
 
@@ -12,7 +12,11 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-11 | [DILITHIUM: Deep Learning with Limited Supervision for the Segmentation of Vessels in High-Resolution 7 Tesla Magnetic Resonance Angiography Using Unsupervised and Weakly Supervised Learning](https://arxiv.org/abs/2612.18829) | Chethan Radhakrishna, Hendrik Mattern, Oliver Speck, et al. | eess.IV, cs.AI, cs.CV | Active Imaging | [abs](https://arxiv.org/abs/2612.18829) / [pdf](https://arxiv.org/pdf/2612.18829) |
+| 2026-12-11 | [AntiUAV3D: A Large-Scale Benchmark for Monocular 3D UAV Detection in the Wild](https://arxiv.org/abs/2612.18553) | Shuai Tang, Muye Li, Jiale Wang, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.18553) / [pdf](https://arxiv.org/pdf/2612.18553) |
+| 2026-12-11 | [Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework](https://arxiv.org/abs/2612.18392) | Zarin Anjum Madhiha, Antar Mazumder, Amirul Islam, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.18392) / [pdf](https://arxiv.org/pdf/2612.18392) |
 | 2026-12-11 | [3D-GIFs: 3D Gaussian Infrared Fields for Multisensory Scene Reconstruction](https://arxiv.org/abs/2612.18033) | Janghyun Kim, Minseong Kweon, Ukcheol Shin, et al. | cs.CV | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.18033) / [pdf](https://arxiv.org/pdf/2612.18033) |
+| 2026-12-11 | [HeadFreeVLN: Bridging Actuation and Collision Gaps in Panoramic Vision-and-Language Navigation](https://arxiv.org/abs/2612.18017) | Mingyang Bi, Weiye Zhu, Runnan Lu, et al. | cs.RO, cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.18017) / [pdf](https://arxiv.org/pdf/2612.18017) |
 | 2026-12-11 | [Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification](https://arxiv.org/abs/2612.17922) | Siqi Tan, Jan Quenzel, Benjamin Aaron Snowdon, et al. | cs.RO, cs.CV | Dense 3D Semantics | [abs](https://arxiv.org/abs/2612.17922) / [pdf](https://arxiv.org/pdf/2612.17922) |
 | 2026-12-10 | [UMT-DD: Reliability-Guided Heterogeneous Teacher Distillation for Nighttime Monocular Depth Estimation](https://arxiv.org/abs/2612.16974) | Mohan Zhang, Xuetai Wang, Jiayan Jiang, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.16974) / [pdf](https://arxiv.org/pdf/2612.16974) |
 | 2026-12-10 | [RayCal: Calibrating Generic Ray Models for Any Camera from Video in the Wild](https://arxiv.org/abs/2612.16551) | Mukai Yu, Xiang Fei, Anton Wietzke, et al. | cs.CV, cs.RO | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.16551) / [pdf](https://arxiv.org/pdf/2612.16551) |

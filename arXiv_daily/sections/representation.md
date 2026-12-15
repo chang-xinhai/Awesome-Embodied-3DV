@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-14 · **Papers:** 3558 · **Unique arXiv IDs:** 3558
+**Coverage:** 2025-01-01 to 2026-12-15 · **Papers:** 3557 · **Unique arXiv IDs:** 3557
 
 **Scope:** Gaussian, neural-implicit, mesh, point, voxel, and dynamic scene representations
 
@@ -69,7 +69,6 @@
 | 2026-12-05 | [EgoLayout: Towards a Structured Human-Understandable Scene Representation from Egocentric Views](https://arxiv.org/abs/2612.08858) | Yue Wang, Yu Zhao, Meishan Zhang, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.08858) / [pdf](https://arxiv.org/pdf/2612.08858) |
 | 2026-12-05 | [PhotoKoopman-ODE: Photometrically Calibrated Dual-Scale 3D Gaussian World Models for Causal Future Forecasting](https://arxiv.org/abs/2612.08790) | Ke Luo, Wei Zhai, Yang Cao | cs.CV | Gaussian Splatting, Radiance Field / NeRF, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.08790) / [pdf](https://arxiv.org/pdf/2612.08790) |
 | 2026-12-05 | [SDFleap: Neural SDF Just Needs a Good Start](https://arxiv.org/abs/2612.08739) | Ilia Chelak, Yoichi Sato, Yasuyuki Matsushita | cs.CV | Neural Implicit / SDF | [abs](https://arxiv.org/abs/2612.08739) / [pdf](https://arxiv.org/pdf/2612.08739) |
-| 2026-12-05 | [Harness4D: Closed-Loop 4D Perception, Physical Verification, and Interaction-Specific Refinement for Agentic Monocular Real2Sim](https://arxiv.org/abs/2612.08678) | Hao Lou, Chengyu Zhang | cs.CV, cs.RO | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.08678) / [pdf](https://arxiv.org/pdf/2612.08678) |
 | 2026-12-05 | [GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion](https://arxiv.org/abs/2612.08438) | Tanushree Banerjee, Inbum Park, Pranav Asthana, et al. | cs.CV, cs.GR | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.08438) / [pdf](https://arxiv.org/pdf/2612.08438) |
 | 2026-12-04 | [Triangulation-Guided and Adaptive Matching for 3DGS Surface Reconstruction](https://arxiv.org/abs/2612.08286) | Lorenzo De Rebotti, Emanuele Giacomini, Luca Di Giammarino, et al. | cs.CV, cs.GR | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.08286) / [pdf](https://arxiv.org/pdf/2612.08286) |
 | 2026-12-04 | [Anatomical Support in Sparse-View X-ray-to-CT Reconstruction: A Controlled Gaussian Splatting Study](https://arxiv.org/abs/2612.08175) | Dohyun Kweon, Kyeonghun Kim, Jungwoo Suh, et al. | eess.IV, cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.08175) / [pdf](https://arxiv.org/pdf/2612.08175) |
