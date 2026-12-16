@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-16 · **Papers:** 2115 · **Unique arXiv IDs:** 2115
+**Coverage:** 2025-01-01 to 2026-12-16 · **Papers:** 2123 · **Unique arXiv IDs:** 2123
 
 **Scope:** Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics
 
@@ -12,6 +12,14 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-15 | [MapSplat: Feed-Forward Geometry Beyond Visible Surfaces](https://arxiv.org/abs/2612.25145) | Mehar Khurana, Nikhil Keetha, Khiem Vuong, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.25145) / [pdf](https://arxiv.org/pdf/2612.25145) |
+| 2026-12-15 | [IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing](https://arxiv.org/abs/2612.25016) | Yidong Huang, Subhojyoti Mukherjee, Krishna Kumar Singh, et al. | cs.CV, cs.AI | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.25016) / [pdf](https://arxiv.org/pdf/2612.25016) |
+| 2026-12-15 | [On-the-Fly S3D: Online Open-Vocabulary Semantic 3D Reconstruction from UAV Imagery](https://arxiv.org/abs/2612.24560) | Chunyu Dou, Yifei Yu, Tengfei Wang, et al. | cs.CV | Dense 3D Semantics | [abs](https://arxiv.org/abs/2612.24560) / [pdf](https://arxiv.org/pdf/2612.24560) |
+| 2026-12-15 | [QR Code Relocalization of Mobile Robots in 2D LiDAR Maps Using Depth-Based SVD Plane Normal Estimation](https://arxiv.org/abs/2612.24430) | M. Karnekar, G. Ramkumar | cs.RO | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.24430) / [pdf](https://arxiv.org/pdf/2612.24430) |
+| 2026-12-15 | [SphereShift-JEPA: Difficulty-Guided Spherical Mask Shifting for Panoramic Representation Learning](https://arxiv.org/abs/2612.24306) | Zhangyang Lu, Deyi Ji, Qi Zhu, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.24306) / [pdf](https://arxiv.org/pdf/2612.24306) |
+| 2026-12-15 | [DeCo: Training-Free Basis Maps for Depth Correction](https://arxiv.org/abs/2612.24222) | Ludvig Dillén, Sebastian Cavada, Mårten Wadenbäck, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.24222) / [pdf](https://arxiv.org/pdf/2612.24222) |
+| 2026-12-15 | [Strike and Release: Proximity-Guided Transient-Contact Control for Robotic Percussion](https://arxiv.org/abs/2612.24042) | Hongyi Yang, Ran Duan, Chenxi Xiao | cs.RO | Active Imaging | [abs](https://arxiv.org/abs/2612.24042) / [pdf](https://arxiv.org/pdf/2612.24042) |
+| 2026-12-15 | [PanoTVP: Panorama-Aware Text-Visual Prompt Collaboration for Open Panoramic Segmentation](https://arxiv.org/abs/2612.24028) | Yitao Zhu, Hang Xu, Xinyuan Liu, et al. | cs.CV, cs.AI | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.24028) / [pdf](https://arxiv.org/pdf/2612.24028) |
 | 2026-12-14 | [Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning](https://arxiv.org/abs/2612.22924) | Khiem Vuong, Nikhil Keetha, Johannes Schönberger, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.22924) / [pdf](https://arxiv.org/pdf/2612.22924) |
 | 2026-12-14 | [ShinySDF: Neural Surface Rendering for Anisotropic Reflectance](https://arxiv.org/abs/2612.22592) | Albert Barreiro, Roger Marí, Rafael Redondo, et al. | cs.CV, cs.GR | Transparent / Specular | [abs](https://arxiv.org/abs/2612.22592) / [pdf](https://arxiv.org/pdf/2612.22592) |
 | 2026-12-14 | [360°-JEPA: Latent Prediction Is All You Need](https://arxiv.org/abs/2612.22573) | Yao Zhang, Shijie Lian, Bin Yu, et al. | cs.CV, cs.AI | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.22573) / [pdf](https://arxiv.org/pdf/2612.22573) |

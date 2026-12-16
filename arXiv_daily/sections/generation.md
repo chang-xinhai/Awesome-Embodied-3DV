@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-16 · **Papers:** 1201 · **Unique arXiv IDs:** 1201
+**Coverage:** 2025-01-01 to 2026-12-16 · **Papers:** 1204 · **Unique arXiv IDs:** 1204
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
 
@@ -12,7 +12,10 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
-| 2026-12-14 | [CamTrace: Emergent Correspondence in Image-to-3D Generators Reveals the Camera Pose](https://arxiv.org/abs/2612.22282) | Oscar Breiner, Angela Dai, Ronald Clark | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.22282) / [pdf](https://arxiv.org/pdf/2612.22282) |
+| 2026-12-15 | [Pro3D-Editor++: Proactive View Grounding for 3D Editing by Reframing Video Priors](https://arxiv.org/abs/2612.24289) | Mengqi Huang, Zhendong Mao, Yang Zheng, et al. | cs.CV, cs.AI | 3D Editing | [abs](https://arxiv.org/abs/2612.24289) / [pdf](https://arxiv.org/pdf/2612.24289) |
+| 2026-12-15 | [GAMES: Hierarchical Graph-Guided Agentic Modeling for Editable Scenes from Multi-View RGB Images](https://arxiv.org/abs/2612.23639) | Li Lv, Shijie Wang, Bofeng Wu, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.23639) / [pdf](https://arxiv.org/pdf/2612.23639) |
+| 2026-12-14 | [SlicerCR: Open-Source Continuum Robot Visualization and Control Architecture in 3D Slicer](https://arxiv.org/abs/2612.23281) | Letian Ai, Chang Zhou, Yifan Wang, et al. | cs.RO | Part / Articulated Asset | [abs](https://arxiv.org/abs/2612.23281) / [pdf](https://arxiv.org/pdf/2612.23281) |
+| 2026-12-14 | [CamTrace: Emergent Correspondence in Image-to-3D Generators Reveals the Camera Pose](https://arxiv.org/abs/2612.22282) | Oscar Breiner, Angela Dai, Ronald Clark | cs.CV, cs.GR, cs.LG | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.22282) / [pdf](https://arxiv.org/pdf/2612.22282) |
 | 2026-12-14 | [Survey on Compositional 3D Indoor Scene Generation](https://arxiv.org/abs/2612.21639) | Hou In Ivan Tam, Hou In Derek Pun, Austin T. Wang, et al. | cs.GR, cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2612.21639) / [pdf](https://arxiv.org/pdf/2612.21639) |
 | 2026-12-13 | [CoReGen: Coupled Planning and Hierarchical Revision for Physically Interactive Building-Scale Scene Generation](https://arxiv.org/abs/2612.21056) | Junyi Yao, Mingxuan Zhao, Pufan Li, et al. | cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2612.21056) / [pdf](https://arxiv.org/pdf/2612.21056) |
 | 2026-12-13 | [DiCa: Displacement-Guided Caching for Multimodal Flow Editing](https://arxiv.org/abs/2612.20972) | Yubo Dong, Xu Jingran, Liang Zhang, et al. | cs.CV | 3D Editing | [abs](https://arxiv.org/abs/2612.20972) / [pdf](https://arxiv.org/pdf/2612.20972) |
