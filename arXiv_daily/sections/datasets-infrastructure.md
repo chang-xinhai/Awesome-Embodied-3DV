@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-17 · **Papers:** 636 · **Unique arXiv IDs:** 636
+**Coverage:** 2025-01-01 to 2026-12-17 · **Papers:** 640 · **Unique arXiv IDs:** 640
 
 **Scope:** Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV
 
@@ -12,6 +12,10 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-16 | [EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild](https://arxiv.org/abs/2612.26540) | Hairong Qu, Hongyu Ma, Shiqi Zhao, et al. | cs.CV, cs.RO | Dataset, Survey / Taxonomy | [abs](https://arxiv.org/abs/2612.26540) / [pdf](https://arxiv.org/pdf/2612.26540) |
+| 2026-12-16 | [Measure, Don't Memorize: Scale-Equivariant Metric Grounding for 3D Large Language Models](https://arxiv.org/abs/2612.26381) | Zimo Xu, Xiuxi Pan | cs.CV, cs.AI | Dataset, Benchmark / Metric | [abs](https://arxiv.org/abs/2612.26381) / [pdf](https://arxiv.org/pdf/2612.26381) |
+| 2026-12-16 | [Seeing Rooms as Lines: Online Floorplan Reconstruction from Unposed RGB Streams](https://arxiv.org/abs/2612.26163) | Seunghan Paek, Sung Rok Kwon, Juyong Jeong, et al. | cs.CV | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.26163) / [pdf](https://arxiv.org/pdf/2612.26163) |
+| 2026-12-16 | [SPECTRA: A Stereo Event Camera Driving Dataset for Multimodal Perception](https://arxiv.org/abs/2612.26043) | Jihed Dachraoui, Anass El Moudni, Elsa Planterose, et al. | cs.CV, cs.RO | Dataset | [abs](https://arxiv.org/abs/2612.26043) / [pdf](https://arxiv.org/pdf/2612.26043) |
 | 2026-12-14 | [MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset](https://arxiv.org/abs/2612.22690) | Nitya Narahari, Prerana Somarapu, Ayush Pandey | cs.RO, cs.MA | Dataset | [abs](https://arxiv.org/abs/2612.22690) / [pdf](https://arxiv.org/pdf/2612.22690) |
 | 2026-12-13 | [OrthoCities: A Cross-City Aerial Benchmark and Height-Consistent Point Diffusion for Metric Roof Reconstruction](https://arxiv.org/abs/2612.21146) | Youssef Korny, Han-Gyeol Kim, Changhyun Lee, et al. | cs.CV | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.21146) / [pdf](https://arxiv.org/pdf/2612.21146) |
 | 2026-12-13 | [Depth-Aware Visual Manipulation Relationship Reasoning with Gated Decoder-Layer Aggregation](https://arxiv.org/abs/2612.20850) | Yucen Peng, Xibo Ke, Weibang Bai | cs.RO | Dataset | [abs](https://arxiv.org/abs/2612.20850) / [pdf](https://arxiv.org/pdf/2612.20850) |

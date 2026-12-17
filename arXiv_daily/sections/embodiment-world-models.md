@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-17 · **Papers:** 3276 · **Unique arXiv IDs:** 3276
+**Coverage:** 2025-01-01 to 2026-12-17 · **Papers:** 3292 · **Unique arXiv IDs:** 3292
 
 **Scope:** Persistent 3D scene state, scene graphs, agent grounding, interaction, and sim-to-real
 
@@ -12,6 +12,22 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-16 | [HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction](https://arxiv.org/abs/2612.27022) | Junzhou Chen, Yuchen Wang, Huajie Shao, et al. | cs.CV | World Model | [abs](https://arxiv.org/abs/2612.27022) / [pdf](https://arxiv.org/pdf/2612.27022) |
+| 2026-12-16 | [PAWM+: A Policy-Agnostic Plug-in World Model for Generalist Production Scheduling via Latent Action Imagination](https://arxiv.org/abs/2612.26977) | Ziyi Lu, Rongkai Wang, Litao Zhang, et al. | cs.LG | World Model | [abs](https://arxiv.org/abs/2612.26977) / [pdf](https://arxiv.org/pdf/2612.26977) |
+| 2026-12-16 | [MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand](https://arxiv.org/abs/2612.26945) | Xiyue Dong, Ke Zhang, Jie Tan, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.26945) / [pdf](https://arxiv.org/pdf/2612.26945) |
+| 2026-12-16 | [TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning](https://arxiv.org/abs/2612.26920) | Zeyi Liu, Kexian Li, Yicong Ye, et al. | cs.RO | World Model | [abs](https://arxiv.org/abs/2612.26920) / [pdf](https://arxiv.org/pdf/2612.26920) |
+| 2026-12-16 | [Context as Action: Composable Language Interventions for Time-Series World Models](https://arxiv.org/abs/2612.26681) | Gary Simethy, Daniel Ortiz-Arroyo, Petar Durdevic | cs.LG, cs.AI | World Model | [abs](https://arxiv.org/abs/2612.26681) / [pdf](https://arxiv.org/pdf/2612.26681) |
+| 2026-12-16 | [Sampling-based Model Predictive Control over Latent World Models for Interaction-Aware Planning](https://arxiv.org/abs/2612.26579) | Andrei-Carlo Papuc, Diego Martinez-Baselga, Javier Alonso-Mora | cs.RO | World Model | [abs](https://arxiv.org/abs/2612.26579) / [pdf](https://arxiv.org/pdf/2612.26579) |
+| 2026-12-16 | [Hearing the Vehicle's Shadow: Vehicle-Related Transfer Functions for Acoustic Digital Twins](https://arxiv.org/abs/2612.26433) | Marvin Seegert, Johannes Betz | cs.SD, cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.26433) / [pdf](https://arxiv.org/pdf/2612.26433) |
+| 2026-12-16 | [Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators](https://arxiv.org/abs/2612.26425) | Qin Zhao, Haobo Li, Yanhong Zeng, et al. | cs.RO, cs.CV | World Model | [abs](https://arxiv.org/abs/2612.26425) / [pdf](https://arxiv.org/pdf/2612.26425) |
+| 2026-12-16 | [EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance](https://arxiv.org/abs/2612.26362) | Lisheng Chen, Fengkai Liu, Liyun Zhang | cs.RO | World Model | [abs](https://arxiv.org/abs/2612.26362) / [pdf](https://arxiv.org/pdf/2612.26362) |
+| 2026-12-16 | [RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks](https://arxiv.org/abs/2612.26252) | Kai Ye, Songyang Ding, Hongru Zhang, et al. | cs.RO | 3D Grounding / Memory | [abs](https://arxiv.org/abs/2612.26252) / [pdf](https://arxiv.org/pdf/2612.26252) |
+| 2026-12-16 | [Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution](https://arxiv.org/abs/2612.26114) | Jin Cao, Wenkun He, Shixun Huang, et al. | cs.RO, cs.CV | Sim-to-Real | [abs](https://arxiv.org/abs/2612.26114) / [pdf](https://arxiv.org/pdf/2612.26114) |
+| 2026-12-16 | [Extending Behavior Foundation Models for Interaction-Aware Humanoid Control](https://arxiv.org/abs/2612.26057) | Kangning Yin, Weishuai Zeng, Xiang Zhuo, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.26057) / [pdf](https://arxiv.org/pdf/2612.26057) |
+| 2026-12-16 | [LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation](https://arxiv.org/abs/2612.26008) | Zonghui Hua, Hao Su, Yuehao Huang, et al. | cs.RO | World Model | [abs](https://arxiv.org/abs/2612.26008) / [pdf](https://arxiv.org/pdf/2612.26008) |
+| 2026-12-16 | [Characterizing Responsiveness in Interactive World Model Serving](https://arxiv.org/abs/2612.25931) | Jimin Lee, Sanghyeon Lee, Hongbeen Kim, et al. | cs.AR, cs.LG | World Model | [abs](https://arxiv.org/abs/2612.25931) / [pdf](https://arxiv.org/pdf/2612.25931) |
+| 2026-12-16 | [Emergent Effective Physics Inside Frozen Neural World Models](https://arxiv.org/abs/2612.25794) | Teng Cao, Yu Deng, Kristian Kersting | cs.LG | World Model | [abs](https://arxiv.org/abs/2612.25794) / [pdf](https://arxiv.org/pdf/2612.25794) |
+| 2026-12-16 | [World-Model-Based System Identification and Adaptive Humanoid Control](https://arxiv.org/abs/2612.25700) | Wenxi Chen, Vittorio Pastore, Alessandro Roncone, et al. | cs.RO, eess.SY | Sim-to-Real | [abs](https://arxiv.org/abs/2612.25700) / [pdf](https://arxiv.org/pdf/2612.25700) |
 | 2026-12-15 | [PokeBot: Physics-Ready Digital Twins from a Phone and a Poke](https://arxiv.org/abs/2612.25144) | Yuze Cai, Zehao Wen, Justin Ely, et al. | cs.RO, cs.AI | Sim-to-Real | [abs](https://arxiv.org/abs/2612.25144) / [pdf](https://arxiv.org/pdf/2612.25144) |
 | 2026-12-15 | [Tour the World Using Internet Photos](https://arxiv.org/abs/2612.25140) | Laith Tahboub, Vinayak Gupta, Hadi Alzayer, et al. | cs.CV | World Model | [abs](https://arxiv.org/abs/2612.25140) / [pdf](https://arxiv.org/pdf/2612.25140) |
 | 2026-12-15 | [HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling](https://arxiv.org/abs/2612.24933) | Xinjiang Wang, Xia Chen, Zhihao Sun, et al. | cs.RO | World Model | [abs](https://arxiv.org/abs/2612.24933) / [pdf](https://arxiv.org/pdf/2612.24933) |

@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-17 · **Papers:** 1204 · **Unique arXiv IDs:** 1204
+**Coverage:** 2025-01-01 to 2026-12-17 · **Papers:** 1210 · **Unique arXiv IDs:** 1210
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
 
@@ -12,6 +12,12 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-16 | [Perceptually Uniform Sliders for 3D Editing](https://arxiv.org/abs/2612.27192) | David Serrano-Lozano, Duygu Ceylan, Yannick Hold-Geoffroy, et al. | cs.GR, cs.CV | Image / Text-to-3D, 3D Editing | [abs](https://arxiv.org/abs/2612.27192) / [pdf](https://arxiv.org/pdf/2612.27192) |
+| 2026-12-16 | [Act to See: Evolving Articulated Memory for Vision-Language Manipulation](https://arxiv.org/abs/2612.27082) | Yifeng Liu, Yuzhen Chen, Bingyang Wang, et al. | cs.RO, cs.AI | Part / Articulated Asset | [abs](https://arxiv.org/abs/2612.27082) / [pdf](https://arxiv.org/pdf/2612.27082) |
+| 2026-12-16 | [CommunityWeaver: Hierarchical Generation of Connected Indoor-Outdoor Communities for Embodied AI](https://arxiv.org/abs/2612.26777) | Yiji Chen, Yuchen Xi, Youhan Xie, et al. | cs.CV, cs.RO | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.26777) / [pdf](https://arxiv.org/pdf/2612.26777) |
+| 2026-12-16 | [BlueprintAgent v2: Relation-Level Agent Control for Constructing Structural Digital Assets from Technical Drawings](https://arxiv.org/abs/2612.26617) | Zhouyuan Xu, Chen Yang, Haoyang Zhao, et al. | cs.AI | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.26617) / [pdf](https://arxiv.org/pdf/2612.26617) |
+| 2026-12-16 | [Fast-SAM3Dv2: 3Dfy Anything in Images Faster with High-Fidelity Reconstruction](https://arxiv.org/abs/2612.25956) | Mingqiang Wu, Chuanguang Yang, Weilun Feng, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.25956) / [pdf](https://arxiv.org/pdf/2612.25956) |
+| 2026-12-16 | [Realistic Composite Fabrics](https://arxiv.org/abs/2612.25751) | Zixuan Lu, Zhiyong He, Dewen Guo, et al. | cs.GR, cs.CV, cs.RO | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.25751) / [pdf](https://arxiv.org/pdf/2612.25751) |
 | 2026-12-15 | [Pro3D-Editor++: Proactive View Grounding for 3D Editing by Reframing Video Priors](https://arxiv.org/abs/2612.24289) | Mengqi Huang, Zhendong Mao, Yang Zheng, et al. | cs.CV, cs.AI | 3D Editing | [abs](https://arxiv.org/abs/2612.24289) / [pdf](https://arxiv.org/pdf/2612.24289) |
 | 2026-12-15 | [GAMES: Hierarchical Graph-Guided Agentic Modeling for Editable Scenes from Multi-View RGB Images](https://arxiv.org/abs/2612.23639) | Li Lv, Shijie Wang, Bofeng Wu, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.23639) / [pdf](https://arxiv.org/pdf/2612.23639) |
 | 2026-12-14 | [SlicerCR: Open-Source Continuum Robot Visualization and Control Architecture in 3D Slicer](https://arxiv.org/abs/2612.23281) | Letian Ai, Chang Zhou, Yifan Wang, et al. | cs.RO | Part / Articulated Asset | [abs](https://arxiv.org/abs/2612.23281) / [pdf](https://arxiv.org/pdf/2612.23281) |

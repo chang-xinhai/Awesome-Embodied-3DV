@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-17 · **Papers:** 2123 · **Unique arXiv IDs:** 2123
+**Coverage:** 2025-01-01 to 2026-12-17 · **Papers:** 2133 · **Unique arXiv IDs:** 2133
 
 **Scope:** Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics
 
@@ -12,6 +12,16 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-16 | [FeatMode: Conditional Distillation of Visual Representations](https://arxiv.org/abs/2612.26988) | Olaf Dünkel, Nikita Araslanov, Christian Theobalt, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.26988) / [pdf](https://arxiv.org/pdf/2612.26988) |
+| 2026-12-16 | [Panova 1.0: A Foundation Model for Panoramic Image Generation](https://arxiv.org/abs/2612.26631) | Xinliang Wang, Yifeng Shi, Mingwei Xing, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.26631) / [pdf](https://arxiv.org/pdf/2612.26631) |
+| 2026-12-16 | [EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild](https://arxiv.org/abs/2612.26540) | Hairong Qu, Hongyu Ma, Shiqi Zhao, et al. | cs.CV, cs.RO | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.26540) / [pdf](https://arxiv.org/pdf/2612.26540) |
+| 2026-12-16 | [RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis](https://arxiv.org/abs/2612.26485) | Tao Wang, He Wang, Liting Ma, et al. | cs.CV, eess.IV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.26485) / [pdf](https://arxiv.org/pdf/2612.26485) |
+| 2026-12-16 | [RayLift: Beyond Rank-One Lifting for 3D Occupancy Prediction](https://arxiv.org/abs/2612.26376) | Hongjung Lee, Jaewon Lee, Jihong Park, et al. | cs.CV, cs.LG, cs.RO | Dense 3D Semantics | [abs](https://arxiv.org/abs/2612.26376) / [pdf](https://arxiv.org/pdf/2612.26376) |
+| 2026-12-16 | [Beyond Token Counts: Efficient Video Encoding Across Tasks](https://arxiv.org/abs/2612.26345) | Michael Dorkenwald, Guillaume Le Moing, Chris Duvarney, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.26345) / [pdf](https://arxiv.org/pdf/2612.26345) |
+| 2026-12-16 | [Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing](https://arxiv.org/abs/2612.26249) | Junsong Zhang, Ziyang Wang, Zhijie Shen, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.26249) / [pdf](https://arxiv.org/pdf/2612.26249) |
+| 2026-12-16 | [SPECTRA: A Stereo Event Camera Driving Dataset for Multimodal Perception](https://arxiv.org/abs/2612.26043) | Jihed Dachraoui, Anass El Moudni, Elsa Planterose, et al. | cs.CV, cs.RO | Depth / Geometry Prior, Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.26043) / [pdf](https://arxiv.org/pdf/2612.26043) |
+| 2026-12-16 | [Prune to Fuse: Multi-sensor Fusion as a Token Pruning Problem for Vision-Language Models](https://arxiv.org/abs/2612.25768) | Haitian Zhang, Junzhe Zhou, Luxi Li, et al. | cs.CV, cs.CL | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.25768) / [pdf](https://arxiv.org/pdf/2612.25768) |
+| 2026-12-16 | [MITE: Mutual Information Tracking with Event Cameras](https://arxiv.org/abs/2612.25667) | David Dirnfeld, Xiangdong Xie, Erik Learned-Miller | cs.CV, cs.LG | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.25667) / [pdf](https://arxiv.org/pdf/2612.25667) |
 | 2026-12-15 | [MapSplat: Feed-Forward Geometry Beyond Visible Surfaces](https://arxiv.org/abs/2612.25145) | Mehar Khurana, Nikhil Keetha, Khiem Vuong, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.25145) / [pdf](https://arxiv.org/pdf/2612.25145) |
 | 2026-12-15 | [IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing](https://arxiv.org/abs/2612.25016) | Yidong Huang, Subhojyoti Mukherjee, Krishna Kumar Singh, et al. | cs.CV, cs.AI | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.25016) / [pdf](https://arxiv.org/pdf/2612.25016) |
 | 2026-12-15 | [On-the-Fly S3D: Online Open-Vocabulary Semantic 3D Reconstruction from UAV Imagery](https://arxiv.org/abs/2612.24560) | Chunyu Dou, Yifei Yu, Tengfei Wang, et al. | cs.CV | Dense 3D Semantics | [abs](https://arxiv.org/abs/2612.24560) / [pdf](https://arxiv.org/pdf/2612.24560) |

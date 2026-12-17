@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-17 · **Papers:** 3585 · **Unique arXiv IDs:** 3585
+**Coverage:** 2025-01-01 to 2026-12-17 · **Papers:** 3593 · **Unique arXiv IDs:** 3593
 
 **Scope:** Gaussian, neural-implicit, mesh, point, voxel, and dynamic scene representations
 
@@ -12,6 +12,14 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-16 | [GXSplat: High performance GPU accelerated 3DGS-based X-ray imaging](https://arxiv.org/abs/2612.27041) | Utkarsh Verma, Klaus J. Engel, H. Peter Hofstee, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.27041) / [pdf](https://arxiv.org/pdf/2612.27041) |
+| 2026-12-16 | [Ω-GS: Learned Directional Culling for 3D Gaussian Splatting](https://arxiv.org/abs/2612.26984) | Ziqi Li, Zilong Hu, Ruihan Hu, et al. | cs.CV | Gaussian Splatting, Radiance Field / NeRF | [abs](https://arxiv.org/abs/2612.26984) / [pdf](https://arxiv.org/pdf/2612.26984) |
+| 2026-12-16 | [RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis](https://arxiv.org/abs/2612.26485) | Tao Wang, He Wang, Liting Ma, et al. | cs.CV, eess.IV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.26485) / [pdf](https://arxiv.org/pdf/2612.26485) |
+| 2026-12-16 | [PuzzleGS: Learning Editable Texture Atlases from Object-Centric 3D Gaussian Splatting](https://arxiv.org/abs/2612.26152) | Chengkun Li, Kai Chen, Shi Qiu, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.26152) / [pdf](https://arxiv.org/pdf/2612.26152) |
+| 2026-12-16 | [ReSurf-Endo: Relightable 2D Gaussian Splatting with Progressive Normal Refinement and Cross-Surfel Coupling for Endoscopy](https://arxiv.org/abs/2612.25685) | Jiawei Zhang, Xiaogang Du, Tao Lei, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.25685) / [pdf](https://arxiv.org/pdf/2612.25685) |
+| 2026-12-15 | [RT-Sculpt: Real-Time Sculpting Framework for Signed Distance Fields](https://arxiv.org/abs/2612.25433) | Muhammad Anas, Brian Budge | cs.GR | Neural Implicit / SDF | [abs](https://arxiv.org/abs/2612.25433) / [pdf](https://arxiv.org/pdf/2612.25433) |
+| 2026-12-15 | [AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting](https://arxiv.org/abs/2612.25372) | Hairong Yin, Srujan Deolasee, Jonathan Huang, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.25372) / [pdf](https://arxiv.org/pdf/2612.25372) |
+| 2026-12-15 | [View-Consistent 3D Material Editing with Physically Based Inverse Rendering](https://arxiv.org/abs/2612.25265) | Wen Cao, Zeyang Huang, Daniel Jönsson, et al. | cs.GR, cs.HC | Neural Implicit / SDF, Explicit / Hybrid Geometry | [abs](https://arxiv.org/abs/2612.25265) / [pdf](https://arxiv.org/pdf/2612.25265) |
 | 2026-12-15 | [Tour the World Using Internet Photos](https://arxiv.org/abs/2612.25140) | Laith Tahboub, Vinayak Gupta, Hadi Alzayer, et al. | cs.CV | Radiance Field / NeRF | [abs](https://arxiv.org/abs/2612.25140) / [pdf](https://arxiv.org/pdf/2612.25140) |
 | 2026-12-15 | [Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle](https://arxiv.org/abs/2612.24753) | Yuanbiao Cao, Siying Li, Yujia Zhao, et al. | cs.RO, cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.24753) / [pdf](https://arxiv.org/pdf/2612.24753) |
 | 2026-12-15 | [PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields](https://arxiv.org/abs/2612.24706) | Jianan Zou, Haihong Xiao, Jiayi Kong, et al. | cs.CV, cs.GR | Radiance Field / NeRF | [abs](https://arxiv.org/abs/2612.24706) / [pdf](https://arxiv.org/pdf/2612.24706) |

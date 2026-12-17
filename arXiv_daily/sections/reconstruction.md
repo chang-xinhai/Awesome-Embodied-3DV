@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-17 · **Papers:** 3608 · **Unique arXiv IDs:** 3608
+**Coverage:** 2025-01-01 to 2026-12-17 · **Papers:** 3619 · **Unique arXiv IDs:** 3619
 
 **Scope:** Object and scene recovery, feed-forward geometry, mapping, SLAM, and dynamic reconstruction
 
@@ -12,6 +12,17 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-16 | [OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning](https://arxiv.org/abs/2612.27228) | Zhongxiao Cong, Alan Z. Song, Andrew Owens, et al. | cs.CV | Feed-Forward Geometry, Multi-View Geometry | [abs](https://arxiv.org/abs/2612.27228) / [pdf](https://arxiv.org/pdf/2612.27228) |
+| 2026-12-16 | [SSUP3R: Geometric 3D Vision That Surpasses Its Supervision](https://arxiv.org/abs/2612.27153) | Junyu Xie, Tengda Han, Viorica Pătrăucean, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.27153) / [pdf](https://arxiv.org/pdf/2612.27153) |
+| 2026-12-16 | [LORE: Streaming 3D Reconstruction with Local Recurrent Memory](https://arxiv.org/abs/2612.26849) | Haolong Li, Joerg Stueckler | cs.CV, cs.RO | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.26849) / [pdf](https://arxiv.org/pdf/2612.26849) |
+| 2026-12-16 | [SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar](https://arxiv.org/abs/2612.26667) | Jan Steckel | cs.RO | Mapping / SLAM | [abs](https://arxiv.org/abs/2612.26667) / [pdf](https://arxiv.org/pdf/2612.26667) |
+| 2026-12-16 | [CoFields: Learning Continuous Co-Membership Fields for 3D Instance Segmentation](https://arxiv.org/abs/2612.26390) | Hongjung Lee, Jaewon Lee, Jinah Kim, et al. | cs.CV, cs.LG, cs.RO | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.26390) / [pdf](https://arxiv.org/pdf/2612.26390) |
+| 2026-12-16 | [InfraGen: Metric-Anchored and Morphology-Consistent Generative 3D Reconstruction of Roadside Infrastructure from Sparse Street-view Images](https://arxiv.org/abs/2612.26194) | Chong Liu, Mingyu Xie, Yang Jia, et al. | cs.CV | Object / Scene Reconstruction, Multi-View Geometry | [abs](https://arxiv.org/abs/2612.26194) / [pdf](https://arxiv.org/pdf/2612.26194) |
+| 2026-12-16 | [Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration](https://arxiv.org/abs/2612.26093) | Kezheng Xiong, Shiyun Xu, Sheng Ao, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.26093) / [pdf](https://arxiv.org/pdf/2612.26093) |
+| 2026-12-16 | [Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs](https://arxiv.org/abs/2612.25825) | Yusei Koen, Taiki Miyanishi, Yuta Oshima, et al. | cs.RO, cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.25825) / [pdf](https://arxiv.org/pdf/2612.25825) |
+| 2026-12-16 | [Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors](https://arxiv.org/abs/2612.25705) | Justin Yue, Anatulya Nandi, Neda Farahmandi, et al. | cs.RO, cs.CV | Feed-Forward Geometry, Object / Scene Reconstruction, Mapping / SLAM | [abs](https://arxiv.org/abs/2612.25705) / [pdf](https://arxiv.org/pdf/2612.25705) |
+| 2026-12-16 | [MITE: Mutual Information Tracking with Event Cameras](https://arxiv.org/abs/2612.25667) | David Dirnfeld, Xiangdong Xie, Erik Learned-Miller | cs.CV, cs.LG | Mapping / SLAM | [abs](https://arxiv.org/abs/2612.25667) / [pdf](https://arxiv.org/pdf/2612.25667) |
+| 2026-12-15 | [MoMo: Incremental Motion Modeling for Efficient Monocular 4D Gaussian Reconstruction](https://arxiv.org/abs/2612.25425) | Yunze Wei, Lily Goli, Alec Jacobson | cs.CV | Object / Scene Reconstruction, Dynamic Reconstruction | [abs](https://arxiv.org/abs/2612.25425) / [pdf](https://arxiv.org/pdf/2612.25425) |
 | 2026-12-15 | [MapSplat: Feed-Forward Geometry Beyond Visible Surfaces](https://arxiv.org/abs/2612.25145) | Mehar Khurana, Nikhil Keetha, Khiem Vuong, et al. | cs.CV | Feed-Forward Geometry, Multi-View Geometry | [abs](https://arxiv.org/abs/2612.25145) / [pdf](https://arxiv.org/pdf/2612.25145) |
 | 2026-12-15 | [Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation](https://arxiv.org/abs/2612.25124) | Kevin Sheridan, Andrea Cohen, True Price, et al. | cs.CV | Object / Scene Reconstruction, Multi-View Geometry | [abs](https://arxiv.org/abs/2612.25124) / [pdf](https://arxiv.org/pdf/2612.25124) |
 | 2026-12-15 | [JODY: Joint Dynamic Actor Graph and Scene Reconstruction](https://arxiv.org/abs/2612.24861) | Filippo Ghilotti, Lili Gao, Julian Ost, et al. | cs.CV | Object / Scene Reconstruction, Dynamic Reconstruction | [abs](https://arxiv.org/abs/2612.24861) / [pdf](https://arxiv.org/pdf/2612.24861) |
