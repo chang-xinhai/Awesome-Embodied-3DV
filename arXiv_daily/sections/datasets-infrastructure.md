@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-18 · **Papers:** 640 · **Unique arXiv IDs:** 640
+**Coverage:** 2025-01-01 to 2026-12-18 · **Papers:** 641 · **Unique arXiv IDs:** 641
 
 **Scope:** Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV
 
@@ -12,6 +12,7 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-17 | [Agent-Centric Scene Initialization and Future-Replacement Policy Optimization for Realistic Traffic Simulation](https://arxiv.org/abs/2612.28604) | Ke Guo, Chen Lv | cs.RO | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.28604) / [pdf](https://arxiv.org/pdf/2612.28604) |
 | 2026-12-16 | [EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild](https://arxiv.org/abs/2612.26540) | Hairong Qu, Hongyu Ma, Shiqi Zhao, et al. | cs.CV, cs.RO | Dataset, Survey / Taxonomy | [abs](https://arxiv.org/abs/2612.26540) / [pdf](https://arxiv.org/pdf/2612.26540) |
 | 2026-12-16 | [Measure, Don't Memorize: Scale-Equivariant Metric Grounding for 3D Large Language Models](https://arxiv.org/abs/2612.26381) | Zimo Xu, Xiuxi Pan | cs.CV, cs.AI | Dataset, Benchmark / Metric | [abs](https://arxiv.org/abs/2612.26381) / [pdf](https://arxiv.org/pdf/2612.26381) |
 | 2026-12-16 | [Seeing Rooms as Lines: Online Floorplan Reconstruction from Unposed RGB Streams](https://arxiv.org/abs/2612.26163) | Seunghan Paek, Sung Rok Kwon, Juyong Jeong, et al. | cs.CV | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.26163) / [pdf](https://arxiv.org/pdf/2612.26163) |

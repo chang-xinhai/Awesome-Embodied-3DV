@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-18 · **Papers:** 2133 · **Unique arXiv IDs:** 2133
+**Coverage:** 2025-01-01 to 2026-12-18 · **Papers:** 2138 · **Unique arXiv IDs:** 2138
 
 **Scope:** Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics
 
@@ -12,13 +12,18 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-17 | [Panode: World Exploration via Incremental Panoramic Node Generation](https://arxiv.org/abs/2612.28675) | Yajiao Xiong, Youyu Luan, Xiaoyu Zhou, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.28675) / [pdf](https://arxiv.org/pdf/2612.28675) |
+| 2026-12-17 | [CloudCLIP: Leveraging Point Clouds for Geolocalization of Images](https://arxiv.org/abs/2612.28410) | Noah Oberweis, Beltran Fiz, Radu State | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.28410) / [pdf](https://arxiv.org/pdf/2612.28410) |
+| 2026-12-17 | [Privacy-Preserving Token Adaptation for Geometric Foundation Models](https://arxiv.org/abs/2612.28099) | Yunpeng Zhou, Hsin-Ying Lee, Meng Tang | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.28099) / [pdf](https://arxiv.org/pdf/2612.28099) |
+| 2026-12-17 | [PanoViT: Applying Spherical Geometry to Vision Transformers for Efficient 360° Panoramic Understanding](https://arxiv.org/abs/2612.27824) | Eunji Chon, Inpyo Song, Jangwon Lee | cs.CV | Depth / Geometry Prior, Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.27824) / [pdf](https://arxiv.org/pdf/2612.27824) |
+| 2026-12-16 | [TORVIC: Passive 6-DoF Tracking of Novel Objects Under Fast Motion with RGB and Events](https://arxiv.org/abs/2612.27560) | Jonathan Roussel, Simon Roy, Jean-François Lalonde | cs.CV | Transparent / Specular | [abs](https://arxiv.org/abs/2612.27560) / [pdf](https://arxiv.org/pdf/2612.27560) |
 | 2026-12-16 | [FeatMode: Conditional Distillation of Visual Representations](https://arxiv.org/abs/2612.26988) | Olaf Dünkel, Nikita Araslanov, Christian Theobalt, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.26988) / [pdf](https://arxiv.org/pdf/2612.26988) |
 | 2026-12-16 | [Panova 1.0: A Foundation Model for Panoramic Image Generation](https://arxiv.org/abs/2612.26631) | Xinliang Wang, Yifeng Shi, Mingwei Xing, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.26631) / [pdf](https://arxiv.org/pdf/2612.26631) |
 | 2026-12-16 | [EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild](https://arxiv.org/abs/2612.26540) | Hairong Qu, Hongyu Ma, Shiqi Zhao, et al. | cs.CV, cs.RO | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.26540) / [pdf](https://arxiv.org/pdf/2612.26540) |
 | 2026-12-16 | [RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis](https://arxiv.org/abs/2612.26485) | Tao Wang, He Wang, Liting Ma, et al. | cs.CV, eess.IV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.26485) / [pdf](https://arxiv.org/pdf/2612.26485) |
 | 2026-12-16 | [RayLift: Beyond Rank-One Lifting for 3D Occupancy Prediction](https://arxiv.org/abs/2612.26376) | Hongjung Lee, Jaewon Lee, Jihong Park, et al. | cs.CV, cs.LG, cs.RO | Dense 3D Semantics | [abs](https://arxiv.org/abs/2612.26376) / [pdf](https://arxiv.org/pdf/2612.26376) |
 | 2026-12-16 | [Beyond Token Counts: Efficient Video Encoding Across Tasks](https://arxiv.org/abs/2612.26345) | Michael Dorkenwald, Guillaume Le Moing, Chris Duvarney, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.26345) / [pdf](https://arxiv.org/pdf/2612.26345) |
-| 2026-12-16 | [Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing](https://arxiv.org/abs/2612.26249) | Junsong Zhang, Ziyang Wang, Zhijie Shen, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.26249) / [pdf](https://arxiv.org/pdf/2612.26249) |
+| 2026-12-16 | [Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing](https://arxiv.org/abs/2612.26249) | Junsong Zhang, Ziyang Wang, Chunyu Lin, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.26249) / [pdf](https://arxiv.org/pdf/2612.26249) |
 | 2026-12-16 | [SPECTRA: A Stereo Event Camera Driving Dataset for Multimodal Perception](https://arxiv.org/abs/2612.26043) | Jihed Dachraoui, Anass El Moudni, Elsa Planterose, et al. | cs.CV, cs.RO | Depth / Geometry Prior, Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.26043) / [pdf](https://arxiv.org/pdf/2612.26043) |
 | 2026-12-16 | [Prune to Fuse: Multi-sensor Fusion as a Token Pruning Problem for Vision-Language Models](https://arxiv.org/abs/2612.25768) | Haitian Zhang, Junzhe Zhou, Luxi Li, et al. | cs.CV, cs.CL | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.25768) / [pdf](https://arxiv.org/pdf/2612.25768) |
 | 2026-12-16 | [MITE: Mutual Information Tracking with Event Cameras](https://arxiv.org/abs/2612.25667) | David Dirnfeld, Xiangdong Xie, Erik Learned-Miller | cs.CV, cs.LG | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.25667) / [pdf](https://arxiv.org/pdf/2612.25667) |

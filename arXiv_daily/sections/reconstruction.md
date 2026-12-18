@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-18 · **Papers:** 3619 · **Unique arXiv IDs:** 3619
+**Coverage:** 2025-01-01 to 2026-12-18 · **Papers:** 3630 · **Unique arXiv IDs:** 3630
 
 **Scope:** Object and scene recovery, feed-forward geometry, mapping, SLAM, and dynamic reconstruction
 
@@ -12,6 +12,17 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-17 | [EndoChrono: Time-Anchored Gaussians for Sequential 4D Reconstruction From Endoscopic Video](https://arxiv.org/abs/2612.29123) | Taoyu Wu, Yiyi Miao, Jiaxin Guo, et al. | cs.CV | Feed-Forward Geometry, Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.29123) / [pdf](https://arxiv.org/pdf/2612.29123) |
+| 2026-12-17 | [MoM: Metric World Mapping on Maps](https://arxiv.org/abs/2612.28885) | Hengyi Wang, Leonard Bruns, Axel Barroso-Laguna, et al. | cs.CV, cs.RO | Object / Scene Reconstruction, Mapping / SLAM, Multi-View Geometry | [abs](https://arxiv.org/abs/2612.28885) / [pdf](https://arxiv.org/pdf/2612.28885) |
+| 2026-12-17 | [High-Fidelity Dynamic 3D Reconstruction with Persistent Topology and Dense Correspondence](https://arxiv.org/abs/2612.28722) | Laura Neschen, Aymen Merrouche, Stefanie Wuhrer, et al. | cs.CV | Object / Scene Reconstruction, Dynamic Reconstruction | [abs](https://arxiv.org/abs/2612.28722) / [pdf](https://arxiv.org/pdf/2612.28722) |
+| 2026-12-17 | [Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra](https://arxiv.org/abs/2612.28251) | Jianli Sun, Yonglin Tian | cs.RO | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.28251) / [pdf](https://arxiv.org/pdf/2612.28251) |
+| 2026-12-17 | [SkyVGGT:Joint Metric 3D Reconstruction from Aerial Images and Satellite Maps](https://arxiv.org/abs/2612.28188) | Jingfeng Wang, Ganchao Liu, Zikang Yang, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.28188) / [pdf](https://arxiv.org/pdf/2612.28188) |
+| 2026-12-17 | [CrossViewReasoner: Spatial Reasoning for Active Perception](https://arxiv.org/abs/2612.28172) | Zhongyao Tuo, Ruiqi Yao, Xuming He, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.28172) / [pdf](https://arxiv.org/pdf/2612.28172) |
+| 2026-12-17 | [Aero3R: Geo-Visibility-Aware Context Construction for Reliable Large-Scale UAV Reconstruction](https://arxiv.org/abs/2612.28162) | Wenjie Wang, Wenbo Zhang, Yunzhi Zhuge, et al. | cs.CV | Feed-Forward Geometry | [abs](https://arxiv.org/abs/2612.28162) / [pdf](https://arxiv.org/pdf/2612.28162) |
+| 2026-12-17 | [Privacy-Preserving Token Adaptation for Geometric Foundation Models](https://arxiv.org/abs/2612.28099) | Yunpeng Zhou, Hsin-Ying Lee, Meng Tang | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.28099) / [pdf](https://arxiv.org/pdf/2612.28099) |
+| 2026-12-17 | [DetailTune4D: A Plug-in for Refining Local Detail in Dynamic Gaussian Models](https://arxiv.org/abs/2612.27945) | Deliang Wang, Chenxu Zhang, Lei Zhang | cs.CV | Object / Scene Reconstruction, Dynamic Reconstruction | [abs](https://arxiv.org/abs/2612.27945) / [pdf](https://arxiv.org/pdf/2612.27945) |
+| 2026-12-17 | [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](https://arxiv.org/abs/2612.27727) | Vladislav Lomtev, Denys Nartsev, Marc Pollefeys, et al. | cs.CV, cs.GR | Feed-Forward Geometry, Object / Scene Reconstruction, Dynamic Reconstruction | [abs](https://arxiv.org/abs/2612.27727) / [pdf](https://arxiv.org/pdf/2612.27727) |
+| 2026-12-16 | [MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds](https://arxiv.org/abs/2612.27264) | Qi Zhu, Deyi Ji, Hanjie Xu, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.27264) / [pdf](https://arxiv.org/pdf/2612.27264) |
 | 2026-12-16 | [OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning](https://arxiv.org/abs/2612.27228) | Zhongxiao Cong, Alan Z. Song, Andrew Owens, et al. | cs.CV | Feed-Forward Geometry, Multi-View Geometry | [abs](https://arxiv.org/abs/2612.27228) / [pdf](https://arxiv.org/pdf/2612.27228) |
 | 2026-12-16 | [SSUP3R: Geometric 3D Vision That Surpasses Its Supervision](https://arxiv.org/abs/2612.27153) | Junyu Xie, Tengda Han, Viorica Pătrăucean, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.27153) / [pdf](https://arxiv.org/pdf/2612.27153) |
 | 2026-12-16 | [LORE: Streaming 3D Reconstruction with Local Recurrent Memory](https://arxiv.org/abs/2612.26849) | Haolong Li, Joerg Stueckler | cs.CV, cs.RO | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.26849) / [pdf](https://arxiv.org/pdf/2612.26849) |

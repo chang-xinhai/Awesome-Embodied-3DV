@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-18 · **Papers:** 3593 · **Unique arXiv IDs:** 3593
+**Coverage:** 2025-01-01 to 2026-12-18 · **Papers:** 3599 · **Unique arXiv IDs:** 3599
 
 **Scope:** Gaussian, neural-implicit, mesh, point, voxel, and dynamic scene representations
 
@@ -12,6 +12,12 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-17 | [EndoChrono: Time-Anchored Gaussians for Sequential 4D Reconstruction From Endoscopic Video](https://arxiv.org/abs/2612.29123) | Taoyu Wu, Yiyi Miao, Jiaxin Guo, et al. | cs.CV | Dynamic / 4D | [abs](https://arxiv.org/abs/2612.29123) / [pdf](https://arxiv.org/pdf/2612.29123) |
+| 2026-12-17 | [Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling](https://arxiv.org/abs/2612.29009) | Pingping Cai, Guan-Ming Su | cs.CV, cs.GR | Gaussian Splatting, Explicit / Hybrid Geometry | [abs](https://arxiv.org/abs/2612.29009) / [pdf](https://arxiv.org/pdf/2612.29009) |
+| 2026-12-17 | [High-Fidelity Dynamic 3D Reconstruction with Persistent Topology and Dense Correspondence](https://arxiv.org/abs/2612.28722) | Laura Neschen, Aymen Merrouche, Stefanie Wuhrer, et al. | cs.CV | Explicit / Hybrid Geometry, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.28722) / [pdf](https://arxiv.org/pdf/2612.28722) |
+| 2026-12-16 | [Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmission](https://arxiv.org/abs/2612.27441) | Dae Yeol Lee, Anshul Rai, Birendra Kathariya, et al. | cs.CV | Gaussian Splatting, Explicit / Hybrid Geometry | [abs](https://arxiv.org/abs/2612.27441) / [pdf](https://arxiv.org/pdf/2612.27441) |
+| 2026-12-16 | [Coordinate-Reshaped Triplane Video Representation for Dynamic Gaussian Splatting Compression](https://arxiv.org/abs/2612.27421) | Dae Yeol Lee, Birendra Kathariya, Tsung-Wei Huang, et al. | cs.CV | Gaussian Splatting, Explicit / Hybrid Geometry, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.27421) / [pdf](https://arxiv.org/pdf/2612.27421) |
+| 2026-12-16 | [MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds](https://arxiv.org/abs/2612.27264) | Qi Zhu, Deyi Ji, Hanjie Xu, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.27264) / [pdf](https://arxiv.org/pdf/2612.27264) |
 | 2026-12-16 | [GXSplat: High performance GPU accelerated 3DGS-based X-ray imaging](https://arxiv.org/abs/2612.27041) | Utkarsh Verma, Klaus J. Engel, H. Peter Hofstee, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.27041) / [pdf](https://arxiv.org/pdf/2612.27041) |
 | 2026-12-16 | [Ω-GS: Learned Directional Culling for 3D Gaussian Splatting](https://arxiv.org/abs/2612.26984) | Ziqi Li, Zilong Hu, Ruihan Hu, et al. | cs.CV | Gaussian Splatting, Radiance Field / NeRF | [abs](https://arxiv.org/abs/2612.26984) / [pdf](https://arxiv.org/pdf/2612.26984) |
 | 2026-12-16 | [RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis](https://arxiv.org/abs/2612.26485) | Tao Wang, He Wang, Liting Ma, et al. | cs.CV, eess.IV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.26485) / [pdf](https://arxiv.org/pdf/2612.26485) |

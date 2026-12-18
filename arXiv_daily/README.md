@@ -2,18 +2,18 @@
 
 > A high-recall candidate archive for manual curation into [Awesome-Embodied-3DV](../README.md). It is intentionally broader than the curated list.
 
-**Coverage:** 2025-01-01 to 2026-12-18 · **Unique papers:** 11587
+**Coverage:** 2025-01-01 to 2026-12-18 · **Unique papers:** 11630
 
 ## Sections
 
 | Section | Papers | Scope |
 | :------ | -----: | :---- |
-| [Data Perception](sections/data-perception.md) | 2133 | Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics |
-| [3D/4D Representation](sections/representation.md) | 3593 | Gaussian, neural-implicit, mesh, point, voxel, and dynamic scene representations |
-| [3D Reconstruction](sections/reconstruction.md) | 3619 | Object and scene recovery, feed-forward geometry, mapping, SLAM, and dynamic reconstruction |
-| [3D Generation & Assets](sections/generation.md) | 1210 | Objects, parts, articulated assets, scenes, editing, and simulation-ready generation |
-| [Embodiment & World Models](sections/embodiment-world-models.md) | 3292 | Persistent 3D scene state, scene graphs, agent grounding, interaction, and sim-to-real |
-| [Datasets, Benchmarks & Infrastructure](sections/datasets-infrastructure.md) | 640 | Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV |
+| [Data Perception](sections/data-perception.md) | 2138 | Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics |
+| [3D/4D Representation](sections/representation.md) | 3599 | Gaussian, neural-implicit, mesh, point, voxel, and dynamic scene representations |
+| [3D Reconstruction](sections/reconstruction.md) | 3630 | Object and scene recovery, feed-forward geometry, mapping, SLAM, and dynamic reconstruction |
+| [3D Generation & Assets](sections/generation.md) | 1217 | Objects, parts, articulated assets, scenes, editing, and simulation-ready generation |
+| [Embodiment & World Models](sections/embodiment-world-models.md) | 3312 | Persistent 3D scene state, scene graphs, agent grounding, interaction, and sim-to-real |
+| [Datasets, Benchmarks & Infrastructure](sections/datasets-infrastructure.md) | 641 | Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV |
 
 A paper is stored once in [`data/papers.json`](data/papers.json) but may appear in multiple generated views. The archive uses arXiv `v1` dates and is updated twice daily by GitHub Actions. Promotion to the root README is always manual.
 
@@ -21,71 +21,72 @@ A paper is stored once in [`data/papers.json`](data/papers.json) but may appear 
 
 ### Data Perception
 
+- 2026-12-17 — [Panode: World Exploration via Incremental Panoramic Node Generation](https://arxiv.org/abs/2612.28675)
+- 2026-12-17 — [CloudCLIP: Leveraging Point Clouds for Geolocalization of Images](https://arxiv.org/abs/2612.28410)
+- 2026-12-17 — [Privacy-Preserving Token Adaptation for Geometric Foundation Models](https://arxiv.org/abs/2612.28099)
+- 2026-12-17 — [PanoViT: Applying Spherical Geometry to Vision Transformers for Efficient 360° Panoramic Understanding](https://arxiv.org/abs/2612.27824)
+- 2026-12-16 — [TORVIC: Passive 6-DoF Tracking of Novel Objects Under Fast Motion with RGB and Events](https://arxiv.org/abs/2612.27560)
 - 2026-12-16 — [FeatMode: Conditional Distillation of Visual Representations](https://arxiv.org/abs/2612.26988)
 - 2026-12-16 — [Panova 1.0: A Foundation Model for Panoramic Image Generation](https://arxiv.org/abs/2612.26631)
 - 2026-12-16 — [EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild](https://arxiv.org/abs/2612.26540)
 - 2026-12-16 — [RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis](https://arxiv.org/abs/2612.26485)
 - 2026-12-16 — [RayLift: Beyond Rank-One Lifting for 3D Occupancy Prediction](https://arxiv.org/abs/2612.26376)
-- 2026-12-16 — [Beyond Token Counts: Efficient Video Encoding Across Tasks](https://arxiv.org/abs/2612.26345)
-- 2026-12-16 — [Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing](https://arxiv.org/abs/2612.26249)
-- 2026-12-16 — [SPECTRA: A Stereo Event Camera Driving Dataset for Multimodal Perception](https://arxiv.org/abs/2612.26043)
-- 2026-12-16 — [Prune to Fuse: Multi-sensor Fusion as a Token Pruning Problem for Vision-Language Models](https://arxiv.org/abs/2612.25768)
-- 2026-12-16 — [MITE: Mutual Information Tracking with Event Cameras](https://arxiv.org/abs/2612.25667)
 
 ### 3D/4D Representation
 
+- 2026-12-17 — [EndoChrono: Time-Anchored Gaussians for Sequential 4D Reconstruction From Endoscopic Video](https://arxiv.org/abs/2612.29123)
+- 2026-12-17 — [Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling](https://arxiv.org/abs/2612.29009)
+- 2026-12-17 — [High-Fidelity Dynamic 3D Reconstruction with Persistent Topology and Dense Correspondence](https://arxiv.org/abs/2612.28722)
+- 2026-12-16 — [Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmission](https://arxiv.org/abs/2612.27441)
+- 2026-12-16 — [Coordinate-Reshaped Triplane Video Representation for Dynamic Gaussian Splatting Compression](https://arxiv.org/abs/2612.27421)
+- 2026-12-16 — [MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds](https://arxiv.org/abs/2612.27264)
 - 2026-12-16 — [GXSplat: High performance GPU accelerated 3DGS-based X-ray imaging](https://arxiv.org/abs/2612.27041)
 - 2026-12-16 — [Ω-GS: Learned Directional Culling for 3D Gaussian Splatting](https://arxiv.org/abs/2612.26984)
 - 2026-12-16 — [RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis](https://arxiv.org/abs/2612.26485)
 - 2026-12-16 — [PuzzleGS: Learning Editable Texture Atlases from Object-Centric 3D Gaussian Splatting](https://arxiv.org/abs/2612.26152)
-- 2026-12-16 — [ReSurf-Endo: Relightable 2D Gaussian Splatting with Progressive Normal Refinement and Cross-Surfel Coupling for Endoscopy](https://arxiv.org/abs/2612.25685)
-- 2026-12-15 — [RT-Sculpt: Real-Time Sculpting Framework for Signed Distance Fields](https://arxiv.org/abs/2612.25433)
-- 2026-12-15 — [AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting](https://arxiv.org/abs/2612.25372)
-- 2026-12-15 — [View-Consistent 3D Material Editing with Physically Based Inverse Rendering](https://arxiv.org/abs/2612.25265)
-- 2026-12-15 — [Tour the World Using Internet Photos](https://arxiv.org/abs/2612.25140)
-- 2026-12-15 — [Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle](https://arxiv.org/abs/2612.24753)
 
 ### 3D Reconstruction
 
-- 2026-12-16 — [OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning](https://arxiv.org/abs/2612.27228)
-- 2026-12-16 — [SSUP3R: Geometric 3D Vision That Surpasses Its Supervision](https://arxiv.org/abs/2612.27153)
-- 2026-12-16 — [LORE: Streaming 3D Reconstruction with Local Recurrent Memory](https://arxiv.org/abs/2612.26849)
-- 2026-12-16 — [SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar](https://arxiv.org/abs/2612.26667)
-- 2026-12-16 — [CoFields: Learning Continuous Co-Membership Fields for 3D Instance Segmentation](https://arxiv.org/abs/2612.26390)
-- 2026-12-16 — [InfraGen: Metric-Anchored and Morphology-Consistent Generative 3D Reconstruction of Roadside Infrastructure from Sparse Street-view Images](https://arxiv.org/abs/2612.26194)
-- 2026-12-16 — [Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration](https://arxiv.org/abs/2612.26093)
-- 2026-12-16 — [Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs](https://arxiv.org/abs/2612.25825)
-- 2026-12-16 — [Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors](https://arxiv.org/abs/2612.25705)
-- 2026-12-16 — [MITE: Mutual Information Tracking with Event Cameras](https://arxiv.org/abs/2612.25667)
+- 2026-12-17 — [EndoChrono: Time-Anchored Gaussians for Sequential 4D Reconstruction From Endoscopic Video](https://arxiv.org/abs/2612.29123)
+- 2026-12-17 — [MoM: Metric World Mapping on Maps](https://arxiv.org/abs/2612.28885)
+- 2026-12-17 — [High-Fidelity Dynamic 3D Reconstruction with Persistent Topology and Dense Correspondence](https://arxiv.org/abs/2612.28722)
+- 2026-12-17 — [Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra](https://arxiv.org/abs/2612.28251)
+- 2026-12-17 — [SkyVGGT:Joint Metric 3D Reconstruction from Aerial Images and Satellite Maps](https://arxiv.org/abs/2612.28188)
+- 2026-12-17 — [CrossViewReasoner: Spatial Reasoning for Active Perception](https://arxiv.org/abs/2612.28172)
+- 2026-12-17 — [Aero3R: Geo-Visibility-Aware Context Construction for Reliable Large-Scale UAV Reconstruction](https://arxiv.org/abs/2612.28162)
+- 2026-12-17 — [Privacy-Preserving Token Adaptation for Geometric Foundation Models](https://arxiv.org/abs/2612.28099)
+- 2026-12-17 — [DetailTune4D: A Plug-in for Refining Local Detail in Dynamic Gaussian Models](https://arxiv.org/abs/2612.27945)
+- 2026-12-17 — [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](https://arxiv.org/abs/2612.27727)
 
 ### 3D Generation & Assets
 
+- 2026-12-17 — [JUMEAU: Joint Diffusion for Map-Ego Alignment in Urban Scene Generation](https://arxiv.org/abs/2612.29057)
+- 2026-12-17 — [SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing](https://arxiv.org/abs/2612.29054)
+- 2026-12-17 — [Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences](https://arxiv.org/abs/2612.28724)
+- 2026-12-17 — [UniPLM: Unified Physical Language Model for Autonomous Driving](https://arxiv.org/abs/2612.28074)
+- 2026-12-17 — [E-SDS: Energy-guided Score Distillation Sampling for Realistic Text-to-3D Synthesis](https://arxiv.org/abs/2612.27926)
+- 2026-12-16 — [PromptMorph: LLM-Driven Workflow for Text-to-3D Parametric Modeling in Architecture](https://arxiv.org/abs/2612.27304)
+- 2026-12-16 — [MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds](https://arxiv.org/abs/2612.27264)
 - 2026-12-16 — [Perceptually Uniform Sliders for 3D Editing](https://arxiv.org/abs/2612.27192)
 - 2026-12-16 — [Act to See: Evolving Articulated Memory for Vision-Language Manipulation](https://arxiv.org/abs/2612.27082)
 - 2026-12-16 — [CommunityWeaver: Hierarchical Generation of Connected Indoor-Outdoor Communities for Embodied AI](https://arxiv.org/abs/2612.26777)
-- 2026-12-16 — [BlueprintAgent v2: Relation-Level Agent Control for Constructing Structural Digital Assets from Technical Drawings](https://arxiv.org/abs/2612.26617)
-- 2026-12-16 — [Fast-SAM3Dv2: 3Dfy Anything in Images Faster with High-Fidelity Reconstruction](https://arxiv.org/abs/2612.25956)
-- 2026-12-16 — [Realistic Composite Fabrics](https://arxiv.org/abs/2612.25751)
-- 2026-12-15 — [Pro3D-Editor++: Proactive View Grounding for 3D Editing by Reframing Video Priors](https://arxiv.org/abs/2612.24289)
-- 2026-12-15 — [GAMES: Hierarchical Graph-Guided Agentic Modeling for Editable Scenes from Multi-View RGB Images](https://arxiv.org/abs/2612.23639)
-- 2026-12-14 — [SlicerCR: Open-Source Continuum Robot Visualization and Control Architecture in 3D Slicer](https://arxiv.org/abs/2612.23281)
-- 2026-12-14 — [CamTrace: Emergent Correspondence in Image-to-3D Generators Reveals the Camera Pose](https://arxiv.org/abs/2612.22282)
 
 ### Embodiment & World Models
 
-- 2026-12-16 — [HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction](https://arxiv.org/abs/2612.27022)
-- 2026-12-16 — [PAWM+: A Policy-Agnostic Plug-in World Model for Generalist Production Scheduling via Latent Action Imagination](https://arxiv.org/abs/2612.26977)
-- 2026-12-16 — [MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand](https://arxiv.org/abs/2612.26945)
-- 2026-12-16 — [TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning](https://arxiv.org/abs/2612.26920)
-- 2026-12-16 — [Context as Action: Composable Language Interventions for Time-Series World Models](https://arxiv.org/abs/2612.26681)
-- 2026-12-16 — [Sampling-based Model Predictive Control over Latent World Models for Interaction-Aware Planning](https://arxiv.org/abs/2612.26579)
-- 2026-12-16 — [Hearing the Vehicle's Shadow: Vehicle-Related Transfer Functions for Acoustic Digital Twins](https://arxiv.org/abs/2612.26433)
-- 2026-12-16 — [Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators](https://arxiv.org/abs/2612.26425)
-- 2026-12-16 — [EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance](https://arxiv.org/abs/2612.26362)
-- 2026-12-16 — [RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks](https://arxiv.org/abs/2612.26252)
+- 2026-12-17 — [MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](https://arxiv.org/abs/2612.29441)
+- 2026-12-17 — [DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies](https://arxiv.org/abs/2612.29367)
+- 2026-12-17 — [Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics](https://arxiv.org/abs/2612.29337)
+- 2026-12-17 — [MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models](https://arxiv.org/abs/2612.29267)
+- 2026-12-17 — [Imitative Autonomous Play for Robotic World Model Data Collection](https://arxiv.org/abs/2612.29261)
+- 2026-12-17 — [DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network](https://arxiv.org/abs/2612.29191)
+- 2026-12-17 — [URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes](https://arxiv.org/abs/2612.29055)
+- 2026-12-17 — [Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction](https://arxiv.org/abs/2612.28983)
+- 2026-12-17 — [UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions](https://arxiv.org/abs/2612.28897)
+- 2026-12-17 — [PhyState: From RGB to Physics-Grounded 4D Latent World Models](https://arxiv.org/abs/2612.28870)
 
 ### Datasets, Benchmarks & Infrastructure
 
+- 2026-12-17 — [Agent-Centric Scene Initialization and Future-Replacement Policy Optimization for Realistic Traffic Simulation](https://arxiv.org/abs/2612.28604)
 - 2026-12-16 — [EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild](https://arxiv.org/abs/2612.26540)
 - 2026-12-16 — [Measure, Don't Memorize: Scale-Equivariant Metric Grounding for 3D Large Language Models](https://arxiv.org/abs/2612.26381)
 - 2026-12-16 — [Seeing Rooms as Lines: Online Floorplan Reconstruction from Unposed RGB Streams](https://arxiv.org/abs/2612.26163)
@@ -95,7 +96,6 @@ A paper is stored once in [`data/papers.json`](data/papers.json) but may appear 
 - 2026-12-13 — [Depth-Aware Visual Manipulation Relationship Reasoning with Gated Decoder-Layer Aggregation](https://arxiv.org/abs/2612.20850)
 - 2026-12-11 — [ArcheOne-3D: Grounding Any 3D Object in the Wild](https://arxiv.org/abs/2612.19038)
 - 2026-12-10 — [MAGE: Metric Agentic Geometry Estimation using Accidental Rulers](https://arxiv.org/abs/2612.17342)
-- 2026-12-09 — [EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation](https://arxiv.org/abs/2612.15791)
 
 ## Method
 

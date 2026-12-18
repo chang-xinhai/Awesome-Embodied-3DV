@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-18 · **Papers:** 1210 · **Unique arXiv IDs:** 1210
+**Coverage:** 2025-01-01 to 2026-12-18 · **Papers:** 1217 · **Unique arXiv IDs:** 1217
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
 
@@ -12,6 +12,13 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-17 | [JUMEAU: Joint Diffusion for Map-Ego Alignment in Urban Scene Generation](https://arxiv.org/abs/2612.29057) | Thang-Anh-Quan Nguyen, Fusang Wang, Nathan Piasco, et al. | cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2612.29057) / [pdf](https://arxiv.org/pdf/2612.29057) |
+| 2026-12-17 | [SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing](https://arxiv.org/abs/2612.29054) | Leo Keber, Matthias Nießner, Yu Chi | cs.CV, cs.GR | Scene / World Generation | [abs](https://arxiv.org/abs/2612.29054) / [pdf](https://arxiv.org/pdf/2612.29054) |
+| 2026-12-17 | [Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences](https://arxiv.org/abs/2612.28724) | Jinshen Zhang, Tianhao Zhao, Hang Long, et al. | cs.CV | Image / Text-to-3D, Scene / World Generation | [abs](https://arxiv.org/abs/2612.28724) / [pdf](https://arxiv.org/pdf/2612.28724) |
+| 2026-12-17 | [UniPLM: Unified Physical Language Model for Autonomous Driving](https://arxiv.org/abs/2612.28074) | Weixuan Qiao, Zichao Dong, Xiaolu Liu, et al. | cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2612.28074) / [pdf](https://arxiv.org/pdf/2612.28074) |
+| 2026-12-17 | [E-SDS: Energy-guided Score Distillation Sampling for Realistic Text-to-3D Synthesis](https://arxiv.org/abs/2612.27926) | Jaeeun Ko, Uchae Jun, Jiwoo Kang | cs.CV, cs.GR | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.27926) / [pdf](https://arxiv.org/pdf/2612.27926) |
+| 2026-12-16 | [PromptMorph: LLM-Driven Workflow for Text-to-3D Parametric Modeling in Architecture](https://arxiv.org/abs/2612.27304) | Stella Salta, Miltiadis Katsaros | cs.HC, cs.AI, cs.GR | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.27304) / [pdf](https://arxiv.org/pdf/2612.27304) |
+| 2026-12-16 | [MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds](https://arxiv.org/abs/2612.27264) | Qi Zhu, Deyi Ji, Hanjie Xu, et al. | cs.CV | Simulation-Ready / Physical, Scene / World Generation | [abs](https://arxiv.org/abs/2612.27264) / [pdf](https://arxiv.org/pdf/2612.27264) |
 | 2026-12-16 | [Perceptually Uniform Sliders for 3D Editing](https://arxiv.org/abs/2612.27192) | David Serrano-Lozano, Duygu Ceylan, Yannick Hold-Geoffroy, et al. | cs.GR, cs.CV | Image / Text-to-3D, 3D Editing | [abs](https://arxiv.org/abs/2612.27192) / [pdf](https://arxiv.org/pdf/2612.27192) |
 | 2026-12-16 | [Act to See: Evolving Articulated Memory for Vision-Language Manipulation](https://arxiv.org/abs/2612.27082) | Yifeng Liu, Yuzhen Chen, Bingyang Wang, et al. | cs.RO, cs.AI | Part / Articulated Asset | [abs](https://arxiv.org/abs/2612.27082) / [pdf](https://arxiv.org/pdf/2612.27082) |
 | 2026-12-16 | [CommunityWeaver: Hierarchical Generation of Connected Indoor-Outdoor Communities for Embodied AI](https://arxiv.org/abs/2612.26777) | Yiji Chen, Yuchen Xi, Youhan Xie, et al. | cs.CV, cs.RO | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.26777) / [pdf](https://arxiv.org/pdf/2612.26777) |
