@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-17 · **Papers:** 3292 · **Unique arXiv IDs:** 3292
+**Coverage:** 2025-01-01 to 2026-12-18 · **Papers:** 3292 · **Unique arXiv IDs:** 3292
 
 **Scope:** Persistent 3D scene state, scene graphs, agent grounding, interaction, and sim-to-real
 
