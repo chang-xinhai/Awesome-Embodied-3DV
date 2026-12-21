@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-21 · **Papers:** 641 · **Unique arXiv IDs:** 641
+**Coverage:** 2025-01-01 to 2026-12-21 · **Papers:** 643 · **Unique arXiv IDs:** 643
 
 **Scope:** Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV
 
@@ -12,6 +12,8 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-18 | [When Frozen Foundation Features Help Geometry: Learning Correspondence with No Extra Inference Cost](https://arxiv.org/abs/2612.30120) | Sebastián Salazar-Colores, Pedro Alfonso Ramírez-Pedraza, E. Ulises Moya-Sánchez, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.30120) / [pdf](https://arxiv.org/pdf/2612.30120) |
+| 2026-12-18 | [RipScape: A Multi-scene Rip Current Dataset with Diverse Environmental Conditions and Scene-invariant Detection](https://arxiv.org/abs/2612.30010) | Shenyang Qian, Mitchell D. Harley, Imran Razzak, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.30010) / [pdf](https://arxiv.org/pdf/2612.30010) |
 | 2026-12-17 | [Agent-Centric Scene Initialization and Future-Replacement Policy Optimization for Realistic Traffic Simulation](https://arxiv.org/abs/2612.28604) | Ke Guo, Chen Lv | cs.RO | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.28604) / [pdf](https://arxiv.org/pdf/2612.28604) |
 | 2026-12-16 | [EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild](https://arxiv.org/abs/2612.26540) | Hairong Qu, Hongyu Ma, Shiqi Zhao, et al. | cs.CV, cs.RO | Dataset, Survey / Taxonomy | [abs](https://arxiv.org/abs/2612.26540) / [pdf](https://arxiv.org/pdf/2612.26540) |
 | 2026-12-16 | [Measure, Don't Memorize: Scale-Equivariant Metric Grounding for 3D Large Language Models](https://arxiv.org/abs/2612.26381) | Zimo Xu, Xiuxi Pan | cs.CV, cs.AI | Dataset, Benchmark / Metric | [abs](https://arxiv.org/abs/2612.26381) / [pdf](https://arxiv.org/pdf/2612.26381) |

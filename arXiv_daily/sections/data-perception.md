@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-21 · **Papers:** 2138 · **Unique arXiv IDs:** 2138
+**Coverage:** 2025-01-01 to 2026-12-21 · **Papers:** 2143 · **Unique arXiv IDs:** 2143
 
 **Scope:** Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics
 
@@ -12,6 +12,11 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-18 | [PIONEER: Panoramic Imagined Occupancy-guided Active Mapping for Efficient Aerial Exploration](https://arxiv.org/abs/2612.30857) | Yilin Zhao, Zeyi Ren, Wei Zuo, et al. | cs.RO | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.30857) / [pdf](https://arxiv.org/pdf/2612.30857) |
+| 2026-12-18 | [SphereSplint: Fuse the Signal, Not the Noise, for $360^\circ$ Panorama Generation](https://arxiv.org/abs/2612.30847) | Mathis Koroglu, Hugo Caselles-Dupré, Matthieu Cord | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.30847) / [pdf](https://arxiv.org/pdf/2612.30847) |
+| 2026-12-18 | [Revisiting Point Cloud Representations Across Heterogeneous Sensors](https://arxiv.org/abs/2612.30305) | Laurenz Reichardt, Mario Speckert, Alexander Musiat, et al. | cs.CV | Active Imaging | [abs](https://arxiv.org/abs/2612.30305) / [pdf](https://arxiv.org/pdf/2612.30305) |
+| 2026-12-18 | [TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation](https://arxiv.org/abs/2612.30232) | Jiayi Yuan, De Wen Soh, Na Zhao | cs.CV | Depth / Geometry Prior, Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.30232) / [pdf](https://arxiv.org/pdf/2612.30232) |
+| 2026-12-18 | [SHARP: Stealthy Adversarial Road Patch Attack on Monocular Depth Estimation](https://arxiv.org/abs/2612.30118) | Jiyoon Kim, Sanghyeon Lee, Dayoung Noh, et al. | cs.CV, cs.CR | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.30118) / [pdf](https://arxiv.org/pdf/2612.30118) |
 | 2026-12-17 | [Panode: World Exploration via Incremental Panoramic Node Generation](https://arxiv.org/abs/2612.28675) | Yajiao Xiong, Youyu Luan, Xiaoyu Zhou, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.28675) / [pdf](https://arxiv.org/pdf/2612.28675) |
 | 2026-12-17 | [CloudCLIP: Leveraging Point Clouds for Geolocalization of Images](https://arxiv.org/abs/2612.28410) | Noah Oberweis, Beltran Fiz, Radu State | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.28410) / [pdf](https://arxiv.org/pdf/2612.28410) |
 | 2026-12-17 | [Privacy-Preserving Token Adaptation for Geometric Foundation Models](https://arxiv.org/abs/2612.28099) | Yunpeng Zhou, Hsin-Ying Lee, Meng Tang | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.28099) / [pdf](https://arxiv.org/pdf/2612.28099) |

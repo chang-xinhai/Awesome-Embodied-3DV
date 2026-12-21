@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-21 · **Papers:** 3599 · **Unique arXiv IDs:** 3599
+**Coverage:** 2025-01-01 to 2026-12-21 · **Papers:** 3604 · **Unique arXiv IDs:** 3604
 
 **Scope:** Gaussian, neural-implicit, mesh, point, voxel, and dynamic scene representations
 
@@ -12,6 +12,11 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-18 | [UHR-GS: Which Gaussians to Add in 3D Gaussian Splatting from Ultra-High Resolution Aerial Images](https://arxiv.org/abs/2612.30578) | Sunjae Jeong, Heejin Yun, Haesung Park, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.30578) / [pdf](https://arxiv.org/pdf/2612.30578) |
+| 2026-12-18 | [Higher Order Gaussian Splatting](https://arxiv.org/abs/2612.30342) | Finn M. Sherry, Bart M. N. Smets | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.30342) / [pdf](https://arxiv.org/pdf/2612.30342) |
+| 2026-12-18 | [VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting](https://arxiv.org/abs/2612.30187) | Zhang Chen, Mengting Yu, Shuai Wan, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.30187) / [pdf](https://arxiv.org/pdf/2612.30187) |
+| 2026-12-18 | [Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering](https://arxiv.org/abs/2612.30011) | Guoxi Huang, Ge Gao, Zipeng Qi, et al. | cs.CV, cs.GR | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.30011) / [pdf](https://arxiv.org/pdf/2612.30011) |
+| 2026-12-17 | [InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training](https://arxiv.org/abs/2612.29510) | Jongyoon Kim, Jungdam Won | cs.CV, cs.GR | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.29510) / [pdf](https://arxiv.org/pdf/2612.29510) |
 | 2026-12-17 | [EndoChrono: Time-Anchored Gaussians for Sequential 4D Reconstruction From Endoscopic Video](https://arxiv.org/abs/2612.29123) | Taoyu Wu, Yiyi Miao, Jiaxin Guo, et al. | cs.CV | Dynamic / 4D | [abs](https://arxiv.org/abs/2612.29123) / [pdf](https://arxiv.org/pdf/2612.29123) |
 | 2026-12-17 | [Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling](https://arxiv.org/abs/2612.29009) | Pingping Cai, Guan-Ming Su | cs.CV, cs.GR | Gaussian Splatting, Explicit / Hybrid Geometry | [abs](https://arxiv.org/abs/2612.29009) / [pdf](https://arxiv.org/pdf/2612.29009) |
 | 2026-12-17 | [High-Fidelity Dynamic 3D Reconstruction with Persistent Topology and Dense Correspondence](https://arxiv.org/abs/2612.28722) | Laura Neschen, Aymen Merrouche, Stefanie Wuhrer, et al. | cs.CV | Explicit / Hybrid Geometry, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.28722) / [pdf](https://arxiv.org/pdf/2612.28722) |

@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-21 · **Papers:** 3630 · **Unique arXiv IDs:** 3630
+**Coverage:** 2025-01-01 to 2026-12-21 · **Papers:** 3638 · **Unique arXiv IDs:** 3638
 
 **Scope:** Object and scene recovery, feed-forward geometry, mapping, SLAM, and dynamic reconstruction
 
@@ -12,6 +12,14 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-18 | [Delta3R: Delta Memory for Streaming 3D Reconstruction](https://arxiv.org/abs/2612.31363) | Yang Liu, Zhenwei Wang, Yijia Guo, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.31363) / [pdf](https://arxiv.org/pdf/2612.31363) |
+| 2026-12-18 | [WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention](https://arxiv.org/abs/2612.30758) | Pengfei Wang, Zhenwei Wang, Yijia Guo, et al. | cs.CV | Feed-Forward Geometry, Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.30758) / [pdf](https://arxiv.org/pdf/2612.30758) |
+| 2026-12-18 | [MiND-SLAM: A Microcontroller-deployable Neural Dense SLAM](https://arxiv.org/abs/2612.30703) | Luca Crupi, Lorenzo Lamberti, Alessandro Giusti, et al. | cs.RO, cs.AI | Mapping / SLAM | [abs](https://arxiv.org/abs/2612.30703) / [pdf](https://arxiv.org/pdf/2612.30703) |
+| 2026-12-18 | [Higher Order Gaussian Splatting](https://arxiv.org/abs/2612.30342) | Finn M. Sherry, Bart M. N. Smets | cs.CV | Multi-View Geometry | [abs](https://arxiv.org/abs/2612.30342) / [pdf](https://arxiv.org/pdf/2612.30342) |
+| 2026-12-18 | [DriveDiffuse: Iterative Multi-Camera Diffusion Feedback for Structured Driving Scene Reconstruction](https://arxiv.org/abs/2612.30103) | Jia Zhou, Yifei Wang, Hong Cai, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.30103) / [pdf](https://arxiv.org/pdf/2612.30103) |
+| 2026-12-18 | [C4RT: Complete 4D Reconstruction and Tracking, No Surface Left Behind](https://arxiv.org/abs/2612.29812) | Tuan Duc Ngo, Ahan Shabanov, Adam W. Harley, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.29812) / [pdf](https://arxiv.org/pdf/2612.29812) |
+| 2026-12-17 | [Conscious Frontier Analysis Model: Learning-Based Path Planning for PointGoal Navigation](https://arxiv.org/abs/2612.29779) | Shri Harish Manoharan, Wei-Yu Chiu, Chao-Tsung Huang | cs.RO, eess.SY | Mapping / SLAM | [abs](https://arxiv.org/abs/2612.29779) / [pdf](https://arxiv.org/pdf/2612.29779) |
+| 2026-12-17 | [InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training](https://arxiv.org/abs/2612.29510) | Jongyoon Kim, Jungdam Won | cs.CV, cs.GR | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.29510) / [pdf](https://arxiv.org/pdf/2612.29510) |
 | 2026-12-17 | [EndoChrono: Time-Anchored Gaussians for Sequential 4D Reconstruction From Endoscopic Video](https://arxiv.org/abs/2612.29123) | Taoyu Wu, Yiyi Miao, Jiaxin Guo, et al. | cs.CV | Feed-Forward Geometry, Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.29123) / [pdf](https://arxiv.org/pdf/2612.29123) |
 | 2026-12-17 | [MoM: Metric World Mapping on Maps](https://arxiv.org/abs/2612.28885) | Hengyi Wang, Leonard Bruns, Axel Barroso-Laguna, et al. | cs.CV, cs.RO | Object / Scene Reconstruction, Mapping / SLAM, Multi-View Geometry | [abs](https://arxiv.org/abs/2612.28885) / [pdf](https://arxiv.org/pdf/2612.28885) |
 | 2026-12-17 | [High-Fidelity Dynamic 3D Reconstruction with Persistent Topology and Dense Correspondence](https://arxiv.org/abs/2612.28722) | Laura Neschen, Aymen Merrouche, Stefanie Wuhrer, et al. | cs.CV | Object / Scene Reconstruction, Dynamic Reconstruction | [abs](https://arxiv.org/abs/2612.28722) / [pdf](https://arxiv.org/pdf/2612.28722) |

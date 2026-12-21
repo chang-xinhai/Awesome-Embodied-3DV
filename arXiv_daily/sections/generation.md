@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-21 · **Papers:** 1217 · **Unique arXiv IDs:** 1217
+**Coverage:** 2025-01-01 to 2026-12-21 · **Papers:** 1221 · **Unique arXiv IDs:** 1221
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
 
@@ -12,6 +12,10 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-18 | [ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback](https://arxiv.org/abs/2612.31059) | Zikai Wang, Zhilu Zhang, Zhixiong Ma, et al. | cs.RO, cs.AI | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.31059) / [pdf](https://arxiv.org/pdf/2612.31059) |
+| 2026-12-18 | [R3DBridge: Structured-Latent Bridge for 3D Restoration](https://arxiv.org/abs/2612.29992) | Haorui Ji, Hongdong Li | cs.CV, cs.AI | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.29992) / [pdf](https://arxiv.org/pdf/2612.29992) |
+| 2026-12-17 | [ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://arxiv.org/abs/2612.29558) | Remy Sabathier, David Novotny, Niloy J. Mitra, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.29558) / [pdf](https://arxiv.org/pdf/2612.29558) |
+| 2026-12-17 | [FLiTo: Fast High-Fidelity 3D Generation via Image Supervision](https://arxiv.org/abs/2612.29504) | Dorian Chan, Niki Nezakati, Muhammed Kocabas, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.29504) / [pdf](https://arxiv.org/pdf/2612.29504) |
 | 2026-12-17 | [JUMEAU: Joint Diffusion for Map-Ego Alignment in Urban Scene Generation](https://arxiv.org/abs/2612.29057) | Thang-Anh-Quan Nguyen, Fusang Wang, Nathan Piasco, et al. | cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2612.29057) / [pdf](https://arxiv.org/pdf/2612.29057) |
 | 2026-12-17 | [SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing](https://arxiv.org/abs/2612.29054) | Leo Keber, Matthias Nießner, Yu Chi | cs.CV, cs.GR | Scene / World Generation | [abs](https://arxiv.org/abs/2612.29054) / [pdf](https://arxiv.org/pdf/2612.29054) |
 | 2026-12-17 | [Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences](https://arxiv.org/abs/2612.28724) | Jinshen Zhang, Tianhao Zhao, Hang Long, et al. | cs.CV | Image / Text-to-3D, Scene / World Generation | [abs](https://arxiv.org/abs/2612.28724) / [pdf](https://arxiv.org/pdf/2612.28724) |
