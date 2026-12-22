@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-22 · **Papers:** 643 · **Unique arXiv IDs:** 643
+**Coverage:** 2025-01-01 to 2026-12-22 · **Papers:** 647 · **Unique arXiv IDs:** 647
 
 **Scope:** Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV
 
@@ -12,9 +12,12 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-20 | [WalkHazard: A Benchmark for Sidewalk Hazard Reconstruction from Consumer Phone Captures](https://arxiv.org/abs/2612.33755) | Nandi Yang, Zhizheng Liu, Liu Liu, et al. | cs.CV, cs.RO | Survey / Taxonomy | [abs](https://arxiv.org/abs/2612.33755) / [pdf](https://arxiv.org/pdf/2612.33755) |
+| 2026-12-20 | [MPGS-SLAM: Robust Metric Gaussian Splatting SLAM from a Single Plenoptic Camera](https://arxiv.org/abs/2612.33696) | Qing Cheng, Binyu Fang, Clemens Heckmann, et al. | cs.CV, cs.RO | Dataset | [abs](https://arxiv.org/abs/2612.33696) / [pdf](https://arxiv.org/pdf/2612.33696) |
+| 2026-12-20 | [FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks](https://arxiv.org/abs/2612.33372) | Qihang Peng, Jiawen Qian, Chunjiang Ge, et al. | cs.AI, cs.GR | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.33372) / [pdf](https://arxiv.org/pdf/2612.33372) |
 | 2026-12-18 | [When Frozen Foundation Features Help Geometry: Learning Correspondence with No Extra Inference Cost](https://arxiv.org/abs/2612.30120) | Sebastián Salazar-Colores, Pedro Alfonso Ramírez-Pedraza, E. Ulises Moya-Sánchez, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.30120) / [pdf](https://arxiv.org/pdf/2612.30120) |
 | 2026-12-18 | [RipScape: A Multi-scene Rip Current Dataset with Diverse Environmental Conditions and Scene-invariant Detection](https://arxiv.org/abs/2612.30010) | Shenyang Qian, Mitchell D. Harley, Imran Razzak, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.30010) / [pdf](https://arxiv.org/pdf/2612.30010) |
-| 2026-12-17 | [Agent-Centric Scene Initialization and Future-Replacement Policy Optimization for Realistic Traffic Simulation](https://arxiv.org/abs/2612.28604) | Ke Guo, Chen Lv | cs.RO | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.28604) / [pdf](https://arxiv.org/pdf/2612.28604) |
+| 2026-12-17 | [Agent-Centric Flow Matching and Future-Replacement Credit Assignment for Realistic Traffic Simulation](https://arxiv.org/abs/2612.28604) | Ke Guo, Chen Lv | cs.RO | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.28604) / [pdf](https://arxiv.org/pdf/2612.28604) |
 | 2026-12-16 | [EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild](https://arxiv.org/abs/2612.26540) | Hairong Qu, Hongyu Ma, Shiqi Zhao, et al. | cs.CV, cs.RO | Dataset, Survey / Taxonomy | [abs](https://arxiv.org/abs/2612.26540) / [pdf](https://arxiv.org/pdf/2612.26540) |
 | 2026-12-16 | [Measure, Don't Memorize: Scale-Equivariant Metric Grounding for 3D Large Language Models](https://arxiv.org/abs/2612.26381) | Zimo Xu, Xiuxi Pan | cs.CV, cs.AI | Dataset, Benchmark / Metric | [abs](https://arxiv.org/abs/2612.26381) / [pdf](https://arxiv.org/pdf/2612.26381) |
 | 2026-12-16 | [Seeing Rooms as Lines: Online Floorplan Reconstruction from Unposed RGB Streams](https://arxiv.org/abs/2612.26163) | Seunghan Paek, Sung Rok Kwon, Juyong Jeong, et al. | cs.CV | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.26163) / [pdf](https://arxiv.org/pdf/2612.26163) |
@@ -23,6 +26,7 @@
 | 2026-12-13 | [OrthoCities: A Cross-City Aerial Benchmark and Height-Consistent Point Diffusion for Metric Roof Reconstruction](https://arxiv.org/abs/2612.21146) | Youssef Korny, Han-Gyeol Kim, Changhyun Lee, et al. | cs.CV | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.21146) / [pdf](https://arxiv.org/pdf/2612.21146) |
 | 2026-12-13 | [Depth-Aware Visual Manipulation Relationship Reasoning with Gated Decoder-Layer Aggregation](https://arxiv.org/abs/2612.20850) | Yucen Peng, Xibo Ke, Weibang Bai | cs.RO | Dataset | [abs](https://arxiv.org/abs/2612.20850) / [pdf](https://arxiv.org/pdf/2612.20850) |
 | 2026-12-11 | [ArcheOne-3D: Grounding Any 3D Object in the Wild](https://arxiv.org/abs/2612.19038) | Dingkang Liang, Sifan Tu, Yilin Zhao, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.19038) / [pdf](https://arxiv.org/pdf/2612.19038) |
+| 2026-12-10 | [Zoom Breaks Metric Depth: Zero-Shot Depth Models Read Scale from Content, Not from the Camera](https://arxiv.org/abs/2612.32398) | Peter Zsoldos | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.32398) / [pdf](https://arxiv.org/pdf/2612.32398) |
 | 2026-12-10 | [MAGE: Metric Agentic Geometry Estimation using Accidental Rulers](https://arxiv.org/abs/2612.17342) | Guangzhao He, Linyi Jin, Pratul P. Srinivasan, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.17342) / [pdf](https://arxiv.org/pdf/2612.17342) |
 | 2026-12-09 | [EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation](https://arxiv.org/abs/2612.15791) | Bikram Boote, Ozgur Kara, Junho Kim, et al. | cs.CV | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.15791) / [pdf](https://arxiv.org/pdf/2612.15791) |
 | 2026-12-09 | [ARAL RGB+D: A Multi-View Surveillance Benchmark for Generalizable Action Recognition](https://arxiv.org/abs/2612.15711) | Armin Danesh Pazho, Ghazal Alinezhad Noghre, Shanle Yao, et al. | cs.CV, cs.AI | Dataset, Benchmark / Metric | [abs](https://arxiv.org/abs/2612.15711) / [pdf](https://arxiv.org/pdf/2612.15711) |

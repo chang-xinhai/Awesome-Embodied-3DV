@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-22 · **Papers:** 1221 · **Unique arXiv IDs:** 1221
+**Coverage:** 2025-01-01 to 2026-12-22 · **Papers:** 1230 · **Unique arXiv IDs:** 1230
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
 
@@ -12,6 +12,15 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-21 | [Martel: A Persistent 3D World Generator](https://arxiv.org/abs/2612.35454) | Martel Team, Zixuan Huang, Shreya Sharma, et al. | cs.CV, cs.AI | Image / Text-to-3D, Scene / World Generation | [abs](https://arxiv.org/abs/2612.35454) / [pdf](https://arxiv.org/pdf/2612.35454) |
+| 2026-12-21 | [MindShape: Superquadric-Constrained High-Fidelity 3D Reconstruction from fMRI](https://arxiv.org/abs/2612.35022) | Xiaoquan Shen, Ming Li, Jianxiong Gao, et al. | cs.AI, cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.35022) / [pdf](https://arxiv.org/pdf/2612.35022) |
+| 2026-12-21 | [RealArt: Bridging Generation and Reconstruction for Articulated 3D Objects](https://arxiv.org/abs/2612.34728) | Yuxin Yao, Ruining Li, Hirokatsu Kataoka, et al. | cs.CV | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.34728) / [pdf](https://arxiv.org/pdf/2612.34728) |
+| 2026-12-21 | [Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation](https://arxiv.org/abs/2612.34622) | HyWorld Team | cs.CV | Scene / World Generation, 3D Editing | [abs](https://arxiv.org/abs/2612.34622) / [pdf](https://arxiv.org/pdf/2612.34622) |
+| 2026-12-21 | [Distilling World Understanding from Video Generators for Robot Control](https://arxiv.org/abs/2612.34092) | Zhijing Cheng, Xuancheng Zhang, Jizhe Wang, et al. | cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2612.34092) / [pdf](https://arxiv.org/pdf/2612.34092) |
+| 2026-12-21 | [PartGround: Benchmarking, Analyzing, and Improving VLM-Based 3D Generation](https://arxiv.org/abs/2612.33941) | Peizhou Cao, Xinyu Lian, Weixin Li | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.33941) / [pdf](https://arxiv.org/pdf/2612.33941) |
+| 2026-12-20 | [ScenePress: Fast, Low-Cost, Simulation-Ready Indoor Worlds from Lightweight LLMs](https://arxiv.org/abs/2612.33100) | Yi-Hua Huang, Yuting He, Ziyi Yang, et al. | cs.CV | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.33100) / [pdf](https://arxiv.org/pdf/2612.33100) |
+| 2026-12-20 | [Retire3D -- Where Resolution Lives: Local Scale Completion for Coarse-to-Fine 3D Generation](https://arxiv.org/abs/2612.32727) | Yueyang Zhong, Changchun Zhou, Zhenhua Xu, et al. | cs.CV, cs.LG | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.32727) / [pdf](https://arxiv.org/pdf/2612.32727) |
+| 2026-12-19 | [Caladan: Multimodal 3D World Generation](https://arxiv.org/abs/2612.32502) | Amogh Joshi, Julian Ost, Felix Heide | cs.CV, cs.AI, cs.GR | Image / Text-to-3D, Scene / World Generation | [abs](https://arxiv.org/abs/2612.32502) / [pdf](https://arxiv.org/pdf/2612.32502) |
 | 2026-12-18 | [ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback](https://arxiv.org/abs/2612.31059) | Zikai Wang, Zhilu Zhang, Zhixiong Ma, et al. | cs.RO, cs.AI | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.31059) / [pdf](https://arxiv.org/pdf/2612.31059) |
 | 2026-12-18 | [R3DBridge: Structured-Latent Bridge for 3D Restoration](https://arxiv.org/abs/2612.29992) | Haorui Ji, Hongdong Li | cs.CV, cs.AI | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.29992) / [pdf](https://arxiv.org/pdf/2612.29992) |
 | 2026-12-17 | [ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://arxiv.org/abs/2612.29558) | Remy Sabathier, David Novotny, Niloy J. Mitra, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.29558) / [pdf](https://arxiv.org/pdf/2612.29558) |
