@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-23 · **Papers:** 3627 · **Unique arXiv IDs:** 3627
+**Coverage:** 2025-01-01 to 2026-12-23 · **Papers:** 3635 · **Unique arXiv IDs:** 3635
 
 **Scope:** Gaussian, neural-implicit, mesh, point, voxel, and dynamic scene representations
 
@@ -12,6 +12,14 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-22 | [Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization](https://arxiv.org/abs/2612.37525) | Zizhuo Li, Yifan Lu, Jiajun Le, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.37525) / [pdf](https://arxiv.org/pdf/2612.37525) |
+| 2026-12-22 | [DyGS-Dataset: A High-Fidelity and Temporal-stable Dynamic 3DGS Dataset](https://arxiv.org/abs/2612.37418) | Xiang Li, Wenhui Song, Chao Wang, et al. | cs.CV | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.37418) / [pdf](https://arxiv.org/pdf/2612.37418) |
+| 2026-12-22 | [3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis](https://arxiv.org/abs/2612.37198) | Suhyeon Ha, Woobin Im, Woo Jae Kim, et al. | cs.CV | Gaussian Splatting, Radiance Field / NeRF | [abs](https://arxiv.org/abs/2612.37198) / [pdf](https://arxiv.org/pdf/2612.37198) |
+| 2026-12-22 | [SplatAdam: Zero-Drift Sparse Optimization for Large-Scale Gaussian Splatting](https://arxiv.org/abs/2612.37051) | Yi Bao, Ao Chen, Han Wang, et al. | cs.CV, cs.AI | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.37051) / [pdf](https://arxiv.org/pdf/2612.37051) |
+| 2026-12-22 | [EARMS: Exploring Unknown Radio Fields via 3DGS-Guided Active Data Acquisition](https://arxiv.org/abs/2612.36877) | Zijun Che, Junning Liang, Jiashen Chen, et al. | cs.RO | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.36877) / [pdf](https://arxiv.org/pdf/2612.36877) |
+| 2026-12-22 | [OneField: A Shared Embedding Space for NeRFs and 3D Gaussian Splatting](https://arxiv.org/abs/2612.36625) | Filippo Bartolucci, Andrea Amaduzzi, Pierluigi Zama Ramirez, et al. | cs.CV | Gaussian Splatting, Radiance Field / NeRF | [abs](https://arxiv.org/abs/2612.36625) / [pdf](https://arxiv.org/pdf/2612.36625) |
+| 2026-12-22 | [RoamBench: What's Next for VLMs in General Mobility Beyond Arrival?](https://arxiv.org/abs/2612.36406) | ZYT AI Team | cs.RO | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.36406) / [pdf](https://arxiv.org/pdf/2612.36406) |
+| 2026-12-21 | [StatefulSplats: From Pixels to Pose for 3D Gaussian Splatting Change Detection](https://arxiv.org/abs/2612.35960) | Matthew Strong, James Brown, John Paul Francis | cs.CV, cs.RO | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.35960) / [pdf](https://arxiv.org/pdf/2612.35960) |
 | 2026-12-21 | [CodecSplat: Exploiting Video-Coding References for Online Dynamic Gaussian Splatting](https://arxiv.org/abs/2612.35100) | Hao Feng, Jingyu Hu, Ka-Hei Hui, et al. | cs.CV, cs.CG | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.35100) / [pdf](https://arxiv.org/pdf/2612.35100) |
 | 2026-12-21 | [DUET: Separating Predictive Error and Observation Support in Dynamic Gaussian Splatting](https://arxiv.org/abs/2612.34987) | Annamalai Lakshmanan, Wojciech Samek, Olaf Hellwich | cs.CV | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.34987) / [pdf](https://arxiv.org/pdf/2612.34987) |
 | 2026-12-21 | [Latent Bridge Trajectory Distillation for 3D Super-Resolution](https://arxiv.org/abs/2612.34705) | Zhe Xiao, Jun Xiao, Jiarong Lian, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.34705) / [pdf](https://arxiv.org/pdf/2612.34705) |

@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-23 · **Papers:** 1230 · **Unique arXiv IDs:** 1230
+**Coverage:** 2025-01-01 to 2026-12-23 · **Papers:** 1233 · **Unique arXiv IDs:** 1233
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
 
@@ -12,6 +12,9 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-22 | [What Lies Beyond Cross-View Correspondence? A Benchmark for Satellite-Ground Observation Aggregation and Urban Modeling](https://arxiv.org/abs/2612.36947) | Panwang Xia, Qiong Wu, Pufeng Huang, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.36947) / [pdf](https://arxiv.org/pdf/2612.36947) |
+| 2026-12-22 | [HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation](https://arxiv.org/abs/2612.36514) | Yihang Zhang, Shuai Yang, Boyun Zhang, et al. | cs.RO, cs.AI, cs.CV | Part / Articulated Asset | [abs](https://arxiv.org/abs/2612.36514) / [pdf](https://arxiv.org/pdf/2612.36514) |
+| 2026-12-22 | [Make Room for the Text: Self-Evolving Agentic Text-Scene Co-Design for Informative Video Generation](https://arxiv.org/abs/2612.36434) | Zhenbang Du, Yang Jiao, Manan Biyani, et al. | cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2612.36434) / [pdf](https://arxiv.org/pdf/2612.36434) |
 | 2026-12-21 | [Martel: A Persistent 3D World Generator](https://arxiv.org/abs/2612.35454) | Martel Team, Zixuan Huang, Shreya Sharma, et al. | cs.CV, cs.AI | Image / Text-to-3D, Scene / World Generation | [abs](https://arxiv.org/abs/2612.35454) / [pdf](https://arxiv.org/pdf/2612.35454) |
 | 2026-12-21 | [MindShape: Superquadric-Constrained High-Fidelity 3D Reconstruction from fMRI](https://arxiv.org/abs/2612.35022) | Xiaoquan Shen, Ming Li, Jianxiong Gao, et al. | cs.AI, cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.35022) / [pdf](https://arxiv.org/pdf/2612.35022) |
 | 2026-12-21 | [RealArt: Bridging Generation and Reconstruction for Articulated 3D Objects](https://arxiv.org/abs/2612.34728) | Yuxin Yao, Ruining Li, Hirokatsu Kataoka, et al. | cs.CV | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.34728) / [pdf](https://arxiv.org/pdf/2612.34728) |
