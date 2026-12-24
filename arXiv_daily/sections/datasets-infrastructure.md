@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-24 · **Papers:** 651 · **Unique arXiv IDs:** 651
+**Coverage:** 2025-01-01 to 2026-12-24 · **Papers:** 652 · **Unique arXiv IDs:** 652
 
 **Scope:** Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV
 
@@ -12,6 +12,7 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-23 | [SelfFence: Training-Free, Self-Calibrated Filtering for Mesh Extraction from Gaussian Splatting](https://arxiv.org/abs/2612.38340) | Yukun Shi, Zhentao Huang, Minglun Gong | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.38340) / [pdf](https://arxiv.org/pdf/2612.38340) |
 | 2026-12-22 | [DyGS-Dataset: A High-Fidelity and Temporal-stable Dynamic 3DGS Dataset](https://arxiv.org/abs/2612.37418) | Xiang Li, Wenhui Song, Chao Wang, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.37418) / [pdf](https://arxiv.org/pdf/2612.37418) |
 | 2026-12-22 | [3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis](https://arxiv.org/abs/2612.37198) | Suhyeon Ha, Woobin Im, Woo Jae Kim, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.37198) / [pdf](https://arxiv.org/pdf/2612.37198) |
 | 2026-12-22 | [Code as Memory: Succinct World Modeling for Long-Horizon Video Generation](https://arxiv.org/abs/2612.36366) | Xinyi Chen, Hanxin Zhu, Zhibo Chen | cs.CV | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.36366) / [pdf](https://arxiv.org/pdf/2612.36366) |

@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-24 · **Papers:** 3374 · **Unique arXiv IDs:** 3374
+**Coverage:** 2025-01-01 to 2026-12-24 · **Papers:** 3391 · **Unique arXiv IDs:** 3391
 
 **Scope:** Persistent 3D scene state, scene graphs, agent grounding, interaction, and sim-to-real
 
@@ -12,6 +12,23 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-23 | [MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](https://arxiv.org/abs/2612.39768) | Yen-Jen Wang, Shuying Deng, Haozhe Jiang, et al. | cs.RO, cs.AI, eess.SY | World Model | [abs](https://arxiv.org/abs/2612.39768) / [pdf](https://arxiv.org/pdf/2612.39768) |
+| 2026-12-23 | [SolarWM-Lite: Less Is More for Interactive World Models](https://arxiv.org/abs/2612.39765) | Junchao Huang, Shengju Qian, Zixin Zhang, et al. | cs.CV | World Model | [abs](https://arxiv.org/abs/2612.39765) / [pdf](https://arxiv.org/pdf/2612.39765) |
+| 2026-12-23 | [WorldVerse: Any Views To Compose, One World To Traverse](https://arxiv.org/abs/2612.39578) | Yuxue Yang, Chenjie Cao, Yisu Zhang, et al. | cs.CV | World Model | [abs](https://arxiv.org/abs/2612.39578) / [pdf](https://arxiv.org/pdf/2612.39578) |
+| 2026-12-23 | [FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation](https://arxiv.org/abs/2612.39492) | Jiaju Yin, Ke Zhang, Jie Tan, et al. | cs.RO | World Model | [abs](https://arxiv.org/abs/2612.39492) / [pdf](https://arxiv.org/pdf/2612.39492) |
+| 2026-12-23 | [MV-JEPA: A World Model for Planning across Observation Conditions](https://arxiv.org/abs/2612.39254) | Kaibo Xiang, Qingfeng Liu | cs.LG, cs.AI, cs.RO | World Model | [abs](https://arxiv.org/abs/2612.39254) / [pdf](https://arxiv.org/pdf/2612.39254) |
+| 2026-12-23 | [LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control](https://arxiv.org/abs/2612.39159) | Zeru Zhao, Junhao Li, Yujun Liang, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.39159) / [pdf](https://arxiv.org/pdf/2612.39159) |
+| 2026-12-23 | [CoastWM: Cross-Modal Outage-Aware Spatiotemporal World Model for Visible-Thermal Tracking](https://arxiv.org/abs/2612.39117) | Hongrui Liang, Yunfeng Yan | cs.CV | World Model | [abs](https://arxiv.org/abs/2612.39117) / [pdf](https://arxiv.org/pdf/2612.39117) |
+| 2026-12-23 | [LATCH: Sim-to-Real Visual-Force Learning to Assemble a Terminal into a Connector Housing with Recovery](https://arxiv.org/abs/2612.38887) | Jaehyeok Oh, Yongmyeong Kwon, Joonhee Ryoo, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.38887) / [pdf](https://arxiv.org/pdf/2612.38887) |
+| 2026-12-23 | [Fine-Tuning World Models Without Losing Their Sense of External Forces](https://arxiv.org/abs/2612.38820) | Niraj Pudasaini, Nikolaus Correll | cs.RO, cs.LG, math.OC | World Model | [abs](https://arxiv.org/abs/2612.38820) / [pdf](https://arxiv.org/pdf/2612.38820) |
+| 2026-12-23 | [Generalizable Racing at the Limit Directly from Hardware Interaction via Reinforcement Learning](https://arxiv.org/abs/2612.38754) | Devdutt Subhasish, Henrik Hose, Bernd Frauenknecht, et al. | cs.RO, cs.LG | Sim-to-Real | [abs](https://arxiv.org/abs/2612.38754) / [pdf](https://arxiv.org/pdf/2612.38754) |
+| 2026-12-23 | [IC$^2$: Imagine-Compare-Correct Planning with World Models for Aerial Image-Goal Navigation](https://arxiv.org/abs/2612.38689) | Hong Hong, Feiyu Liao, Haitao Wang, et al. | cs.RO, cs.CV | World Model | [abs](https://arxiv.org/abs/2612.38689) / [pdf](https://arxiv.org/pdf/2612.38689) |
+| 2026-12-23 | [Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation](https://arxiv.org/abs/2612.38688) | Rafael Miguel Andrade Costa, Isidora Paz Valenzuela Mella, Arnav Prithvi Chatterjee, et al. | cs.RO, cs.CV | World Model | [abs](https://arxiv.org/abs/2612.38688) / [pdf](https://arxiv.org/pdf/2612.38688) |
+| 2026-12-23 | [ERP-JEPA: A Latent World Model for Planning in Enterprise Software](https://arxiv.org/abs/2612.38630) | Ayush Adarsh, Harshit Samrat, Abhay Shukla, et al. | cs.AI, cs.LG | World Model | [abs](https://arxiv.org/abs/2612.38630) / [pdf](https://arxiv.org/pdf/2612.38630) |
+| 2026-12-23 | [WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model](https://arxiv.org/abs/2612.38306) | Guangyang Wu, Zhibin Qin, Wenting Luan, et al. | cs.RO, cs.AI | World Model | [abs](https://arxiv.org/abs/2612.38306) / [pdf](https://arxiv.org/pdf/2612.38306) |
+| 2026-12-22 | [Anytime Spatio-Semantic 3D Grounding for Online Navigation](https://arxiv.org/abs/2612.38041) | Andrew Jong, Omar Alama, Junyang Zhang, et al. | cs.RO, cs.CV | 3D Grounding / Memory | [abs](https://arxiv.org/abs/2612.38041) / [pdf](https://arxiv.org/pdf/2612.38041) |
+| 2026-12-22 | [Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan](https://arxiv.org/abs/2612.37969) | Francisco J. Parrado-García, Javier Vales-Alonso | cs.RO, cs.LG, eess.SY | World Model | [abs](https://arxiv.org/abs/2612.37969) / [pdf](https://arxiv.org/pdf/2612.37969) |
+| 2026-12-22 | [PAVE: Prompt-Aligned Video Exploration via Training-Free Inpainting-to-Video World Model](https://arxiv.org/abs/2612.37847) | Cheng Yang, Chen Shi, Li Jiang | cs.CV | World Model | [abs](https://arxiv.org/abs/2612.37847) / [pdf](https://arxiv.org/pdf/2612.37847) |
 | 2026-12-22 | [EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations](https://arxiv.org/abs/2612.37754) | Kyungwon Cho, Byungjun Kim, Shengze Wang, et al. | cs.CV | World Model | [abs](https://arxiv.org/abs/2612.37754) / [pdf](https://arxiv.org/pdf/2612.37754) |
 | 2026-12-22 | [VoxWM: A Self-Evolving Voxel World Model](https://arxiv.org/abs/2612.37697) | Xingjian Tian, Zhehan Tan, Hongyi Chen, et al. | cs.CV, cs.AI, cs.LG | World Model | [abs](https://arxiv.org/abs/2612.37697) / [pdf](https://arxiv.org/pdf/2612.37697) |
 | 2026-12-22 | [Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video](https://arxiv.org/abs/2612.37691) | Hojune Kim, Vishal Subbiah, Kota Kondo, et al. | cs.RO | World Model | [abs](https://arxiv.org/abs/2612.37691) / [pdf](https://arxiv.org/pdf/2612.37691) |

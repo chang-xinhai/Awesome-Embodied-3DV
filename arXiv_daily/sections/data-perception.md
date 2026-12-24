@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-24 · **Papers:** 2166 · **Unique arXiv IDs:** 2166
+**Coverage:** 2025-01-01 to 2026-12-24 · **Papers:** 2172 · **Unique arXiv IDs:** 2172
 
 **Scope:** Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics
 
@@ -12,6 +12,12 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-23 | [BevGAN: Generative Fisheye Cross-View Transformers](https://arxiv.org/abs/2612.39462) | Rania Benaissa, Antonyo Musabini, Rachid Benmokhtar, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.39462) / [pdf](https://arxiv.org/pdf/2612.39462) |
+| 2026-12-23 | [OpenXNav: A Generalist Physical Agent for Any Open-World Navigation](https://arxiv.org/abs/2612.39195) | Han Zheng, Zhe Chen, Yijian Li, et al. | cs.RO | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.39195) / [pdf](https://arxiv.org/pdf/2612.39195) |
+| 2026-12-23 | [EvQuorum: Turning Detector Disagreement into Evidence for Event-Based Temporal Action Detection](https://arxiv.org/abs/2612.38857) | Pablo Seijo García, Lorenzo Vaquero, Berkant Aksoy, et al. | cs.CV | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.38857) / [pdf](https://arxiv.org/pdf/2612.38857) |
+| 2026-12-23 | [DG-BevGAN: Domain-Generalized BEV Image Synthesis via Multi-Task Adversarial Learning](https://arxiv.org/abs/2612.38838) | Rania Benaissa, Antonyo Musabini, Rachid Benmokhtar, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.38838) / [pdf](https://arxiv.org/pdf/2612.38838) |
+| 2026-12-23 | [Outlier Rejection for 3D Imaging Sonar via Isotonic Regression](https://arxiv.org/abs/2612.38246) | Jiayi Su, Haodi Zhu, Jingyu Qian, et al. | cs.RO | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.38246) / [pdf](https://arxiv.org/pdf/2612.38246) |
+| 2026-12-23 | [GRACE: Generalizable Camera-Agnostic Ray Encoding for 3D Reconstruction](https://arxiv.org/abs/2612.38240) | Jaehun Kim, Jungwoon Kang, Jongyoo Kim | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.38240) / [pdf](https://arxiv.org/pdf/2612.38240) |
 | 2026-12-22 | [Shape from Radar: Panoramic Point Splatting for 3D Geometry and Novel Views from Rotating mmWave Radar Apertures](https://arxiv.org/abs/2612.37699) | Adnan Armouti, Rajalakshmi Nandakumar | cs.CV, cs.GR, cs.RO | Transparent / Specular, Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.37699) / [pdf](https://arxiv.org/pdf/2612.37699) |
 | 2026-12-22 | [Invalid Depth Is Not Missing Depth](https://arxiv.org/abs/2612.37311) | Yucheng Xiao, Tinghe Zhang, Haojia Xiang, et al. | cs.CV | Active Imaging | [abs](https://arxiv.org/abs/2612.37311) / [pdf](https://arxiv.org/pdf/2612.37311) |
 | 2026-12-22 | [Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map](https://arxiv.org/abs/2612.36778) | Mihai Pîrvu, Sebastian Mocanu, Marius Leordeanu | cs.CV, cs.RO | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.36778) / [pdf](https://arxiv.org/pdf/2612.36778) |

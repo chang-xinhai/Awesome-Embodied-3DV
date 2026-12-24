@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-24 · **Papers:** 1233 · **Unique arXiv IDs:** 1233
+**Coverage:** 2025-01-01 to 2026-12-24 · **Papers:** 1236 · **Unique arXiv IDs:** 1236
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
 
@@ -12,6 +12,9 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-23 | [Glassmaker: Reconstructing Complex Transparent Objects From Images](https://arxiv.org/abs/2612.39476) | Yue Yin, Dylan Campbell | cs.CV, cs.GR, cs.RO | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.39476) / [pdf](https://arxiv.org/pdf/2612.39476) |
+| 2026-12-23 | [RISE: Reconstructing Interactive 3D Scene from a Single Image](https://arxiv.org/abs/2612.38588) | Xiaocong Zeng, Zehuan Huang, Yiran Qin, et al. | cs.CV, cs.AI | Part / Articulated Asset, Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.38588) / [pdf](https://arxiv.org/pdf/2612.38588) |
+| 2026-12-23 | [ComAgent3D: An Agentic System for Point Cloud Completion in the Wild](https://arxiv.org/abs/2612.38553) | Rui Chen, Zhe Zhu, An Li, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.38553) / [pdf](https://arxiv.org/pdf/2612.38553) |
 | 2026-12-22 | [What Lies Beyond Cross-View Correspondence? A Benchmark for Satellite-Ground Observation Aggregation and Urban Modeling](https://arxiv.org/abs/2612.36947) | Panwang Xia, Qiong Wu, Pufeng Huang, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.36947) / [pdf](https://arxiv.org/pdf/2612.36947) |
 | 2026-12-22 | [HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation](https://arxiv.org/abs/2612.36514) | Yihang Zhang, Shuai Yang, Boyun Zhang, et al. | cs.RO, cs.AI, cs.CV | Part / Articulated Asset | [abs](https://arxiv.org/abs/2612.36514) / [pdf](https://arxiv.org/pdf/2612.36514) |
 | 2026-12-22 | [Make Room for the Text: Self-Evolving Agentic Text-Scene Co-Design for Informative Video Generation](https://arxiv.org/abs/2612.36434) | Zhenbang Du, Yang Jiao, Manan Biyani, et al. | cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2612.36434) / [pdf](https://arxiv.org/pdf/2612.36434) |
