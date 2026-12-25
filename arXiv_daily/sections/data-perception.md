@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-25 · **Papers:** 2172 · **Unique arXiv IDs:** 2172
+**Coverage:** 2025-01-01 to 2026-12-25 · **Papers:** 2179 · **Unique arXiv IDs:** 2179
 
 **Scope:** Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics
 
@@ -12,6 +12,14 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-24 | [AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping](https://arxiv.org/abs/2612.41073) | Lipu Zhou, Yaoyun Kang, Shengkai Sun, et al. | cs.RO | Dense 3D Semantics | [abs](https://arxiv.org/abs/2612.41073) / [pdf](https://arxiv.org/pdf/2612.41073) |
+| 2026-12-24 | [Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery](https://arxiv.org/abs/2612.40864) | Wanyun Li, Zipeng Xu, Shiquan Liu, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.40864) / [pdf](https://arxiv.org/pdf/2612.40864) |
+| 2026-12-24 | [Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction](https://arxiv.org/abs/2612.40857) | Stanley Edward, Alejandro Amat, Albert Mosella-Montoro, et al. | cs.CV, cs.GR | Transparent / Specular | [abs](https://arxiv.org/abs/2612.40857) / [pdf](https://arxiv.org/pdf/2612.40857) |
+| 2026-12-24 | [PanoDPG: Decoupled Pose and Geometry Estimation for High-Resolution Panoramic 3D Reconstruction](https://arxiv.org/abs/2612.40650) | Jing Ou, Zidong Cao, Liaoyuan Fan, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.40650) / [pdf](https://arxiv.org/pdf/2612.40650) |
+| 2026-12-24 | [DeCoRF-Net: Depth Consistency Enhancement and Cross-Modal Residual Fusion for Small Object Detection in UAV Imagery](https://arxiv.org/abs/2612.40617) | Jinqi Bai, Chang Liu, Haimiao Zhang, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.40617) / [pdf](https://arxiv.org/pdf/2612.40617) |
+| 2026-12-24 | [GeoLayerLast: Geometry-Guided Monocular Layer-Last Depth Estimation](https://arxiv.org/abs/2612.40445) | Jianbo Li, Guoqing Si, Yishuai Yang, et al. | cs.CV | Depth / Geometry Prior, Transparent / Specular | [abs](https://arxiv.org/abs/2612.40445) / [pdf](https://arxiv.org/pdf/2612.40445) |
+| 2026-12-24 | [Fetch, Frame, and Focus: Retrieval-Augmented Panoramic-Spotlight Memory for Scalable Vector Graphics Generation](https://arxiv.org/abs/2612.40242) | Qingman Wu, Hanhui Li, Xujie Zhang, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.40242) / [pdf](https://arxiv.org/pdf/2612.40242) |
+| 2026-12-24 | [VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB](https://arxiv.org/abs/2612.40194) | Tianyi Yan, Zijun Wang, Dubing Chen, et al. | cs.RO, cs.CV | Dense 3D Semantics | [abs](https://arxiv.org/abs/2612.40194) / [pdf](https://arxiv.org/pdf/2612.40194) |
 | 2026-12-23 | [BevGAN: Generative Fisheye Cross-View Transformers](https://arxiv.org/abs/2612.39462) | Rania Benaissa, Antonyo Musabini, Rachid Benmokhtar, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.39462) / [pdf](https://arxiv.org/pdf/2612.39462) |
 | 2026-12-23 | [OpenXNav: A Generalist Physical Agent for Any Open-World Navigation](https://arxiv.org/abs/2612.39195) | Han Zheng, Zhe Chen, Yijian Li, et al. | cs.RO | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.39195) / [pdf](https://arxiv.org/pdf/2612.39195) |
 | 2026-12-23 | [EvQuorum: Turning Detector Disagreement into Evidence for Event-Based Temporal Action Detection](https://arxiv.org/abs/2612.38857) | Pablo Seijo García, Lorenzo Vaquero, Berkant Aksoy, et al. | cs.CV | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.38857) / [pdf](https://arxiv.org/pdf/2612.38857) |
@@ -59,7 +67,6 @@
 | 2026-12-16 | [SPECTRA: A Stereo Event Camera Driving Dataset for Multimodal Perception](https://arxiv.org/abs/2612.26043) | Jihed Dachraoui, Anass El Moudni, Elsa Planterose, et al. | cs.CV, cs.RO | Depth / Geometry Prior, Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.26043) / [pdf](https://arxiv.org/pdf/2612.26043) |
 | 2026-12-16 | [Prune to Fuse: Multi-sensor Fusion as a Token Pruning Problem for Vision-Language Models](https://arxiv.org/abs/2612.25768) | Haitian Zhang, Junzhe Zhou, Luxi Li, et al. | cs.CV, cs.CL | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.25768) / [pdf](https://arxiv.org/pdf/2612.25768) |
 | 2026-12-16 | [MITE: Mutual Information Tracking with Event Cameras](https://arxiv.org/abs/2612.25667) | David Dirnfeld, Xiangdong Xie, Erik Learned-Miller | cs.CV, cs.LG | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.25667) / [pdf](https://arxiv.org/pdf/2612.25667) |
-| 2026-12-15 | [MapSplat: Feed-Forward Geometry Beyond Visible Surfaces](https://arxiv.org/abs/2612.25145) | Mehar Khurana, Nikhil Keetha, Khiem Vuong, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.25145) / [pdf](https://arxiv.org/pdf/2612.25145) |
 | 2026-12-15 | [IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing](https://arxiv.org/abs/2612.25016) | Yidong Huang, Subhojyoti Mukherjee, Krishna Kumar Singh, et al. | cs.CV, cs.AI | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.25016) / [pdf](https://arxiv.org/pdf/2612.25016) |
 | 2026-12-15 | [On-the-Fly S3D: Online Open-Vocabulary Semantic 3D Reconstruction from UAV Imagery](https://arxiv.org/abs/2612.24560) | Chunyu Dou, Yifei Yu, Tengfei Wang, et al. | cs.CV | Dense 3D Semantics | [abs](https://arxiv.org/abs/2612.24560) / [pdf](https://arxiv.org/pdf/2612.24560) |
 | 2026-12-15 | [QR Code Relocalization of Mobile Robots in 2D LiDAR Maps Using Depth-Based SVD Plane Normal Estimation](https://arxiv.org/abs/2612.24430) | M. Karnekar, G. Ramkumar | cs.RO | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.24430) / [pdf](https://arxiv.org/pdf/2612.24430) |

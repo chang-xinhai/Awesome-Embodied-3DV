@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-25 · **Papers:** 1236 · **Unique arXiv IDs:** 1236
+**Coverage:** 2025-01-01 to 2026-12-25 · **Papers:** 1239 · **Unique arXiv IDs:** 1239
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
 
@@ -12,6 +12,9 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-24 | [Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation](https://arxiv.org/abs/2612.41358) | Gilhan Park, Tae-Young Kim, SuBeen Lee, et al. | cs.CV | 3D Editing | [abs](https://arxiv.org/abs/2612.41358) / [pdf](https://arxiv.org/pdf/2612.41358) |
+| 2026-12-24 | [Manicraft: Agentic Manipulation of Articulated Objects](https://arxiv.org/abs/2612.41040) | Fernando Julio Cendra, Shangzhe Wu, Gül Varol | cs.CV | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.41040) / [pdf](https://arxiv.org/pdf/2612.41040) |
+| 2026-12-23 | [From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets](https://arxiv.org/abs/2612.39800) | Xinyu Lian, Jian Mao, Wanshui Gan, et al. | cs.CV, cs.GR, cs.RO | Image / Text-to-3D, Part / Articulated Asset, Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.39800) / [pdf](https://arxiv.org/pdf/2612.39800) |
 | 2026-12-23 | [Glassmaker: Reconstructing Complex Transparent Objects From Images](https://arxiv.org/abs/2612.39476) | Yue Yin, Dylan Campbell | cs.CV, cs.GR, cs.RO | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.39476) / [pdf](https://arxiv.org/pdf/2612.39476) |
 | 2026-12-23 | [RISE: Reconstructing Interactive 3D Scene from a Single Image](https://arxiv.org/abs/2612.38588) | Xiaocong Zeng, Zehuan Huang, Yiran Qin, et al. | cs.CV, cs.AI | Part / Articulated Asset, Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.38588) / [pdf](https://arxiv.org/pdf/2612.38588) |
 | 2026-12-23 | [ComAgent3D: An Agentic System for Point Cloud Completion in the Wild](https://arxiv.org/abs/2612.38553) | Rui Chen, Zhe Zhu, An Li, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.38553) / [pdf](https://arxiv.org/pdf/2612.38553) |

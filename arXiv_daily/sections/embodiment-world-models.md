@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-25 · **Papers:** 3391 · **Unique arXiv IDs:** 3391
+**Coverage:** 2025-01-01 to 2026-12-25 · **Papers:** 3408 · **Unique arXiv IDs:** 3408
 
 **Scope:** Persistent 3D scene state, scene graphs, agent grounding, interaction, and sim-to-real
 
@@ -12,6 +12,23 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-24 | [Strongly Language-Centric Causal World Models](https://arxiv.org/abs/2612.41447) | Shengqu Cai, Jiuhai Chen, Zhiyang Xu, et al. | cs.CV, cs.AI | World Model | [abs](https://arxiv.org/abs/2612.41447) / [pdf](https://arxiv.org/pdf/2612.41447) |
+| 2026-12-24 | [AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation](https://arxiv.org/abs/2612.41209) | Haoyin Fan, Yifan Zhang, Xu Yang, et al. | cs.RO, cs.AI, cs.CV | Sim-to-Real | [abs](https://arxiv.org/abs/2612.41209) / [pdf](https://arxiv.org/pdf/2612.41209) |
+| 2026-12-24 | [COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback](https://arxiv.org/abs/2612.41132) | Xing Liu, Jun Wan, Haochen Liu, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.41132) / [pdf](https://arxiv.org/pdf/2612.41132) |
+| 2026-12-24 | [ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents](https://arxiv.org/abs/2612.41074) | Bohao Liao, Boyu Deng, Qipeng Song, et al. | cs.LG | World Model | [abs](https://arxiv.org/abs/2612.41074) / [pdf](https://arxiv.org/pdf/2612.41074) |
+| 2026-12-24 | [PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models](https://arxiv.org/abs/2612.41052) | Lngel Kyo | cs.LG, cs.RO, eess.SY | World Model, Interaction / Affordance | [abs](https://arxiv.org/abs/2612.41052) / [pdf](https://arxiv.org/pdf/2612.41052) |
+| 2026-12-24 | [SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948) | Wenzhi He, Yang Li | cs.RO, cs.CV | World Model | [abs](https://arxiv.org/abs/2612.40948) / [pdf](https://arxiv.org/pdf/2612.40948) |
+| 2026-12-24 | [WorldPACE: Physically Aligned Post-Training for Reliable World Modeling](https://arxiv.org/abs/2612.40834) | Yuquan Xue, Chuanrui Zhang, Zhiliang Zhu, et al. | cs.RO, cs.AI | World Model, Interaction / Affordance | [abs](https://arxiv.org/abs/2612.40834) / [pdf](https://arxiv.org/pdf/2612.40834) |
+| 2026-12-24 | [LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning](https://arxiv.org/abs/2612.40732) | Sihai Liu, Jiangliu Wang | cs.LG, cs.AI | World Model | [abs](https://arxiv.org/abs/2612.40732) / [pdf](https://arxiv.org/pdf/2612.40732) |
+| 2026-12-24 | [LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning](https://arxiv.org/abs/2612.40699) | Jiankun Zhong, Kexu Li, Tianyu Xin, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.40699) / [pdf](https://arxiv.org/pdf/2612.40699) |
+| 2026-12-24 | [Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model](https://arxiv.org/abs/2612.40652) | Jipu Li, Shan Tian, Marco Diana, et al. | cs.CV, cs.RO | World Model | [abs](https://arxiv.org/abs/2612.40652) / [pdf](https://arxiv.org/pdf/2612.40652) |
+| 2026-12-24 | [JASPER: Joint Action-State Prediction with Embedding Regularization](https://arxiv.org/abs/2612.40588) | Akash Karnatak, Abhishek Parmar, Anurag Maurya | cs.RO, cs.LG | World Model | [abs](https://arxiv.org/abs/2612.40588) / [pdf](https://arxiv.org/pdf/2612.40588) |
+| 2026-12-24 | [PNEO: Pairwise Neural Energy Operators for Scalable Collision Dynamics of 3D Deformable Objects](https://arxiv.org/abs/2612.40383) | Yixiong Jing, Ziyang Sun, Qizhen Ying, et al. | cs.GR, cs.LG, cs.RO | World Model, Interaction / Affordance | [abs](https://arxiv.org/abs/2612.40383) / [pdf](https://arxiv.org/pdf/2612.40383) |
+| 2026-12-24 | [VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB](https://arxiv.org/abs/2612.40194) | Tianyi Yan, Zijun Wang, Dubing Chen, et al. | cs.RO, cs.CV | World Model | [abs](https://arxiv.org/abs/2612.40194) / [pdf](https://arxiv.org/pdf/2612.40194) |
+| 2026-12-24 | [UniTWM: Unified Target-Centric World Modeling for Embodied Visual Tracking](https://arxiv.org/abs/2612.40159) | Jianan Zhang, Yitian Chen, Andrew Xu, et al. | cs.CV | World Model | [abs](https://arxiv.org/abs/2612.40159) / [pdf](https://arxiv.org/pdf/2612.40159) |
+| 2026-12-23 | [Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion](https://arxiv.org/abs/2612.40013) | Kai Pei, Jiaqi Shan, Boyu Yang, et al. | cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.40013) / [pdf](https://arxiv.org/pdf/2612.40013) |
+| 2026-12-23 | [SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller](https://arxiv.org/abs/2612.39819) | Jinyi Sun, Zuxing Lu, Yangsong Zhang, et al. | cs.RO | World Model | [abs](https://arxiv.org/abs/2612.39819) / [pdf](https://arxiv.org/pdf/2612.39819) |
+| 2026-12-23 | [From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets](https://arxiv.org/abs/2612.39800) | Xinyu Lian, Jian Mao, Wanshui Gan, et al. | cs.CV, cs.GR, cs.RO | Sim-to-Real | [abs](https://arxiv.org/abs/2612.39800) / [pdf](https://arxiv.org/pdf/2612.39800) |
 | 2026-12-23 | [MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](https://arxiv.org/abs/2612.39768) | Yen-Jen Wang, Shuying Deng, Haozhe Jiang, et al. | cs.RO, cs.AI, eess.SY | World Model | [abs](https://arxiv.org/abs/2612.39768) / [pdf](https://arxiv.org/pdf/2612.39768) |
 | 2026-12-23 | [SolarWM-Lite: Less Is More for Interactive World Models](https://arxiv.org/abs/2612.39765) | Junchao Huang, Shengju Qian, Zixin Zhang, et al. | cs.CV | World Model | [abs](https://arxiv.org/abs/2612.39765) / [pdf](https://arxiv.org/pdf/2612.39765) |
 | 2026-12-23 | [WorldVerse: Any Views To Compose, One World To Traverse](https://arxiv.org/abs/2612.39578) | Yuxue Yang, Chenjie Cao, Yisu Zhang, et al. | cs.CV | World Model | [abs](https://arxiv.org/abs/2612.39578) / [pdf](https://arxiv.org/pdf/2612.39578) |

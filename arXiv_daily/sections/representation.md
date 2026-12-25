@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-25 · **Papers:** 3645 · **Unique arXiv IDs:** 3645
+**Coverage:** 2025-01-01 to 2026-12-25 · **Papers:** 3654 · **Unique arXiv IDs:** 3654
 
 **Scope:** Gaussian, neural-implicit, mesh, point, voxel, and dynamic scene representations
 
@@ -12,6 +12,15 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-24 | [Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation](https://arxiv.org/abs/2612.41358) | Gilhan Park, Tae-Young Kim, SuBeen Lee, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.41358) / [pdf](https://arxiv.org/pdf/2612.41358) |
+| 2026-12-24 | [C$^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2612.41138) | Jiazhen Dong, Lei Liu | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.41138) / [pdf](https://arxiv.org/pdf/2612.41138) |
+| 2026-12-24 | [HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model](https://arxiv.org/abs/2612.41122) | Junxiang Pang, Lipu Zhou | cs.RO | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.41122) / [pdf](https://arxiv.org/pdf/2612.41122) |
+| 2026-12-24 | [SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948) | Wenzhi He, Yang Li | cs.RO, cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.40948) / [pdf](https://arxiv.org/pdf/2612.40948) |
+| 2026-12-24 | [Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery](https://arxiv.org/abs/2612.40864) | Wanyun Li, Zipeng Xu, Shiquan Liu, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.40864) / [pdf](https://arxiv.org/pdf/2612.40864) |
+| 2026-12-24 | [Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction](https://arxiv.org/abs/2612.40857) | Stanley Edward, Alejandro Amat, Albert Mosella-Montoro, et al. | cs.CV, cs.GR | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.40857) / [pdf](https://arxiv.org/pdf/2612.40857) |
+| 2026-12-24 | [Compact and Unified Feed-Forward 4D Gaussian Splatting](https://arxiv.org/abs/2612.40687) | Minseo Lee, Joonhyuk Park, Byeonghyeon Lee, et al. | cs.CV | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.40687) / [pdf](https://arxiv.org/pdf/2612.40687) |
+| 2026-12-24 | [Motion from Doppler: Evaluating and Correcting Vehicle Motion in Dynamic Gaussian Splatting of Driving Scenes](https://arxiv.org/abs/2612.40339) | Jianyu Wang, Junchen Liu, Yinhe Li, et al. | cs.CV | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.40339) / [pdf](https://arxiv.org/pdf/2612.40339) |
+| 2026-12-23 | [SpecGS: Frequency-Spatial Support Coupled Gaussian Splatting for Memory-Efficient Large-Scale Scene Reconstruction](https://arxiv.org/abs/2612.39900) | Changbai Li, Shuo Yang, Huobin Tan, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.39900) / [pdf](https://arxiv.org/pdf/2612.39900) |
 | 2026-12-23 | [WorldVerse: Any Views To Compose, One World To Traverse](https://arxiv.org/abs/2612.39578) | Yuxue Yang, Chenjie Cao, Yisu Zhang, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.39578) / [pdf](https://arxiv.org/pdf/2612.39578) |
 | 2026-12-23 | [EViL: Tomographic Error-Volume-in-the-Loop Densification for 3DGS](https://arxiv.org/abs/2612.39566) | Florian Hahlbohm, Linus Franke, Lukas Radl, et al. | cs.CV, cs.GR | Gaussian Splatting, Radiance Field / NeRF | [abs](https://arxiv.org/abs/2612.39566) / [pdf](https://arxiv.org/pdf/2612.39566) |
 | 2026-12-23 | [S$^3$C-GS: Shadow-Coded Solar Self-Calibration for Relightable Gaussian Splatting of Multi-Time UAV Scenes](https://arxiv.org/abs/2612.39461) | Kang Du, Teng Yan, Chaozheng Guo, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.39461) / [pdf](https://arxiv.org/pdf/2612.39461) |
