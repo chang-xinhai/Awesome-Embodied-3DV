@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-29 · **Papers:** 1239 · **Unique arXiv IDs:** 1239
+**Coverage:** 2025-01-01 to 2026-12-29 · **Papers:** 1243 · **Unique arXiv IDs:** 1243
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
 
@@ -12,6 +12,10 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-28 | [Parts by Boundaries: Native Part-Aware 3D Generation with Seg-Voxel Representation](https://arxiv.org/abs/2612.44617) | Junlin Hao, Jiatong Xia, Xibin Song, et al. | cs.CV | Image / Text-to-3D, Part / Articulated Asset | [abs](https://arxiv.org/abs/2612.44617) / [pdf](https://arxiv.org/pdf/2612.44617) |
+| 2026-12-28 | [SimFoundry: Closed-Loop Simulation Generation with Embodied Program Validation](https://arxiv.org/abs/2612.44077) | Wei Liu, Jiaqi Cheng, Zhaoren Zhou, et al. | cs.RO | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.44077) / [pdf](https://arxiv.org/pdf/2612.44077) |
+| 2026-12-26 | [TACER: Verified 3D Tabletop Scene Generation for Simulation and Interaction](https://arxiv.org/abs/2612.42928) | Ruijie Xu, Huiwen Luo, Zhanghan Xu, et al. | cs.RO | Scene / World Generation | [abs](https://arxiv.org/abs/2612.42928) / [pdf](https://arxiv.org/pdf/2612.42928) |
+| 2026-12-25 | [Structured Voxel Diffusion for 3D Generation](https://arxiv.org/abs/2612.41992) | Yizhao Xu, Hongyuan Zhu, Diedong Feng, et al. | cs.CV, cs.AI | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.41992) / [pdf](https://arxiv.org/pdf/2612.41992) |
 | 2026-12-24 | [Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation](https://arxiv.org/abs/2612.41358) | Gilhan Park, Tae-Young Kim, SuBeen Lee, et al. | cs.CV | 3D Editing | [abs](https://arxiv.org/abs/2612.41358) / [pdf](https://arxiv.org/pdf/2612.41358) |
 | 2026-12-24 | [Manicraft: Agentic Manipulation of Articulated Objects](https://arxiv.org/abs/2612.41040) | Fernando Julio Cendra, Shangzhe Wu, Gül Varol | cs.CV | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.41040) / [pdf](https://arxiv.org/pdf/2612.41040) |
 | 2026-12-23 | [From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets](https://arxiv.org/abs/2612.39800) | Xinyu Lian, Jian Mao, Wanshui Gan, et al. | cs.CV, cs.GR, cs.RO | Image / Text-to-3D, Part / Articulated Asset, Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.39800) / [pdf](https://arxiv.org/pdf/2612.39800) |

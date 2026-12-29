@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-29 · **Papers:** 652 · **Unique arXiv IDs:** 652
+**Coverage:** 2025-01-01 to 2026-12-29 · **Papers:** 658 · **Unique arXiv IDs:** 658
 
 **Scope:** Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV
 
@@ -12,6 +12,11 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-27 | [Human-Scene Graph: Agentic Body-Aware Spatial Reasoning](https://arxiv.org/abs/2612.43410) | Miroslav Purkrabek, Shihao Wu, Xuepeng Shi, et al. | cs.CV, cs.AI | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.43410) / [pdf](https://arxiv.org/pdf/2612.43410) |
+| 2026-12-26 | [LNEM: Lunar Neural Elevation Model](https://arxiv.org/abs/2612.42683) | Suwan Lee, Jo Ryeong Yim, Kibaek Park, et al. | cs.CV, astro-ph.EP, astro-ph.IM | Dataset | [abs](https://arxiv.org/abs/2612.42683) / [pdf](https://arxiv.org/pdf/2612.42683) |
+| 2026-12-26 | [USCILab3D: A Large-scale, Long-term, Semantically Annotated Outdoor Dataset](https://arxiv.org/abs/2612.42499) | Kiran Lekkala, Henghui Bao, Peixu Cai, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.42499) / [pdf](https://arxiv.org/pdf/2612.42499) |
+| 2026-12-25 | [CoMO4D: Temporally Consistent Multi-Object 4D Generation from a Single Monocular Video](https://arxiv.org/abs/2612.41988) | Zhenyong Wei, Wangzheng Cheng, Hao Yang, et al. | cs.CV, cs.AI | Dataset | [abs](https://arxiv.org/abs/2612.41988) / [pdf](https://arxiv.org/pdf/2612.41988) |
+| 2026-12-25 | [WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids](https://arxiv.org/abs/2612.41737) | Lingjun Zhao, Yanwei Du, Andrew Li, et al. | cs.RO | Dataset, Benchmark / Metric | [abs](https://arxiv.org/abs/2612.41737) / [pdf](https://arxiv.org/pdf/2612.41737) |
 | 2026-12-23 | [SelfFence: Training-Free, Self-Calibrated Filtering for Mesh Extraction from Gaussian Splatting](https://arxiv.org/abs/2612.38340) | Yukun Shi, Zhentao Huang, Minglun Gong | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.38340) / [pdf](https://arxiv.org/pdf/2612.38340) |
 | 2026-12-22 | [DyGS-Dataset: A High-Fidelity and Temporal-stable Dynamic 3DGS Dataset](https://arxiv.org/abs/2612.37418) | Xiang Li, Wenhui Song, Chao Wang, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.37418) / [pdf](https://arxiv.org/pdf/2612.37418) |
 | 2026-12-22 | [3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis](https://arxiv.org/abs/2612.37198) | Suhyeon Ha, Woobin Im, Woo Jae Kim, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.37198) / [pdf](https://arxiv.org/pdf/2612.37198) |
@@ -23,6 +28,7 @@
 | 2026-12-18 | [When Frozen Foundation Features Help Geometry: Learning Correspondence with No Extra Inference Cost](https://arxiv.org/abs/2612.30120) | Sebastián Salazar-Colores, Pedro Alfonso Ramírez-Pedraza, E. Ulises Moya-Sánchez, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.30120) / [pdf](https://arxiv.org/pdf/2612.30120) |
 | 2026-12-18 | [RipScape: A Multi-scene Rip Current Dataset with Diverse Environmental Conditions and Scene-invariant Detection](https://arxiv.org/abs/2612.30010) | Shenyang Qian, Mitchell D. Harley, Imran Razzak, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.30010) / [pdf](https://arxiv.org/pdf/2612.30010) |
 | 2026-12-17 | [Agent-Centric Flow Matching and Future-Replacement Credit Assignment for Realistic Traffic Simulation](https://arxiv.org/abs/2612.28604) | Ke Guo, Chen Lv | cs.RO | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.28604) / [pdf](https://arxiv.org/pdf/2612.28604) |
+| 2026-12-16 | [GPR-Urban-VN: A Physics-Validated Dual-Frequency Benchmark for Subsurface Detection and Depth Estimation in Tropical Urban Pavements](https://arxiv.org/abs/2612.43178) | Dinh-Nguyen Tu, Hoang-Thien-Nga Nguyen, Hoai-Trung Dang | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.43178) / [pdf](https://arxiv.org/pdf/2612.43178) |
 | 2026-12-16 | [EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild](https://arxiv.org/abs/2612.26540) | Hairong Qu, Hongyu Ma, Shiqi Zhao, et al. | cs.CV, cs.RO | Dataset, Survey / Taxonomy | [abs](https://arxiv.org/abs/2612.26540) / [pdf](https://arxiv.org/pdf/2612.26540) |
 | 2026-12-16 | [Measure, Don't Memorize: Scale-Equivariant Metric Grounding for 3D Large Language Models](https://arxiv.org/abs/2612.26381) | Zimo Xu, Xiuxi Pan | cs.CV, cs.AI | Dataset, Benchmark / Metric | [abs](https://arxiv.org/abs/2612.26381) / [pdf](https://arxiv.org/pdf/2612.26381) |
 | 2026-12-16 | [Seeing Rooms as Lines: Online Floorplan Reconstruction from Unposed RGB Streams](https://arxiv.org/abs/2612.26163) | Seunghan Paek, Sung Rok Kwon, Juyong Jeong, et al. | cs.CV | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.26163) / [pdf](https://arxiv.org/pdf/2612.26163) |
