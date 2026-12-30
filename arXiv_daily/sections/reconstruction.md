@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-30 · **Papers:** 3731 · **Unique arXiv IDs:** 3731
+**Coverage:** 2025-01-01 to 2026-12-30 · **Papers:** 3740 · **Unique arXiv IDs:** 3740
 
 **Scope:** Object and scene recovery, feed-forward geometry, mapping, SLAM, and dynamic reconstruction
 
@@ -12,6 +12,15 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-29 | [4D Reconstruction of Badminton Rallies from Monocular Video through Impact and Swing Dynamics](https://arxiv.org/abs/2612.47094) | Kaiwen Wang, Chenhao Liu, Wei Hu, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.47094) / [pdf](https://arxiv.org/pdf/2612.47094) |
+| 2026-12-29 | [OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving](https://arxiv.org/abs/2612.46525) | Bohan Li, Hongsi Liu, Shu Han, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.46525) / [pdf](https://arxiv.org/pdf/2612.46525) |
+| 2026-12-29 | [PASAR-3D: Skeleton-Guided Part-Level Reconstruction of Road Furniture from a Single Image](https://arxiv.org/abs/2612.46247) | Xinhao Li, Li Yan, Hong Xie, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.46247) / [pdf](https://arxiv.org/pdf/2612.46247) |
+| 2026-12-29 | [Event-based Optical Flow Using Spatio-temporal Registration](https://arxiv.org/abs/2612.46195) | Zhichao Li, Arren Glover, Lorenzo Natale, et al. | cs.CV | Mapping / SLAM | [abs](https://arxiv.org/abs/2612.46195) / [pdf](https://arxiv.org/pdf/2612.46195) |
+| 2026-12-29 | [Separating Look-Alike Places and Aligning Revisits in Feed-Forward 3D Reconstruction](https://arxiv.org/abs/2612.46116) | Yi Huang, Yao Zhu | cs.CV | Feed-Forward Geometry, Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.46116) / [pdf](https://arxiv.org/pdf/2612.46116) |
+| 2026-12-29 | [OSM-VSLAM: A General OpenStreetMap-Aided Framework for On-Road Stereo Visual SLAM](https://arxiv.org/abs/2612.46086) | Lingtong Zhong, Guoqing Chen | cs.RO, cs.CV | Mapping / SLAM | [abs](https://arxiv.org/abs/2612.46086) / [pdf](https://arxiv.org/pdf/2612.46086) |
+| 2026-12-29 | [HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes](https://arxiv.org/abs/2612.46049) | Zhuowen Yin, Hongwei Wen, Zirui Wu, et al. | cs.RO | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.46049) / [pdf](https://arxiv.org/pdf/2612.46049) |
+| 2026-12-29 | [VDASplat: Feed-Forward Viewpoint-Guided Decoupled Adaptation and Rendering](https://arxiv.org/abs/2612.45778) | Zhijie Zheng, Xinhao Xiang, Jiawei Zhang | cs.CV | Feed-Forward Geometry | [abs](https://arxiv.org/abs/2612.45778) / [pdf](https://arxiv.org/pdf/2612.45778) |
+| 2026-12-29 | [SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing](https://arxiv.org/abs/2612.45777) | Zhenzhong Cao, Chenyang Zhao, Yinuo Song, et al. | cs.CV, cs.RO | Mapping / SLAM | [abs](https://arxiv.org/abs/2612.45777) / [pdf](https://arxiv.org/pdf/2612.45777) |
 | 2026-12-28 | [VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos](https://arxiv.org/abs/2612.45341) | Vinayak Gupta, Dae Yeol Lee, Ashish Tiwari, et al. | cs.CV | Feed-Forward Geometry, Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.45341) / [pdf](https://arxiv.org/pdf/2612.45341) |
 | 2026-12-28 | [T3ssera: Generative Low-Poly Semantic Scene Reconstruction from Images](https://arxiv.org/abs/2612.45052) | Atsuhiro Noguchi, Yiming Liang, Tianhan Xu, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.45052) / [pdf](https://arxiv.org/pdf/2612.45052) |
 | 2026-12-28 | [CRISP-SLAM: Calibration-Free Rotation-Consistent Feed-Forward-Guided Monocular SLAM for Kilometer-Scale Driving](https://arxiv.org/abs/2612.44390) | Guoqing Chen, Lingtong Zhong, Long Zhuang, et al. | cs.RO | Feed-Forward Geometry, Mapping / SLAM | [abs](https://arxiv.org/abs/2612.44390) / [pdf](https://arxiv.org/pdf/2612.44390) |

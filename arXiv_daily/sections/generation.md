@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-30 · **Papers:** 1243 · **Unique arXiv IDs:** 1243
+**Coverage:** 2025-01-01 to 2026-12-30 · **Papers:** 1244 · **Unique arXiv IDs:** 1244
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
 
@@ -12,6 +12,7 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-28 | [Towards Open-World Video World Models: A Benchmark for Scene and Object Consistency and Training-Free 3D Guidance](https://arxiv.org/abs/2612.45474) | Amol Harsh, Jean Lahoud, Rao Muhammad Anwer, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.45474) / [pdf](https://arxiv.org/pdf/2612.45474) |
 | 2026-12-28 | [Parts by Boundaries: Native Part-Aware 3D Generation with Seg-Voxel Representation](https://arxiv.org/abs/2612.44617) | Junlin Hao, Jiatong Xia, Xibin Song, et al. | cs.CV | Image / Text-to-3D, Part / Articulated Asset | [abs](https://arxiv.org/abs/2612.44617) / [pdf](https://arxiv.org/pdf/2612.44617) |
 | 2026-12-28 | [SimFoundry: Closed-Loop Simulation Generation with Embodied Program Validation](https://arxiv.org/abs/2612.44077) | Wei Liu, Jiaqi Cheng, Zhaoren Zhou, et al. | cs.RO | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.44077) / [pdf](https://arxiv.org/pdf/2612.44077) |
 | 2026-12-26 | [TACER: Verified 3D Tabletop Scene Generation for Simulation and Interaction](https://arxiv.org/abs/2612.42928) | Ruijie Xu, Huiwen Luo, Zhanghan Xu, et al. | cs.RO | Scene / World Generation | [abs](https://arxiv.org/abs/2612.42928) / [pdf](https://arxiv.org/pdf/2612.42928) |

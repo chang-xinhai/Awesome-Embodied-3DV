@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-30 · **Papers:** 2189 · **Unique arXiv IDs:** 2189
+**Coverage:** 2025-01-01 to 2026-12-30 · **Papers:** 2196 · **Unique arXiv IDs:** 2196
 
 **Scope:** Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics
 
@@ -12,6 +12,13 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-29 | [Imagine a World with an Evolving Panoramic Memory](https://arxiv.org/abs/2612.47188) | Sibo Wu, Binbin Huang, Shenhan Qian, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.47188) / [pdf](https://arxiv.org/pdf/2612.47188) |
+| 2026-12-29 | [PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State](https://arxiv.org/abs/2612.47118) | Haowen Sun, Yiwei Zhang, Ruian Zeng, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.47118) / [pdf](https://arxiv.org/pdf/2612.47118) |
+| 2026-12-29 | [PwP: Panoramas without Panoramas: Camera-Controlled 360$^\circ$ Video from Any View via Perspective-Only Adaptation](https://arxiv.org/abs/2612.46997) | Louison Lu, Qi Pan, Ting-Hsuan Chen, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.46997) / [pdf](https://arxiv.org/pdf/2612.46997) |
+| 2026-12-29 | [OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving](https://arxiv.org/abs/2612.46525) | Bohan Li, Hongsi Liu, Shu Han, et al. | cs.CV | Dense 3D Semantics | [abs](https://arxiv.org/abs/2612.46525) / [pdf](https://arxiv.org/pdf/2612.46525) |
+| 2026-12-29 | [DCR-360: Geometry-Aware and Transferable Correction for Compressed Omnidirectional Super-Resolution](https://arxiv.org/abs/2612.46459) | Jintong Hu, Zhenyu Hu, Jiayue Liu, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.46459) / [pdf](https://arxiv.org/pdf/2612.46459) |
+| 2026-12-29 | [T-RATS: MPC for Subsurface Robotic Laser Thermal Therapy](https://arxiv.org/abs/2612.46046) | Vincent Y. Wang, Ravi Prakash, Arpit Mishra, et al. | cs.RO | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.46046) / [pdf](https://arxiv.org/pdf/2612.46046) |
+| 2026-12-28 | [Fast Active Reconstruction by Omnidirectional View](https://arxiv.org/abs/2612.45434) | Hao Hu, Boyang Lan, Weibo Yao, et al. | cs.CV, cs.RO | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.45434) / [pdf](https://arxiv.org/pdf/2612.45434) |
 | 2026-12-28 | [VeroDepth: From Feature Fusion to Multi-Scale Belief Verification for Radar-Camera Depth Estimation](https://arxiv.org/abs/2612.45033) | Yanzhang Ren, Tomoaki Ohtsuki | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.45033) / [pdf](https://arxiv.org/pdf/2612.45033) |
 | 2026-12-28 | [Normal-Guided Seeding and Selective Gaussian Mapping for Training-Free Open-Vocabulary 3D Occupancy Prediction](https://arxiv.org/abs/2612.44764) | Shizhang Fanga, Jianming Weia, Qi Zheng | cs.CV | Dense 3D Semantics | [abs](https://arxiv.org/abs/2612.44764) / [pdf](https://arxiv.org/pdf/2612.44764) |
 | 2026-12-28 | [PanoFix: Scaffold-Conditioned Restoration for Poisson-Rendered Panoramas](https://arxiv.org/abs/2612.44574) | Yuntian Wang, Chunyu Lin, Jiyuan Wang, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.44574) / [pdf](https://arxiv.org/pdf/2612.44574) |

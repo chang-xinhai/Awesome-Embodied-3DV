@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-30 · **Papers:** 3677 · **Unique arXiv IDs:** 3677
+**Coverage:** 2025-01-01 to 2026-12-30 · **Papers:** 3680 · **Unique arXiv IDs:** 3680
 
 **Scope:** Gaussian, neural-implicit, mesh, point, voxel, and dynamic scene representations
 
@@ -12,6 +12,9 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-29 | [CRAFT-4D: An Evolution-Aware Benchmark for Rethinking What Makes Point Cloud Video Understanding Truly 4D](https://arxiv.org/abs/2612.45961) | Jingkun Yan, Jiayi Shen, Hongwei Ge, et al. | cs.CV | Dynamic / 4D | [abs](https://arxiv.org/abs/2612.45961) / [pdf](https://arxiv.org/pdf/2612.45961) |
+| 2026-12-29 | [VDASplat: Feed-Forward Viewpoint-Guided Decoupled Adaptation and Rendering](https://arxiv.org/abs/2612.45778) | Zhijie Zheng, Xinhao Xiang, Jiawei Zhang | cs.CV | Radiance Field / NeRF | [abs](https://arxiv.org/abs/2612.45778) / [pdf](https://arxiv.org/pdf/2612.45778) |
+| 2026-12-29 | [SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing](https://arxiv.org/abs/2612.45777) | Zhenzhong Cao, Chenyang Zhao, Yinuo Song, et al. | cs.CV, cs.RO | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.45777) / [pdf](https://arxiv.org/pdf/2612.45777) |
 | 2026-12-28 | [VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos](https://arxiv.org/abs/2612.45341) | Vinayak Gupta, Dae Yeol Lee, Ashish Tiwari, et al. | cs.CV | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.45341) / [pdf](https://arxiv.org/pdf/2612.45341) |
 | 2026-12-28 | [Subsecond Structure from Motion: From Photos to Trained Gaussians in About One Second](https://arxiv.org/abs/2612.45186) | Hao Xuan Zhang, Zhengbo Zou | cs.CV | Gaussian Splatting, Radiance Field / NeRF | [abs](https://arxiv.org/abs/2612.45186) / [pdf](https://arxiv.org/pdf/2612.45186) |
 | 2026-12-28 | [SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds](https://arxiv.org/abs/2612.45159) | Luis Denninger, Dominik Muhle, Daniel Cremers | cs.CV | Gaussian Splatting, Radiance Field / NeRF | [abs](https://arxiv.org/abs/2612.45159) / [pdf](https://arxiv.org/pdf/2612.45159) |

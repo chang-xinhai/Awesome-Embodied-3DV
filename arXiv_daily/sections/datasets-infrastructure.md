@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-30 · **Papers:** 658 · **Unique arXiv IDs:** 658
+**Coverage:** 2025-01-01 to 2026-12-30 · **Papers:** 659 · **Unique arXiv IDs:** 659
 
 **Scope:** Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV
 
@@ -12,6 +12,7 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-29 | [HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes](https://arxiv.org/abs/2612.46049) | Zhuowen Yin, Hongwei Wen, Zirui Wu, et al. | cs.RO | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.46049) / [pdf](https://arxiv.org/pdf/2612.46049) |
 | 2026-12-27 | [Human-Scene Graph: Agentic Body-Aware Spatial Reasoning](https://arxiv.org/abs/2612.43410) | Miroslav Purkrabek, Shihao Wu, Xuepeng Shi, et al. | cs.CV, cs.AI | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.43410) / [pdf](https://arxiv.org/pdf/2612.43410) |
 | 2026-12-26 | [LNEM: Lunar Neural Elevation Model](https://arxiv.org/abs/2612.42683) | Suwan Lee, Jo Ryeong Yim, Kibaek Park, et al. | cs.CV, astro-ph.EP, astro-ph.IM | Dataset | [abs](https://arxiv.org/abs/2612.42683) / [pdf](https://arxiv.org/pdf/2612.42683) |
 | 2026-12-26 | [USCILab3D: A Large-scale, Long-term, Semantically Annotated Outdoor Dataset](https://arxiv.org/abs/2612.42499) | Kiran Lekkala, Henghui Bao, Peixu Cai, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.42499) / [pdf](https://arxiv.org/pdf/2612.42499) |
