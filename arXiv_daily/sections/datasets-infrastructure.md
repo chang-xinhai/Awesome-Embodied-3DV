@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-31 · **Papers:** 659 · **Unique arXiv IDs:** 659
+**Coverage:** 2025-01-01 to 2026-12-31 · **Papers:** 662 · **Unique arXiv IDs:** 662
 
 **Scope:** Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV
 
@@ -12,6 +12,9 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-30 | [Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation](https://arxiv.org/abs/2612.48815) | Chen Gao, Ke Jin, Yuhang Zheng, et al. | cs.RO, cs.CV | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.48815) / [pdf](https://arxiv.org/pdf/2612.48815) |
+| 2026-12-30 | [Physical-Prior-Guided Camera-Sonar Fusion for Underwater Metric Depth Estimation](https://arxiv.org/abs/2612.48226) | Hang Xu, Chen Long, Bing Wang, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.48226) / [pdf](https://arxiv.org/pdf/2612.48226) |
+| 2026-12-30 | [NEBULA: A Spherical Representation for Panoramic Depth Estimation](https://arxiv.org/abs/2612.47882) | Jerome Quenum, David Eigen, Michael Gormish | cs.AI, cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.47882) / [pdf](https://arxiv.org/pdf/2612.47882) |
 | 2026-12-29 | [HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes](https://arxiv.org/abs/2612.46049) | Zhuowen Yin, Hongwei Wen, Zirui Wu, et al. | cs.RO | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.46049) / [pdf](https://arxiv.org/pdf/2612.46049) |
 | 2026-12-27 | [Human-Scene Graph: Agentic Body-Aware Spatial Reasoning](https://arxiv.org/abs/2612.43410) | Miroslav Purkrabek, Shihao Wu, Xuepeng Shi, et al. | cs.CV, cs.AI | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.43410) / [pdf](https://arxiv.org/pdf/2612.43410) |
 | 2026-12-26 | [LNEM: Lunar Neural Elevation Model](https://arxiv.org/abs/2612.42683) | Suwan Lee, Jo Ryeong Yim, Kibaek Park, et al. | cs.CV, astro-ph.EP, astro-ph.IM | Dataset | [abs](https://arxiv.org/abs/2612.42683) / [pdf](https://arxiv.org/pdf/2612.42683) |

@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-31 · **Papers:** 3740 · **Unique arXiv IDs:** 3740
+**Coverage:** 2025-01-01 to 2026-12-31 · **Papers:** 3755 · **Unique arXiv IDs:** 3755
 
 **Scope:** Object and scene recovery, feed-forward geometry, mapping, SLAM, and dynamic reconstruction
 
@@ -12,6 +12,21 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-30 | [A Unified 3D Generation Model for the Agent Era](https://arxiv.org/abs/2612.49085) | Jianfeng Xiang, Sicheng Xu, Ruicheng Wang, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.49085) / [pdf](https://arxiv.org/pdf/2612.49085) |
+| 2026-12-30 | [CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction](https://arxiv.org/abs/2612.48844) | Fance Wei, Yanan He, Zhetong Yan, et al. | cs.CV | Feed-Forward Geometry, Multi-View Geometry | [abs](https://arxiv.org/abs/2612.48844) / [pdf](https://arxiv.org/pdf/2612.48844) |
+| 2026-12-30 | [Lightning-GS: Geometry-Guided LiDAR-Camera 3D Gaussian Splatting for Novel View Synthesis](https://arxiv.org/abs/2612.48734) | Yang Liu, Ran Yang, Liuzhao Li, et al. | cs.RO | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.48734) / [pdf](https://arxiv.org/pdf/2612.48734) |
+| 2026-12-30 | [VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code](https://arxiv.org/abs/2612.48731) | Hongcheng Gao, Zelin Zheng, Alex Zhou, et al. | cs.RO | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.48731) / [pdf](https://arxiv.org/pdf/2612.48731) |
+| 2026-12-30 | [Hiding in Plain Sight: Test-Time Invisible Watermark Attack in Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2612.48688) | Yang Chen, Yi Yu, Jiaming He, et al. | cs.CV | Feed-Forward Geometry | [abs](https://arxiv.org/abs/2612.48688) / [pdf](https://arxiv.org/pdf/2612.48688) |
+| 2026-12-30 | [ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction](https://arxiv.org/abs/2612.48539) | Yingbo Xiao, Zhenyu Li, Bin Hu, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.48539) / [pdf](https://arxiv.org/pdf/2612.48539) |
+| 2026-12-30 | [VGGSaT: Learning Pose and Geometry in Orbit](https://arxiv.org/abs/2612.48477) | Yongzhao Sun, Yinji Ge, Guixu Zheng, et al. | cs.CV | Feed-Forward Geometry, Object / Scene Reconstruction, Multi-View Geometry | [abs](https://arxiv.org/abs/2612.48477) / [pdf](https://arxiv.org/pdf/2612.48477) |
+| 2026-12-30 | [AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI](https://arxiv.org/abs/2612.48312) | Rongkang Chen, Yuchen Kang, Lei Yi | cs.RO, cs.AI, cs.CV | Multi-View Geometry | [abs](https://arxiv.org/abs/2612.48312) / [pdf](https://arxiv.org/pdf/2612.48312) |
+| 2026-12-30 | [Roadside-Aided Drift Correction for Streaming Visual Reconstruction](https://arxiv.org/abs/2612.48154) | Feng Huang, Qijun Qin, Wei Hu, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.48154) / [pdf](https://arxiv.org/pdf/2612.48154) |
+| 2026-12-30 | [PHOIR: Point-Based Hand-Object Interaction Reconstruction in World Space from Egocentric Videos](https://arxiv.org/abs/2612.48124) | Jiahe Zhu, Boyao Zhou, Shunyuan Zheng, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.48124) / [pdf](https://arxiv.org/pdf/2612.48124) |
+| 2026-12-30 | [Game as Environment: Advancing Spatial Reasoning in VLMs with a 3D Open-World Game](https://arxiv.org/abs/2612.47971) | Zecong Tang, Qing Zong, Junhao Shen, et al. | cs.CV | Multi-View Geometry | [abs](https://arxiv.org/abs/2612.47971) / [pdf](https://arxiv.org/pdf/2612.47971) |
+| 2026-12-30 | [Seeing Is Not Believing: Object Permanence for Online Zero-Shot 3D Segmentation in a Changing World](https://arxiv.org/abs/2612.47963) | Yuanyang Zhang, Li Yao, Xinchao Wang | cs.CV | Mapping / SLAM | [abs](https://arxiv.org/abs/2612.47963) / [pdf](https://arxiv.org/pdf/2612.47963) |
+| 2026-12-30 | [Raster-Free View Synthesis with Point-Anchored Geometric Embeddings](https://arxiv.org/abs/2612.47825) | Daeyeon Kim, Jinhyeok Kim, Sunghyun Cho | cs.CV | Feed-Forward Geometry | [abs](https://arxiv.org/abs/2612.47825) / [pdf](https://arxiv.org/pdf/2612.47825) |
+| 2026-12-30 | [MoSt-GS: Physics-Based Monocular Reconstruction of Motion and Internal Stress with Gaussian Splatting](https://arxiv.org/abs/2612.47768) | Chao He, Bruce X. B. Yu, YuHao Guo, et al. | cs.CV | Dynamic Reconstruction, Multi-View Geometry | [abs](https://arxiv.org/abs/2612.47768) / [pdf](https://arxiv.org/pdf/2612.47768) |
+| 2026-12-30 | [Scale3DVG: Progressive Cross-Scale Visual-Language Alignment for Zero-Shot 3D Visual Grounding](https://arxiv.org/abs/2612.47580) | Xuyang Xiang, Ruizhe Zhang, Meng Yang, et al. | cs.CV | Multi-View Geometry | [abs](https://arxiv.org/abs/2612.47580) / [pdf](https://arxiv.org/pdf/2612.47580) |
 | 2026-12-29 | [4D Reconstruction of Badminton Rallies from Monocular Video through Impact and Swing Dynamics](https://arxiv.org/abs/2612.47094) | Kaiwen Wang, Chenhao Liu, Wei Hu, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.47094) / [pdf](https://arxiv.org/pdf/2612.47094) |
 | 2026-12-29 | [OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving](https://arxiv.org/abs/2612.46525) | Bohan Li, Hongsi Liu, Shu Han, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.46525) / [pdf](https://arxiv.org/pdf/2612.46525) |
 | 2026-12-29 | [PASAR-3D: Skeleton-Guided Part-Level Reconstruction of Road Furniture from a Single Image](https://arxiv.org/abs/2612.46247) | Xinhao Li, Li Yan, Hong Xie, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.46247) / [pdf](https://arxiv.org/pdf/2612.46247) |

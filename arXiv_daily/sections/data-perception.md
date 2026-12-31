@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-31 · **Papers:** 2196 · **Unique arXiv IDs:** 2196
+**Coverage:** 2025-01-01 to 2026-12-31 · **Papers:** 2205 · **Unique arXiv IDs:** 2205
 
 **Scope:** Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics
 
@@ -12,6 +12,15 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-30 | [VGGSaT: Learning Pose and Geometry in Orbit](https://arxiv.org/abs/2612.48477) | Yongzhao Sun, Yinji Ge, Guixu Zheng, et al. | cs.CV | Transparent / Specular | [abs](https://arxiv.org/abs/2612.48477) / [pdf](https://arxiv.org/pdf/2612.48477) |
+| 2026-12-30 | [Physical-Prior-Guided Camera-Sonar Fusion for Underwater Metric Depth Estimation](https://arxiv.org/abs/2612.48226) | Hang Xu, Chen Long, Bing Wang, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.48226) / [pdf](https://arxiv.org/pdf/2612.48226) |
+| 2026-12-30 | [When RGB goes blind: Robust Depth Estimation via Event-LiDAR Fusion](https://arxiv.org/abs/2612.47901) | Wenhua Ding, Chi Liu, Shihan Peng, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.47901) / [pdf](https://arxiv.org/pdf/2612.47901) |
+| 2026-12-30 | [NEBULA: A Spherical Representation for Panoramic Depth Estimation](https://arxiv.org/abs/2612.47882) | Jerome Quenum, David Eigen, Michael Gormish | cs.AI, cs.CV | Depth / Geometry Prior, Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.47882) / [pdf](https://arxiv.org/pdf/2612.47882) |
+| 2026-12-30 | [AppiaDet: A Deployable Drivable Area Detection Network with Interpretable Geometric Feature Transformation and Infusion](https://arxiv.org/abs/2612.47790) | Yu Ma, Yi Feng, Zuyi Xiong, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.47790) / [pdf](https://arxiv.org/pdf/2612.47790) |
+| 2026-12-30 | [Scale3DVG: Progressive Cross-Scale Visual-Language Alignment for Zero-Shot 3D Visual Grounding](https://arxiv.org/abs/2612.47580) | Xuyang Xiang, Ruizhe Zhang, Meng Yang, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.47580) / [pdf](https://arxiv.org/pdf/2612.47580) |
+| 2026-12-30 | [Feature Transfer Between Glass Reflection Removal and Specular Highlight Removal With and Without Polarization](https://arxiv.org/abs/2612.47529) | Naoto Nishida | cs.CV | Transparent / Specular, Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.47529) / [pdf](https://arxiv.org/pdf/2612.47529) |
+| 2026-12-29 | [EvSpeech: Learning to Reconstruct Speech with an Event Camera](https://arxiv.org/abs/2612.47419) | Yianni Karabatis, Levi Burner, Eadom Dessalene, et al. | cs.CV, cs.SD | Non-RGB Sensing | [abs](https://arxiv.org/abs/2612.47419) / [pdf](https://arxiv.org/pdf/2612.47419) |
+| 2026-12-29 | [FATE: Finetuning Vision Foundation Models to Unleash the Unified Test-Time Learning Ability](https://arxiv.org/abs/2612.47253) | Deyu Chen, Guohao Chen, Shuaicheng Niu, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.47253) / [pdf](https://arxiv.org/pdf/2612.47253) |
 | 2026-12-29 | [Imagine a World with an Evolving Panoramic Memory](https://arxiv.org/abs/2612.47188) | Sibo Wu, Binbin Huang, Shenhan Qian, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.47188) / [pdf](https://arxiv.org/pdf/2612.47188) |
 | 2026-12-29 | [PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State](https://arxiv.org/abs/2612.47118) | Haowen Sun, Yiwei Zhang, Ruian Zeng, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.47118) / [pdf](https://arxiv.org/pdf/2612.47118) |
 | 2026-12-29 | [PwP: Panoramas without Panoramas: Camera-Controlled 360$^\circ$ Video from Any View via Perspective-Only Adaptation](https://arxiv.org/abs/2612.46997) | Louison Lu, Qi Pan, Ting-Hsuan Chen, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.46997) / [pdf](https://arxiv.org/pdf/2612.46997) |

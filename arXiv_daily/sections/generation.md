@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2026-12-31 · **Papers:** 1244 · **Unique arXiv IDs:** 1244
+**Coverage:** 2025-01-01 to 2026-12-31 · **Papers:** 1247 · **Unique arXiv IDs:** 1247
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
 
@@ -12,6 +12,9 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-30 | [A Unified 3D Generation Model for the Agent Era](https://arxiv.org/abs/2612.49085) | Jianfeng Xiang, Sicheng Xu, Ruicheng Wang, et al. | cs.CV | Image / Text-to-3D, Scene / World Generation | [abs](https://arxiv.org/abs/2612.49085) / [pdf](https://arxiv.org/pdf/2612.49085) |
+| 2026-12-30 | [City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction](https://arxiv.org/abs/2612.48892) | Sourav Ghosh, Sayan Paul, Soumyadip Maity, et al. | cs.CV, cs.AI, cs.GR | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.48892) / [pdf](https://arxiv.org/pdf/2612.48892) |
+| 2026-12-30 | [Rethinking 4D Occupancy Forecasting as Structured Scene Evolution](https://arxiv.org/abs/2612.47956) | Guangfa Wang, Zhiqiang Yan, Wenxuan Fang, et al. | cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2612.47956) / [pdf](https://arxiv.org/pdf/2612.47956) |
 | 2026-12-28 | [Towards Open-World Video World Models: A Benchmark for Scene and Object Consistency and Training-Free 3D Guidance](https://arxiv.org/abs/2612.45474) | Amol Harsh, Jean Lahoud, Rao Muhammad Anwer, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.45474) / [pdf](https://arxiv.org/pdf/2612.45474) |
 | 2026-12-28 | [Parts by Boundaries: Native Part-Aware 3D Generation with Seg-Voxel Representation](https://arxiv.org/abs/2612.44617) | Junlin Hao, Jiatong Xia, Xibin Song, et al. | cs.CV | Image / Text-to-3D, Part / Articulated Asset | [abs](https://arxiv.org/abs/2612.44617) / [pdf](https://arxiv.org/pdf/2612.44617) |
 | 2026-12-28 | [SimFoundry: Closed-Loop Simulation Generation with Embodied Program Validation](https://arxiv.org/abs/2612.44077) | Wei Liu, Jiaqi Cheng, Zhaoren Zhou, et al. | cs.RO | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.44077) / [pdf](https://arxiv.org/pdf/2612.44077) |
