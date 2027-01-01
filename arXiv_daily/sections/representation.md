@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2027-01-01 · **Papers:** 3696 · **Unique arXiv IDs:** 3696
+**Coverage:** 2025-01-01 to 2027-01-01 · **Papers:** 3701 · **Unique arXiv IDs:** 3701
 
 **Scope:** Gaussian, neural-implicit, mesh, point, voxel, and dynamic scene representations
 
@@ -12,6 +12,10 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-31 | [WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene](https://arxiv.org/abs/2612.51197) | Jiahua Dong, Shuai Tang, Yu-Xiong Wang | cs.CV | Radiance Field / NeRF | [abs](https://arxiv.org/abs/2612.51197) / [pdf](https://arxiv.org/pdf/2612.51197) |
+| 2026-12-31 | [CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting](https://arxiv.org/abs/2612.51075) | Cosmin Bararu | cs.GR, cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.51075) / [pdf](https://arxiv.org/pdf/2612.51075) |
+| 2026-12-31 | [PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting](https://arxiv.org/abs/2612.51054) | Cosmin Bararu | cs.GR, cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.51054) / [pdf](https://arxiv.org/pdf/2612.51054) |
+| 2026-12-31 | [Online-Instant2DGS: Persistent, Oriented, and Transactional 2D Gaussian Splatting for High-Speed Online Surface Mapping](https://arxiv.org/abs/2612.49609) | Junlin Dai | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.49609) / [pdf](https://arxiv.org/pdf/2612.49609) |
 | 2026-12-30 | [Weight-Space 3D Object Localization on Real-World NeRFs](https://arxiv.org/abs/2612.49149) | Azeez Abdikarim, Simon Matern, Olaf Hellwich | cs.CV, cs.LG | Radiance Field / NeRF | [abs](https://arxiv.org/abs/2612.49149) / [pdf](https://arxiv.org/pdf/2612.49149) |
 | 2026-12-30 | [Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks](https://arxiv.org/abs/2612.49141) | Jhojan Asdrubal Orozco Mompotes, Andres Felipe Muñoz Prado, Daniela Andrea Diaz Medina, et al. | cs.AI, cs.CV, cs.NI | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.49141) / [pdf](https://arxiv.org/pdf/2612.49141) |
 | 2026-12-30 | [CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction](https://arxiv.org/abs/2612.48844) | Fance Wei, Yanan He, Zhetong Yan, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.48844) / [pdf](https://arxiv.org/pdf/2612.48844) |
@@ -38,6 +42,7 @@
 | 2026-12-28 | [PanoFix: Scaffold-Conditioned Restoration for Poisson-Rendered Panoramas](https://arxiv.org/abs/2612.44574) | Yuntian Wang, Chunyu Lin, Jiyuan Wang, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.44574) / [pdf](https://arxiv.org/pdf/2612.44574) |
 | 2026-12-28 | [TAC-4DGS: Trajectory-Aware Compression for Rate-Distortion Optimized 4D Gaussian Splatting](https://arxiv.org/abs/2612.44502) | Stefan Schulz, Fernando Edelstein, Hannah Dröge, et al. | cs.CV | Gaussian Splatting, Dynamic / 4D | [abs](https://arxiv.org/abs/2612.44502) / [pdf](https://arxiv.org/pdf/2612.44502) |
 | 2026-12-28 | [Structure over Appearance: Label-Efficient Pretraining for Neural Radiance Fields](https://arxiv.org/abs/2612.44466) | Kohsuke Ide, Ryousuke Yamada, Yue Qiu, et al. | cs.CV, cs.LG | Radiance Field / NeRF | [abs](https://arxiv.org/abs/2612.44466) / [pdf](https://arxiv.org/pdf/2612.44466) |
+| 2026-12-28 | [OTSR: Efficient Gaussian Image Initialization and Upscaling with Optimal Transport and Signed Distance Field](https://arxiv.org/abs/2612.44289) | Hao Wang, Ashish Bastola, Xin Li, et al. | cs.CV, cs.GR | Neural Implicit / SDF | [abs](https://arxiv.org/abs/2612.44289) / [pdf](https://arxiv.org/pdf/2612.44289) |
 | 2026-12-27 | [Layer-Based Gaussian Splatting with 3D Error Guidance for Sparse-View CT Reconstruction](https://arxiv.org/abs/2612.44019) | Artem Merinov, Xia Li, Alessandro Torcinovich, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.44019) / [pdf](https://arxiv.org/pdf/2612.44019) |
 | 2026-12-27 | [PanoGS-SLAM: Globally Consistent 3D Gaussian SLAM for Panoramic Streams](https://arxiv.org/abs/2612.43588) | Boyang Lan, Wenhao Zhang, Lai Jiang, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.43588) / [pdf](https://arxiv.org/pdf/2612.43588) |
 | 2026-12-26 | [OrthoSpin-GS: Non-Coaxial Event-RGB 3D Reconstruction and Conditional Color Recovery under Fast Rotation](https://arxiv.org/abs/2612.42952) | Shizheng Zhou, Zixun Gao, Qingyin Wang, et al. | cs.CV | Gaussian Splatting | [abs](https://arxiv.org/abs/2612.42952) / [pdf](https://arxiv.org/pdf/2612.42952) |

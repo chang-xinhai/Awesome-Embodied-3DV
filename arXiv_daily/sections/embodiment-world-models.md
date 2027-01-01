@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2027-01-01 · **Papers:** 3478 · **Unique arXiv IDs:** 3478
+**Coverage:** 2025-01-01 to 2027-01-01 · **Papers:** 3485 · **Unique arXiv IDs:** 3485
 
 **Scope:** Persistent 3D scene state, scene graphs, agent grounding, interaction, and sim-to-real
 
@@ -12,6 +12,13 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-31 | [FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins](https://arxiv.org/abs/2612.51199) | Gyeongrak Choe, Yeonsoo Park, Jeonghwa Heo, et al. | cs.CV | Sim-to-Real | [abs](https://arxiv.org/abs/2612.51199) / [pdf](https://arxiv.org/pdf/2612.51199) |
+| 2026-12-31 | [WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene](https://arxiv.org/abs/2612.51197) | Jiahua Dong, Shuai Tang, Yu-Xiong Wang | cs.CV | World Model | [abs](https://arxiv.org/abs/2612.51197) / [pdf](https://arxiv.org/pdf/2612.51197) |
+| 2026-12-31 | [LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models](https://arxiv.org/abs/2612.51122) | Ciem Cornelissen, Sam Leroux, Pieter Simoens | cs.CV, cs.AI, cs.LG | World Model | [abs](https://arxiv.org/abs/2612.51122) / [pdf](https://arxiv.org/pdf/2612.51122) |
+| 2026-12-31 | [Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms](https://arxiv.org/abs/2612.51061) | Lunjun Zhang, Jimmy Ba | cs.AI | World Model, Sim-to-Real | [abs](https://arxiv.org/abs/2612.51061) / [pdf](https://arxiv.org/pdf/2612.51061) |
+| 2026-12-31 | [PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies](https://arxiv.org/abs/2612.50734) | Yuhao Wei, Ze Xu, Delin Ouyang, et al. | cs.RO | World Model | [abs](https://arxiv.org/abs/2612.50734) / [pdf](https://arxiv.org/pdf/2612.50734) |
+| 2026-12-31 | [CounterGround3D: Probing and Improving 3D LMM Grounding with a Counterfactual Intervention Benchmark](https://arxiv.org/abs/2612.50188) | Quan Liu, Weihao Xuan, Junjue Wang, et al. | cs.CV, cs.LG | 3D Grounding / Memory | [abs](https://arxiv.org/abs/2612.50188) / [pdf](https://arxiv.org/pdf/2612.50188) |
+| 2026-12-30 | [OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control](https://arxiv.org/abs/2612.49308) | Zuojin Tang, Yunchuan Peng, Jingzhou You, et al. | cs.RO, cs.AI | World Model | [abs](https://arxiv.org/abs/2612.49308) / [pdf](https://arxiv.org/pdf/2612.49308) |
 | 2026-12-30 | [COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy](https://arxiv.org/abs/2612.48739) | Stefano Ferraro, Akihiro Nakano, Tal Daniel, et al. | cs.AI | World Model | [abs](https://arxiv.org/abs/2612.48739) / [pdf](https://arxiv.org/pdf/2612.48739) |
 | 2026-12-30 | [Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed](https://arxiv.org/abs/2612.48619) | Shubh Garg, Divyansh Pandey, Kapil Wanaskar, et al. | cs.RO, cs.CV, cs.LG | World Model | [abs](https://arxiv.org/abs/2612.48619) / [pdf](https://arxiv.org/pdf/2612.48619) |
 | 2026-12-30 | [S$^2$-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models](https://arxiv.org/abs/2612.48468) | Zeqiang Zhang, Zhao Yang, Julian Zeitler, et al. | cs.CV, cs.LG | World Model | [abs](https://arxiv.org/abs/2612.48468) / [pdf](https://arxiv.org/pdf/2612.48468) |
@@ -30,7 +37,7 @@
 | 2026-12-29 | [Outcome Testing and Grounding for Action-Conditioned Video World Models](https://arxiv.org/abs/2612.47408) | Sajib Acharjee Dip, Rakibul Hasan Rafi, Adrika Zafor, et al. | cs.CV, cs.LG, cs.RO | World Model | [abs](https://arxiv.org/abs/2612.47408) / [pdf](https://arxiv.org/pdf/2612.47408) |
 | 2026-12-29 | [Photorealism Is Overrated: Cheap 2.5D Synthesis Matches Path-Traced Rendering for SKU Recognition from Thumbnails](https://arxiv.org/abs/2612.47361) | Balakumaran Nandagopal | cs.CV | Sim-to-Real | [abs](https://arxiv.org/abs/2612.47361) / [pdf](https://arxiv.org/pdf/2612.47361) |
 | 2026-12-29 | [WorldBind: Surfel-Anchored Memory for Persistent World Generation](https://arxiv.org/abs/2612.47186) | Zijie Wu, Wenbo Hu, Wangbo Yu, et al. | cs.CV | World Model | [abs](https://arxiv.org/abs/2612.47186) / [pdf](https://arxiv.org/pdf/2612.47186) |
-| 2026-12-29 | [MixWorld: Sim-and-Real Co-Training for Robotic World Models](https://arxiv.org/abs/2612.47093) | Lei Huang, Abhay Deshpande, Samuel M. Batema, et al. | cs.RO | World Model | [abs](https://arxiv.org/abs/2612.47093) / [pdf](https://arxiv.org/pdf/2612.47093) |
+| 2026-12-29 | [MixWorld: Sim-and-Real Co-Training for Robotic World Models](https://arxiv.org/abs/2612.47093) | Lei Huang, Abhay Deshpande, Samuel M. Bateman, et al. | cs.RO | World Model | [abs](https://arxiv.org/abs/2612.47093) / [pdf](https://arxiv.org/pdf/2612.47093) |
 | 2026-12-29 | [Neural Network Programming Across Architectures and Modalities](https://arxiv.org/abs/2612.46933) | Mohan Liu | cs.LG, cs.AI, cs.RO | World Model | [abs](https://arxiv.org/abs/2612.46933) / [pdf](https://arxiv.org/pdf/2612.46933) |
 | 2026-12-29 | [Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling](https://arxiv.org/abs/2612.46670) | Jiayuan Zhang, Zhangcheng Wang, Kaiquan Chen, et al. | cs.AI, cs.CL | World Model | [abs](https://arxiv.org/abs/2612.46670) / [pdf](https://arxiv.org/pdf/2612.46670) |
 | 2026-12-29 | [OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving](https://arxiv.org/abs/2612.46525) | Bohan Li, Hongsi Liu, Shu Han, et al. | cs.CV | World Model | [abs](https://arxiv.org/abs/2612.46525) / [pdf](https://arxiv.org/pdf/2612.46525) |

@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2027-01-01 · **Papers:** 3755 · **Unique arXiv IDs:** 3755
+**Coverage:** 2025-01-01 to 2027-01-01 · **Papers:** 3767 · **Unique arXiv IDs:** 3767
 
 **Scope:** Object and scene recovery, feed-forward geometry, mapping, SLAM, and dynamic reconstruction
 
@@ -12,6 +12,18 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-31 | [WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene](https://arxiv.org/abs/2612.51197) | Jiahua Dong, Shuai Tang, Yu-Xiong Wang | cs.CV | Feed-Forward Geometry | [abs](https://arxiv.org/abs/2612.51197) / [pdf](https://arxiv.org/pdf/2612.51197) |
+| 2026-12-31 | [I-Init: IMU-Only Initialization for Learning Inertial Odometry](https://arxiv.org/abs/2612.51123) | Weison Huang, Xiang Fei, Junyi Geng, et al. | cs.RO | Mapping / SLAM | [abs](https://arxiv.org/abs/2612.51123) / [pdf](https://arxiv.org/pdf/2612.51123) |
+| 2026-12-31 | [Revisiting spherical SIFT](https://arxiv.org/abs/2612.50864) | Kei Ishikawa | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.50864) / [pdf](https://arxiv.org/pdf/2612.50864) |
+| 2026-12-31 | [Where to Focus Matters: Cubic Unfolding Interaction for Efficient Semi-Dense Feature Matching](https://arxiv.org/abs/2612.50547) | Leyang Wang, Kezhi Wang, Hao Zhao, et al. | cs.CV, cs.LG | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.50547) / [pdf](https://arxiv.org/pdf/2612.50547) |
+| 2026-12-31 | [TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion](https://arxiv.org/abs/2612.50274) | Jinjian Zhao, Jiahao Chang, Yushuang Wu, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.50274) / [pdf](https://arxiv.org/pdf/2612.50274) |
+| 2026-12-31 | [When Perspective Becomes Control: Verifying Role-Conditioned Image Generation](https://arxiv.org/abs/2612.50114) | Hyunsuk Chung, Soyeon Caren Han, Kyungreem Han, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.50114) / [pdf](https://arxiv.org/pdf/2612.50114) |
+| 2026-12-31 | [Heterogeneous Multi-Robot Air-Ground Collaborative SLAM](https://arxiv.org/abs/2612.50084) | Haichuan Li | cs.RO | Mapping / SLAM | [abs](https://arxiv.org/abs/2612.50084) / [pdf](https://arxiv.org/pdf/2612.50084) |
+| 2026-12-31 | [STGSD: Street Gaussians with DIFIX for High-Quality Novel View Synthesis](https://arxiv.org/abs/2612.50024) | Wenhao Chen, Shenxin Wu, Feipeng Zhang, et al. | cs.CV | Object / Scene Reconstruction, Dynamic Reconstruction | [abs](https://arxiv.org/abs/2612.50024) / [pdf](https://arxiv.org/pdf/2612.50024) |
+| 2026-12-31 | [Adaptive Scene Change-Based Loop Closure Detection via a Pyramid- and Heap-Based Dual-Codebook](https://arxiv.org/abs/2612.49991) | Kuo-Liang Chung, Li-Hsun Huang | cs.CV, cs.RO | Mapping / SLAM | [abs](https://arxiv.org/abs/2612.49991) / [pdf](https://arxiv.org/pdf/2612.49991) |
+| 2026-12-31 | [ConsCa: Context-Aware Scale Estimation for Long-Horizon Monocular 3D Reconstruction](https://arxiv.org/abs/2612.49943) | Xiaohan Lu, Haocheng Tang, Jiaqi Zhang, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.49943) / [pdf](https://arxiv.org/pdf/2612.49943) |
+| 2026-12-31 | [Online-Instant2DGS: Persistent, Oriented, and Transactional 2D Gaussian Splatting for High-Speed Online Surface Mapping](https://arxiv.org/abs/2612.49609) | Junlin Dai | cs.CV | Mapping / SLAM | [abs](https://arxiv.org/abs/2612.49609) / [pdf](https://arxiv.org/pdf/2612.49609) |
+| 2026-12-30 | [Monotone Camera Response Calibration for HDR 3D Reconstruction](https://arxiv.org/abs/2612.49401) | Kaixuan Zhang, Minxian Li, Mingwu Ren, et al. | cs.CV | Object / Scene Reconstruction, Dynamic Reconstruction | [abs](https://arxiv.org/abs/2612.49401) / [pdf](https://arxiv.org/pdf/2612.49401) |
 | 2026-12-30 | [A Unified 3D Generation Model for the Agent Era](https://arxiv.org/abs/2612.49085) | Jianfeng Xiang, Sicheng Xu, Ruicheng Wang, et al. | cs.CV | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.49085) / [pdf](https://arxiv.org/pdf/2612.49085) |
 | 2026-12-30 | [CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction](https://arxiv.org/abs/2612.48844) | Fance Wei, Yanan He, Zhetong Yan, et al. | cs.CV | Feed-Forward Geometry, Multi-View Geometry | [abs](https://arxiv.org/abs/2612.48844) / [pdf](https://arxiv.org/pdf/2612.48844) |
 | 2026-12-30 | [Lightning-GS: Geometry-Guided LiDAR-Camera 3D Gaussian Splatting for Novel View Synthesis](https://arxiv.org/abs/2612.48734) | Yang Liu, Ran Yang, Liuzhao Li, et al. | cs.RO | Object / Scene Reconstruction | [abs](https://arxiv.org/abs/2612.48734) / [pdf](https://arxiv.org/pdf/2612.48734) |

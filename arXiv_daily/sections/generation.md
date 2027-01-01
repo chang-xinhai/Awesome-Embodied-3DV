@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2027-01-01 · **Papers:** 1247 · **Unique arXiv IDs:** 1247
+**Coverage:** 2025-01-01 to 2027-01-01 · **Papers:** 1253 · **Unique arXiv IDs:** 1253
 
 **Scope:** Objects, parts, articulated assets, scenes, editing, and simulation-ready generation
 
@@ -12,6 +12,12 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-31 | [FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins](https://arxiv.org/abs/2612.51199) | Gyeongrak Choe, Yeonsoo Park, Jeonghwa Heo, et al. | cs.CV | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.51199) / [pdf](https://arxiv.org/pdf/2612.51199) |
+| 2026-12-31 | [TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion](https://arxiv.org/abs/2612.50274) | Jinjian Zhao, Jiahao Chang, Yushuang Wu, et al. | cs.CV | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.50274) / [pdf](https://arxiv.org/pdf/2612.50274) |
+| 2026-12-31 | [FloorScape: Rich and Faithful 3D Indoor Scene Generation from Floorplans](https://arxiv.org/abs/2612.50221) | Liewen Liao, Luchao Wang, Yaohua Tang, et al. | cs.CV | Image / Text-to-3D, Scene / World Generation | [abs](https://arxiv.org/abs/2612.50221) / [pdf](https://arxiv.org/pdf/2612.50221) |
+| 2026-12-31 | [The Next Step in 3D Generation Post-Training](https://arxiv.org/abs/2612.50153) | Cao Duy, Hong-Phuc Lai, Anh Tran, et al. | cs.CV, cs.GR, cs.RO | Image / Text-to-3D | [abs](https://arxiv.org/abs/2612.50153) / [pdf](https://arxiv.org/pdf/2612.50153) |
+| 2026-12-31 | [E3G: Efficient 3D Scene Generation via Consistent Equal-Area Panoramic Synthesis](https://arxiv.org/abs/2612.50051) | Zhaopei Han, Xiaoyu Zhang, Xiaojun Xiang, et al. | cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2612.50051) / [pdf](https://arxiv.org/pdf/2612.50051) |
+| 2026-12-31 | [TTT-Scene: Persistent Scene Memory for Real-Time Interactive 4D Scene Generation](https://arxiv.org/abs/2612.50049) | YiPeng Chen, Zhichao Ye, Xiaoyu Zhang, et al. | cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2612.50049) / [pdf](https://arxiv.org/pdf/2612.50049) |
 | 2026-12-30 | [A Unified 3D Generation Model for the Agent Era](https://arxiv.org/abs/2612.49085) | Jianfeng Xiang, Sicheng Xu, Ruicheng Wang, et al. | cs.CV | Image / Text-to-3D, Scene / World Generation | [abs](https://arxiv.org/abs/2612.49085) / [pdf](https://arxiv.org/pdf/2612.49085) |
 | 2026-12-30 | [City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction](https://arxiv.org/abs/2612.48892) | Sourav Ghosh, Sayan Paul, Soumyadip Maity, et al. | cs.CV, cs.AI, cs.GR | Simulation-Ready / Physical | [abs](https://arxiv.org/abs/2612.48892) / [pdf](https://arxiv.org/pdf/2612.48892) |
 | 2026-12-30 | [Rethinking 4D Occupancy Forecasting as Structured Scene Evolution](https://arxiv.org/abs/2612.47956) | Guangfa Wang, Zhiqiang Yan, Wenxuan Fang, et al. | cs.CV | Scene / World Generation | [abs](https://arxiv.org/abs/2612.47956) / [pdf](https://arxiv.org/pdf/2612.47956) |

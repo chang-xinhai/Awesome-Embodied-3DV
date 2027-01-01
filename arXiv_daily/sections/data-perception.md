@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2027-01-01 · **Papers:** 2205 · **Unique arXiv IDs:** 2205
+**Coverage:** 2025-01-01 to 2027-01-01 · **Papers:** 2210 · **Unique arXiv IDs:** 2210
 
 **Scope:** Depth, geometry priors, active imaging, wide-FOV sensing, and dense 3D semantics
 
@@ -12,6 +12,11 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-31 | [CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting](https://arxiv.org/abs/2612.51075) | Cosmin Bararu | cs.GR, cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.51075) / [pdf](https://arxiv.org/pdf/2612.51075) |
+| 2026-12-31 | [Revisiting spherical SIFT](https://arxiv.org/abs/2612.50864) | Kei Ishikawa | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.50864) / [pdf](https://arxiv.org/pdf/2612.50864) |
+| 2026-12-31 | [PHAME: Polar Hierarchical Adaptive Multi-task Encoder for Joint 3D Detection and Occupancy Prediction](https://arxiv.org/abs/2612.50817) | Yong Du, Jiacheng Gu, Ying Wang, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.50817) / [pdf](https://arxiv.org/pdf/2612.50817) |
+| 2026-12-31 | [EdgeVPS: A Satellite-Image-Aided Edge Visual Positioning System for GNSS-Denied Flight](https://arxiv.org/abs/2612.50437) | Chunyu Li, Haolong Wang, Chao Chen, et al. | cs.RO | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.50437) / [pdf](https://arxiv.org/pdf/2612.50437) |
+| 2026-12-31 | [E3G: Efficient 3D Scene Generation via Consistent Equal-Area Panoramic Synthesis](https://arxiv.org/abs/2612.50051) | Zhaopei Han, Xiaoyu Zhang, Xiaojun Xiang, et al. | cs.CV | Wide-FOV Perception | [abs](https://arxiv.org/abs/2612.50051) / [pdf](https://arxiv.org/pdf/2612.50051) |
 | 2026-12-30 | [VGGSaT: Learning Pose and Geometry in Orbit](https://arxiv.org/abs/2612.48477) | Yongzhao Sun, Yinji Ge, Guixu Zheng, et al. | cs.CV | Transparent / Specular | [abs](https://arxiv.org/abs/2612.48477) / [pdf](https://arxiv.org/pdf/2612.48477) |
 | 2026-12-30 | [Physical-Prior-Guided Camera-Sonar Fusion for Underwater Metric Depth Estimation](https://arxiv.org/abs/2612.48226) | Hang Xu, Chen Long, Bing Wang, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.48226) / [pdf](https://arxiv.org/pdf/2612.48226) |
 | 2026-12-30 | [When RGB goes blind: Robust Depth Estimation via Event-LiDAR Fusion](https://arxiv.org/abs/2612.47901) | Wenhua Ding, Chi Liu, Shihan Peng, et al. | cs.CV | Depth / Geometry Prior | [abs](https://arxiv.org/abs/2612.47901) / [pdf](https://arxiv.org/pdf/2612.47901) |

@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2027-01-01 · **Papers:** 662 · **Unique arXiv IDs:** 662
+**Coverage:** 2025-01-01 to 2027-01-01 · **Papers:** 664 · **Unique arXiv IDs:** 664
 
 **Scope:** Data, metrics, evaluation, simulators, toolchains, and surveys for embodied 3DV
 
@@ -12,6 +12,8 @@
 
 | Date | Paper | Authors | Categories | Matched signals | Links |
 | :--: | :---- | :------ | :--------: | :-------------- | :----: |
+| 2026-12-31 | [Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms](https://arxiv.org/abs/2612.51061) | Lunjun Zhang, Jimmy Ba | cs.AI | Simulator / Toolchain | [abs](https://arxiv.org/abs/2612.51061) / [pdf](https://arxiv.org/pdf/2612.51061) |
+| 2026-12-31 | [Bokeh Effect Rendering with Deep Learning on Smartphone GPUs: Mobile AI 2026 Challenge Report](https://arxiv.org/abs/2612.50111) | Andrey Ignatov, Georgy Perevozchikov, Radu Timofte, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.50111) / [pdf](https://arxiv.org/pdf/2612.50111) |
 | 2026-12-30 | [Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation](https://arxiv.org/abs/2612.48815) | Chen Gao, Ke Jin, Yuhang Zheng, et al. | cs.RO, cs.CV | Benchmark / Metric | [abs](https://arxiv.org/abs/2612.48815) / [pdf](https://arxiv.org/pdf/2612.48815) |
 | 2026-12-30 | [Physical-Prior-Guided Camera-Sonar Fusion for Underwater Metric Depth Estimation](https://arxiv.org/abs/2612.48226) | Hang Xu, Chen Long, Bing Wang, et al. | cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.48226) / [pdf](https://arxiv.org/pdf/2612.48226) |
 | 2026-12-30 | [NEBULA: A Spherical Representation for Panoramic Depth Estimation](https://arxiv.org/abs/2612.47882) | Jerome Quenum, David Eigen, Michael Gormish | cs.AI, cs.CV | Dataset | [abs](https://arxiv.org/abs/2612.47882) / [pdf](https://arxiv.org/pdf/2612.47882) |
