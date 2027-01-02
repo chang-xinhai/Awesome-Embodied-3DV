@@ -4,7 +4,7 @@
 
 > Automatically generated high-recall candidate feed. Inclusion here is not an endorsement or promotion to the curated root README.
 
-**Coverage:** 2025-01-01 to 2027-01-01 · **Papers:** 3701 · **Unique arXiv IDs:** 3701
+**Coverage:** 2025-01-01 to 2027-01-02 · **Papers:** 3701 · **Unique arXiv IDs:** 3701
 
 **Scope:** Gaussian, neural-implicit, mesh, point, voxel, and dynamic scene representations
 
